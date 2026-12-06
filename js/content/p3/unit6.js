@@ -1,4 +1,4 @@
-// P3 Unit 6 · Maths Modelling — original content, Singapore context.
+// P3 Unit 6 · Maths Modelling — original content, Malaysian context.
 // Topics: meeting problems; catching up; overlapping lengths; Maths in Life: the counting-off game.
 import { svg, T, INK } from './draw.js';
 
@@ -57,10 +57,9 @@ const t14 = {
   title: 'Meeting Problems',
   intro: 'When two people walk <b>towards each other</b>, the gap between them shrinks by <b>both</b> their distances every minute. So: time to meet = distance apart ÷ (what they cover together each minute).',
   skills: ['Add the two distances per minute', 'Time to meet', 'How far each one walks'],
-  img: { src: 'img/p3/t14-banner.webp', alt: 'A park connector beside a canal, with two schoolchildren waving to each other from opposite sides while joggers and cyclists pass' },
+  img: { src: 'img/p3/t14-banner.webp', alt: 'A park path beside a river, with two schoolchildren waving to each other from opposite sides while joggers and cyclists pass' },
   explore: {
-    setup: 'Aisyah and Arjun stand at opposite ends of an <b>800 m</b> park connector. They start walking towards each other at the same time. Aisyah walks <b>45 m</b> each minute and Arjun walks <b>55 m</b> each minute. When do they meet?',
-    img: { src: 'img/p3/t14-explore.webp', alt: 'Aisyah and Arjun meeting on a park path with a high five, while Leo the lion cub cheers holding a stopwatch' },
+    setup: 'Aisyah and Arjun stand at opposite ends of an <b>800 m</b> path in Taman Tasik Shah Alam (a lake park). They start walking towards each other at the same time. Aisyah walks <b>45 m</b> each minute and Arjun walks <b>55 m</b> each minute. When do they meet?',
     art: () => path({ ends: ['Aisyah', 'Arjun'], walkers: [{ at: 0.06, dir: 1, text: '45 m each min' }, { at: 0.94, dir: -1, text: '55 m each min', color: BLUE }], spans: [{ from: 0, to: 1, text: '800 m' }], label: 'An 800 m path with Aisyah at the left end walking right at 45 m a minute and Arjun at the right end walking left at 55 m a minute' }),
     steps: [
       { who: 'arjun', mood: 'think', text: 'We walk at different speeds. How can we work out when we meet?' },
@@ -80,7 +79,7 @@ const t14 = {
       art: path({ ends: ['', ''], walkers: [{ at: 0.06, dir: 1, text: '40 m/min' }, { at: 0.94, dir: -1, text: '60 m/min', color: BLUE }], spans: [{ from: 0, to: 1, text: '600 m' }], label: 'A 600 m path with one walker at each end walking towards each other at 40 m and 60 m a minute' }),
       template: '{0} minutes', blanks: [{ answer: 6 }],
       hint: 'How much does the gap shrink each minute?', solution: ['Together: 40 + 60 = 100 m a minute.', '600 ÷ 100 = <b>6 minutes</b>'] },
-    { id: 'b', level: 1, type: 'blanks', prompt: 'Chloe and Wei Ming walk towards each other and meet after <b>5 minutes</b>. Chloe walks 50 m and Wei Ming 70 m each minute. How far apart were they at the start?',
+    { id: 'b', level: 1, type: 'blanks', prompt: 'Dayang and Wei Ming walk towards each other and meet after <b>5 minutes</b>. Dayang walks 50 m and Wei Ming 70 m each minute. How far apart were they at the start?',
       template: '{0} m', blanks: [{ answer: 600 }],
       hint: 'Together they cover 50 + 70 each minute.', solution: ['Together: 120 m a minute.', '120 × 5 = <b>600 m</b>'] },
     { id: 'c', level: 1, type: 'blanks', prompt: 'Two remote-control cars start <b>360 cm</b> apart and drive towards each other. One goes 25 cm and the other 20 cm each second. After how many seconds do they crash?',
@@ -89,24 +88,24 @@ const t14 = {
     { id: 'd', level: 2, type: 'blanks', prompt: 'Two cousins live <b>900 m</b> apart. They walk towards each other and meet after <b>4 minutes</b>. One walks 100 m each minute. How far does the other walk each minute?',
       template: '{0} m', blanks: [{ answer: 125 }],
       hint: 'First find how much they cover together each minute.', solution: ['Together: 900 ÷ 4 = 225 m a minute.', 'The other cousin: 225 − 100 = <b>125 m</b> a minute.'] },
-    { id: 'e', level: 2, type: 'blanks', prompt: 'Aisyah (70 m a minute) and Chloe (50 m a minute) walk towards each other. When they meet, Aisyah has walked <b>240 m more</b> than Chloe. How far apart were they at the start?',
+    { id: 'e', level: 2, type: 'blanks', prompt: 'Aisyah (70 m a minute) and Dayang (50 m a minute) walk towards each other. When they meet, Aisyah has walked <b>240 m more</b> than Dayang. How far apart were they at the start?',
       template: '{0} m', blanks: [{ answer: 1440 }],
-      hint: 'Each minute, Aisyah walks 20 m more than Chloe. How many minutes did they walk?', solution: ['Aisyah gets 20 m further each minute: 240 ÷ 20 = 12 minutes.', 'Together: (70 + 50) × 12 = <b>1440 m</b>'] },
+      hint: 'Each minute, Aisyah walks 20 m more than Dayang. How many minutes did they walk?', solution: ['Aisyah gets 20 m further each minute: 240 ÷ 20 = 12 minutes.', 'Together: (70 + 50) × 12 = <b>1440 m</b>'] },
     { id: 'f', level: 2, type: 'blanks', prompt: 'Two runners start <b>1000 m</b> apart and run towards each other. They meet after <b>5 minutes</b>, at a spot <b>100 m</b> from the middle. How far does the <b>faster</b> runner go each minute?',
       art: path({ ends: ['', ''], walkers: [{ at: 0.6, dir: 1 }, { at: 0.6, dir: -1, color: BLUE }], spans: [{ from: 0, to: 0.5, text: '500 m' }, { from: 0.5, to: 0.6, text: '100 m', row: 1, color: CORAL }], label: 'A 1000 m path with the meeting point 100 m past the middle' }),
       template: '{0} m', blanks: [{ answer: 120 }],
       hint: 'The faster runner went past the middle: 500 + 100 m.', solution: ['The faster runner covered 500 + 100 = 600 m in 5 minutes.', '600 ÷ 5 = <b>120 m</b> a minute.'] },
-    { id: 'g', level: 3, type: 'blanks', prompt: 'Wei Ming and Chloe are <b>920 m</b> apart. Wei Ming sets off first, walking 60 m each minute. <b>2 minutes</b> later, Chloe starts walking towards him at 40 m each minute. How many minutes after <b>Chloe</b> starts do they meet?',
+    { id: 'g', level: 3, type: 'blanks', prompt: 'Wei Ming and Dayang are <b>920 m</b> apart. Wei Ming sets off first, walking 60 m each minute. <b>2 minutes</b> later, Dayang starts walking towards him at 40 m each minute. How many minutes after <b>Dayang</b> starts do they meet?',
       template: '{0} minutes', blanks: [{ answer: 8 }],
-      hint: 'How far apart are they when Chloe starts?', solution: ['In 2 minutes, Wei Ming walks 120 m. The gap is 920 − 120 = 800 m.', 'Then together: 100 m a minute. 800 ÷ 100 = <b>8 minutes</b>'] },
+      hint: 'How far apart are they when Dayang starts?', solution: ['In 2 minutes, Wei Ming walks 120 m. The gap is 920 − 120 = 800 m.', 'Then together: 100 m a minute. 800 ÷ 100 = <b>8 minutes</b>'] },
     { id: 'h', level: 3, type: 'blanks', prompt: 'Arjun and Aisyah are <b>600 m</b> apart and walk towards each other, each at 50 m a minute. Arjun\'s dog runs from Arjun to Aisyah, back to Arjun, and so on, at <b>150 m</b> a minute, until they meet. How far does the dog run?',
       template: '{0} m', blanks: [{ answer: 900 }],
       hint: 'Don\'t follow the dog! How long does the dog keep running?', solution: ['Arjun and Aisyah meet after 600 ÷ (50 + 50) = 6 minutes.', 'The dog runs for 6 minutes: 150 × 6 = <b>900 m</b>'] },
-    { id: 'i', level: 3, type: 'blanks', prompt: 'Arjun walks 70 m and Chloe 50 m each minute, towards each other. How far apart are they <b>2 minutes before</b> they meet?',
+    { id: 'i', level: 3, type: 'blanks', prompt: 'Arjun walks 70 m and Dayang 50 m each minute, towards each other. How far apart are they <b>2 minutes before</b> they meet?',
       template: '{0} m', blanks: [{ answer: 240 }],
       hint: 'You don\'t need to know where they started! Think backwards from the meeting.', solution: ['In the last 2 minutes they close the gap completely.', 'So the gap was (70 + 50) × 2 = <b>240 m</b>'] },
   ],
-  adult: '<b>Syllabus link:</b> speed is not in the current (2021) MOE primary syllabus; it is met in Secondary 1. Here it appears only as "metres each minute", using P3 multiplication and division. The key idea, the gap shrinking by the sum of both distances, returns in the P4 boat and train topics and in Secondary 1.<br><b>Common mistakes:</b> subtracting the speeds when the walkers move towards each other; forgetting a head start.<br><b>Tip:</b> walk it out in a corridor with your child, counting steps each second.',
+  adult: '<b>Syllabus link:</b> Enrichment (KBAT): speed is not in KSSR primary Mathematics; it is met in Form 2 (KSSM: speed and acceleration). Here it appears only as "metres each minute", using Year 3 multiplication and division. The key idea, the gap shrinking by the sum of both distances, returns in the Year 4 boat and train topics and in secondary school.<br><b>Common mistakes:</b> subtracting the speeds when the walkers move towards each other; forgetting a head start.<br><b>Tip:</b> walk it out in a corridor with your child, counting steps each second.',
 };
 
 // ---------- t15 · Catching up ----------
@@ -118,7 +117,7 @@ const t15 = {
   img: { src: 'img/p3/t15-banner.webp', alt: 'Sports Day on a school running track, with a boy in a yellow vest pulling ahead of a girl in blue on the bend while classmates cheer with house flags' },
   explore: {
     setup: 'Wei Ming leaves home for school, walking <b>60 m</b> each minute. <b>5 minutes</b> later, his sister sees his water bottle on the table. She cycles after him at <b>160 m</b> each minute. How long does she take to catch him?',
-    img: { src: 'img/p3/t15-explore.webp', alt: 'Wei Ming\'s sister cycling along a covered walkway between HDB blocks holding out his water bottle, as Wei Ming walks ahead with his school bag' },
+    img: { src: 'img/p3/t15-explore.webp', alt: 'Wei Ming\'s sister cycling along a covered walkway between blocks of flats holding out his water bottle, as Wei Ming walks ahead with his school bag' },
     art: () => path({ ends: ['home', 'school'], walkers: [{ at: 0.04, dir: 1, text: 'sister 160 m/min', color: BLUE }, { at: 0.42, dir: 1, text: 'Wei Ming 60 m/min' }], spans: [{ from: 0, to: 0.4, text: '300 m head start' }], label: 'A path from home to school: Wei Ming is 300 m ahead walking at 60 m a minute, and his sister starts from home cycling at 160 m a minute' }),
     steps: [
       { who: 'weiming', mood: 'think', text: 'I had a 5-minute head start. How far ahead was I?' },
@@ -134,10 +133,10 @@ const t15 = {
     { title: 'Round a track', text: 'On a loop, the faster one laps the slower when she has gained one whole lap.' },
   ],
   practice: [
-    { id: 'a', level: 1, type: 'blanks', prompt: 'Arjun is <b>200 m</b> ahead of Chloe. Chloe walks 80 m and Arjun 60 m each minute, in the same direction. How long does Chloe take to catch him?',
-      art: path({ ends: ['', ''], walkers: [{ at: 0.05, dir: 1, text: 'Chloe 80 m/min', color: BLUE }, { at: 0.5, dir: 1, text: 'Arjun 60 m/min' }], spans: [{ from: 0, to: 0.48, text: '200 m' }], label: 'Chloe 200 m behind Arjun, both walking the same way' }),
+    { id: 'a', level: 1, type: 'blanks', prompt: 'Arjun is <b>200 m</b> ahead of Dayang. Dayang walks 80 m and Arjun 60 m each minute, in the same direction. How long does Dayang take to catch him?',
+      art: path({ ends: ['', ''], walkers: [{ at: 0.05, dir: 1, text: 'Dayang 80 m/min', color: BLUE }, { at: 0.5, dir: 1, text: 'Arjun 60 m/min' }], spans: [{ from: 0, to: 0.48, text: '200 m' }], label: 'Dayang 200 m behind Arjun, both walking the same way' }),
       template: '{0} minutes', blanks: [{ answer: 10 }],
-      hint: 'Chloe gains 80 − 60 each minute.', solution: ['Gain: 20 m a minute.', '200 ÷ 20 = <b>10 minutes</b>'] },
+      hint: 'Dayang gains 80 − 60 each minute.', solution: ['Gain: 20 m a minute.', '200 ÷ 20 = <b>10 minutes</b>'] },
     { id: 'b', level: 1, type: 'blanks', prompt: 'A fast runner (90 m a minute) catches a slower one (70 m a minute) after <b>6 minutes</b>. How far ahead was the slower runner?',
       template: '{0} m', blanks: [{ answer: 120 }],
       hint: 'The fast runner gains 20 m each minute.', solution: ['Gain: 90 − 70 = 20 m a minute.', '20 × 6 = <b>120 m</b>'] },
@@ -147,9 +146,9 @@ const t15 = {
     { id: 'd', level: 2, type: 'blanks', prompt: 'A tortoise is <b>30 m</b> ahead of a hare. The hare runs 11 m and the tortoise crawls 1 m each second. How many seconds does the hare take to catch the tortoise?',
       template: '{0} seconds', blanks: [{ answer: 3 }],
       hint: 'Gain each second?', solution: ['Gain: 11 − 1 = 10 m a second.', '30 ÷ 10 = <b>3 seconds</b>'] },
-    { id: 'e', level: 2, type: 'blanks', prompt: 'Chloe catches up with her friend <b>15 minutes</b> after starting <b>450 m</b> behind her. Her friend walks 40 m each minute. How far does Chloe walk each minute?',
+    { id: 'e', level: 2, type: 'blanks', prompt: 'Dayang catches up with her friend <b>15 minutes</b> after starting <b>450 m</b> behind her. Her friend walks 40 m each minute. How far does Dayang walk each minute?',
       template: '{0} m', blanks: [{ answer: 70 }],
-      hint: 'Chloe gains 450 ÷ 15 m each minute.', solution: ['Gain: 450 ÷ 15 = 30 m a minute.', 'Chloe: 40 + 30 = <b>70 m</b> a minute.'] },
+      hint: 'Dayang gains 450 ÷ 15 m each minute.', solution: ['Gain: 450 ÷ 15 = 30 m a minute.', 'Dayang: 40 + 30 = <b>70 m</b> a minute.'] },
     { id: 'f', level: 2, type: 'blanks', prompt: 'On a <b>400 m</b> running track, Aisyah runs 250 m and Wei Ming 200 m each minute. They start together, in the same direction. After how many minutes does Aisyah first lap Wei Ming?',
       template: '{0} minutes', blanks: [{ answer: 8 }],
       hint: 'To lap him, she must gain one whole lap: 400 m.', solution: ['Gain: 50 m a minute.', '400 ÷ 50 = <b>8 minutes</b>'] },
@@ -159,11 +158,11 @@ const t15 = {
     { id: 'h', level: 3, type: 'blanks', prompt: 'In question g, how far from home is Arjun when his father catches him?',
       template: '{0} m', blanks: [{ answer: 780 }],
       hint: 'His father cycles for 3 minutes.', solution: ['Father: 260 × 3 = <b>780 m</b>', 'Check: Arjun walks for 13 minutes: 60 × 13 = 780 m ✓'] },
-    { id: 'i', level: 3, type: 'blanks', prompt: 'On a <b>300 m</b> track, Chloe runs 160 m and Arjun 100 m each minute, starting together in the same direction. How many times does Chloe pass Arjun in the first <b>20 minutes</b>?',
+    { id: 'i', level: 3, type: 'blanks', prompt: 'On a <b>300 m</b> track, Dayang runs 160 m and Arjun 100 m each minute, starting together in the same direction. How many times does Dayang pass Arjun in the first <b>20 minutes</b>?',
       template: '{0} times', blanks: [{ answer: 4 }],
       hint: 'She passes him every time she gains another 300 m.', solution: ['Gain: 60 m a minute, so she gains 300 m every 5 minutes.', 'In 20 minutes: 20 ÷ 5 = <b>4 times</b>'] },
   ],
-  adult: '<b>Syllabus link:</b> as with meeting problems, speed is not in the current MOE primary syllabus (it is met in Secondary 1); this uses only P3 multiplication and division with "metres each minute". The same idea returns in P5 Catching Up.<br><b>Common mistakes:</b> adding the speeds instead of taking away; forgetting to turn a head start in minutes into metres; counting the start as a pass on a track.<br><b>Tip:</b> compare with meeting problems: towards each other, add; same direction, take away.',
+  adult: '<b>Syllabus link:</b> Enrichment (KBAT): as with meeting problems, speed is not in KSSR primary Mathematics (it is met in Form 2); this uses only Year 3 multiplication and division with "metres each minute". The same idea returns in Year 5 Catching Up.<br><b>Common mistakes:</b> adding the speeds instead of taking away; forgetting to turn a head start in minutes into metres; counting the start as a pass on a track.<br><b>Tip:</b> compare with meeting problems: towards each other, add; same direction, take away.',
 };
 
 // ---------- t16 · Overlapping lengths ----------
@@ -175,7 +174,6 @@ const t16 = {
   img: { src: 'img/p3/t16-banner.webp', alt: 'Pupils on a classroom floor gluing coloured paper strips end to end into a long banner, while their teacher measures it with a long ruler' },
   explore: {
     setup: 'For the class banner, Arjun glues <b>6</b> paper strips in a line. Each strip is <b>50 cm</b> long, and each join overlaps by <b>5 cm</b>. How long is the banner?',
-    img: { src: 'img/p3/t16-explore.webp', alt: 'Arjun gluing the overlapping ends of a yellow and a blue paper strip on the floor, while Leo the lion cub inspects the overlap with a magnifying glass' },
     art: () => strips([50, 50, 50, 50, 50, 50], 5, { unit: 1.4, text: '6 strips of 50 cm, overlapping 5 cm at each join', label: 'Six 50 cm strips in a line, each overlapping the next by 5 cm' }),
     steps: [
       { who: 'arjun', mood: 'think', text: '6 × 50 = 300 cm. Is the banner 300 cm long?' },
@@ -214,7 +212,7 @@ const t16 = {
     { id: 'f', level: 2, type: 'blanks', prompt: '<b>6</b> strips, each <b>30 cm</b> long, make a line <b>150 cm</b> long. All the overlaps are the same. How long is each overlap?',
       template: '{0} cm', blanks: [{ answer: 6 }],
       hint: 'All the overlaps together = 180 − 150. How many overlaps are there?', solution: ['All overlaps: 6 × 30 − 150 = 30 cm.', 'There are 5 overlaps: 30 ÷ 5 = <b>6 cm</b> each.'] },
-    { id: 'g', level: 3, type: 'blanks', prompt: 'Chloe joins strips, each <b>25 cm</b> long, with <b>5 cm</b> overlaps. Her line is exactly <b>185 cm</b> long. How many strips did she use?',
+    { id: 'g', level: 3, type: 'blanks', prompt: 'Dayang joins strips, each <b>25 cm</b> long, with <b>5 cm</b> overlaps. Her line is exactly <b>185 cm</b> long. How many strips did she use?',
       template: '{0} strips', blanks: [{ answer: 9 }],
       hint: 'The first strip gives 25 cm. Each strip after that adds 25 − 5 = 20 cm.', solution: ['After the first strip: 185 − 25 = 160 cm more.', 'Each extra strip adds 20 cm: 160 ÷ 20 = 8 more strips.', '1 + 8 = <b>9 strips</b>'] },
     { id: 'h', level: 3, type: 'blanks', prompt: '<b>8</b> strips, each <b>20 cm</b> long, are joined into a <b>ring</b> with <b>2 cm</b> overlaps. How long is the ring all the way round?',
@@ -224,7 +222,7 @@ const t16 = {
       template: '{0} cm', blanks: [{ answer: 10 }],
       hint: 'All the overlaps: 150 − 130.', solution: ['All overlaps: 60 + 50 + 40 − 130 = 20 cm.', 'Two overlaps: 20 ÷ 2 = <b>10 cm</b> each.'] },
   ],
-  adult: '<b>Syllabus link:</b> adding and subtracting lengths is <b>P2–P3</b>. Counting joins (pieces − 1 in a line, pieces in a ring) is the same idea as the "gaps and intervals" problems in Unit 7.<br><b>Common mistakes:</b> using as many overlaps as pieces in a straight line; forgetting the overlap altogether.<br><b>Tip:</b> try it with real paper strips and a ruler.',
+  adult: '<b>Syllabus link:</b> within KSSR Mathematics <b>Year 2 to Year 3</b> (Measurement: adding and subtracting lengths); overlap counting is a KBAT extension. Counting joins (pieces − 1 in a line, pieces in a ring) is the same idea as the "gaps and intervals" problems in Unit 7.<br><b>Common mistakes:</b> using as many overlaps as pieces in a straight line; forgetting the overlap altogether.<br><b>Tip:</b> try it with real paper strips and a ruler.',
 };
 
 // ---------- L3 · Maths in Life: the counting-off game ----------
@@ -233,10 +231,9 @@ const L3 = {
   title: 'The Counting-Off Game',
   intro: 'Children sit in a ring and count off "1, 2, 1, 2, …" round and round. Whoever says <b>2</b> leaves the ring. The last one left wins. Where should you sit to win? Try small rings first and look for a pattern.',
   skills: ['Try small cases', 'Spot the pattern', 'Use the pattern for a big ring'],
-  img: { src: 'img/p3/l3-banner.webp', alt: 'Children sitting in a ring on a play mat at a birthday party in an HDB flat, with balloons and a cake, as some children get up and leave the ring laughing' },
+  img: { src: 'img/p3/l3-banner.webp', alt: 'Children sitting in a ring on a play mat at a birthday party in a flat, with balloons and a cake, as some children get up and leave the ring laughing' },
   explore: {
-    setup: 'At Chloe\'s birthday party, <b>10</b> children sit in a ring with name cards <b>1 to 10</b>. Starting from child 1, they count "1, 2, 1, 2, …" round and round. Everyone who says "2" leaves. Which card wins?',
-    img: { src: 'img/p3/l3-explore.webp', alt: 'Chloe drawing rings of dots on paper at a party table and crossing some out, while Leo the lion cub looks on excitedly' },
+    setup: 'At Dayang\'s birthday party, <b>10</b> children sit in a ring with name cards <b>1 to 10</b>. Starting from child 1, they count "1, 2, 1, 2, …" round and round. Everyone who says "2" leaves. Which card wins?',
     art: () => ring(10, { out: [2, 4, 6, 8, 10, 3, 7, 1, 9], win: 5, label: '10 children in a ring numbered 1 to 10. Children 1, 2, 3, 4, 6, 7, 8, 9 and 10 are crossed out and child 5 is the winner' }),
     steps: [
       { who: 'chloe', mood: 'think', text: 'Round 1: 2, 4, 6, 8, 10 leave. Then 1 says "1", 3 says "2" and leaves…' },
@@ -285,7 +282,7 @@ const L3 = {
       template: '{0}', blanks: [{ answer: 1 }],
       hint: 'The doubling rule doesn\'t work here. Act it out carefully.', solution: ['3 and 6 leave first. Then 1, 2 count "1, 2" and 4 says "3": 4 leaves.', 'Then 5, 1 count "1, 2" and 2 says "3": 2 leaves. Then 5 says "1", 1 says "2" and 5 says "3": 5 leaves.', 'Winner: <b>1</b>'] },
   ],
-  adult: '<b>Syllabus link:</b> not a syllabus topic. It practises the heuristic "simplify the problem / look for a pattern", which the MOE syllabus encourages from P3.<br><b>Where the idea comes from:</b> this is the "Josephus problem", named after the first-century historian Flavius Josephus, who described a version of it. Computer scientists still use it as a classic puzzle about circles and counting.<br><b>Common mistakes:</b> restarting the count at 1 after each person leaves; forgetting that the counting carries on round the ring.<br><b>Tip:</b> play it with family members or soft toys, then test the rule.',
+  adult: '<b>Syllabus link:</b> Enrichment (KBAT): not in the KSSR content. It practises the problem-solving strategies "solve a simpler problem" and "look for a pattern", used in KSSR problem solving.<br><b>Where the idea comes from:</b> this is the "Josephus problem", named after the first-century historian Flavius Josephus, who described a version of it. Computer scientists still use it as a classic puzzle about circles and counting.<br><b>Common mistakes:</b> restarting the count at 1 after each person leaves; forgetting that the counting carries on round the ring.<br><b>Tip:</b> play it with family members or soft toys, then test the rule.',
 };
 
 export default { p3t14: t14, p3t15: t15, p3t16: t16, p3L3: L3 };

@@ -1,4 +1,4 @@
-// P1 Unit 1 · Number Sense — original content, Singapore context.
+// P1 Unit 1 · Number Sense — original content, Malaysian context.
 // Topics: place value (tens and ones, then hundreds), writing numbers, reading numbers.
 import { svg, T, INK } from './draw.js';
 
@@ -60,10 +60,10 @@ const t01 = {
   title: 'Tens and Ones: Place Value',
   intro: 'In a number, <b>where</b> a digit sits tells you what it is worth. In <b>36</b>, the 3 is in the <b>tens</b> place, so it means 3 tens, or 30. The 6 is in the <b>ones</b> place, so it means 6 ones. The same digit can be worth different amounts in different places!',
   skills: ['Tens and ones', 'The same digit, different values', 'Hundreds (a peek ahead)'],
-  img: { src: 'img/p1/t01-banner.webp', alt: 'In a P1 classroom, children bundle ice-cream sticks into tens with rubber bands while their teacher smiles.' },
+  img: { src: 'img/p1/t01-banner.webp', alt: 'In a Year 1 classroom, children bundle ice-cream sticks into tens with rubber bands while their teacher smiles.' },
   explore: {
-    setup: 'Chloe\'s HDB block number is <b>66</b>. "The two 6s look the same," she says. "Do they mean the same thing?"',
-    img: { src: 'img/p1/t01-explore.webp', alt: 'Chloe, in a yellow dress, points up at her HDB block. Bicycles and a stone table stand at the void deck.' },
+    setup: 'Dayang\'s block of flats in Kuching is Block <b>66</b>. "The two 6s look the same," she says. "Do they mean the same thing?"',
+    img: { src: 'img/p1/t01-explore.webp', alt: 'Dayang, in a yellow dress, points up at her block of flats. Bicycles and a stone table stand on the ground floor.' },
     art: () => blocks(0, 6, 6, { label: '66 in base-ten blocks: 6 tens rods and 6 ones cubes' }),
     steps: [
       { who: 'chloe', mood: 'think', text: 'They are both 6. So they must be the same… right?' },
@@ -110,7 +110,7 @@ const t01 = {
       template: '{0}', blanks: [{ answer: 2 }],
       hint: 'The tens digit must be 8 or 9.', solution: ['Tens digit bigger than 7: 8 or 9.', 'The numbers are 87 and 97: <b>2</b> numbers.'] },
   ],
-  adult: '<b>Syllabus link:</b> MOE P1 Numbers to 100 (tens and ones, place value). Hundreds (questions g) are a P2 preview.<br><b>Common mistakes:</b> reading the value of a digit as just the digit (saying the 8 in 83 is worth 8); forgetting to regroup 10 loose ones into a ten.<br><b>Tip:</b> bundle ice-cream sticks into tens with rubber bands, then lay the bundles and loose sticks under a tens/ones mat.',
+  adult: '<b>KSSR link:</b> Within KSSR Mathematics Year 1 (Whole Numbers up to 100: place value, tens and ones). Hundreds (question g) preview Year 2 (numbers to 1 000).<br><b>Common mistakes:</b> reading the value of a digit as just the digit (saying the 8 in 83 is worth 8); forgetting to regroup 10 loose ones into a ten.<br><b>Tip:</b> bundle ice-cream sticks into tens with rubber bands, then lay the bundles and loose sticks under a tens/ones mat.',
 };
 
 // ---------- t02 · Writing numbers ----------
@@ -121,14 +121,13 @@ const t02 = {
   skills: ['Write from the biggest place', 'Zero holds a place', 'Numbers from an abacus'],
   img: { src: 'img/p1/t02-banner.webp', alt: 'At a bank counter, a boy holding a piggy bank watches his mum hand money to a smiling teller.' },
   explore: {
-    setup: 'At the bank, Wei Ming\'s mum changes notes. She gets <b>1</b> hundred-dollar note, <b>no</b> ten-dollar notes and <b>4</b> one-dollar coins. Wei Ming writes the amount as <b>$14</b>. Is he right?',
-    img: { src: 'img/p1/t02-explore.webp', alt: 'Wei Ming draws in his notebook at the bank counter beside his mum, who holds one orange note with four gold coins in front of her.' },
+    setup: 'At the bank, Wei Ming\'s mum changes money. She gets <b>1</b> RM100 note, <b>no</b> RM10 notes and <b>4</b> RM1 notes. Wei Ming writes the amount as <b>RM14</b>. Is he right?',
     art: () => pvChart(['hundreds', 'tens', 'ones'], [1, '?', 4], { label: 'Place-value chart: 1 hundred, a missing tens digit, 4 ones' }),
     steps: [
       { who: 'weiming', mood: 'think', text: 'I see a 1 and a 4, so I wrote 14.' },
       { who: 'leo', mood: 'teach', text: 'Let\'s use a place-value chart. Hundreds: <b>1</b>. Tens: there are <b>none</b>. Ones: <b>4</b>.' },
-      { who: 'aisyah', text: 'If we leave the tens empty, the 1 slides into the tens place and becomes 1 ten. That is only $14!' },
-      { who: 'leo', mood: 'teach', text: 'So we write a <b>0</b> in the tens place to hold it: <b>104</b>. Mum has <b>$104</b>.' },
+      { who: 'aisyah', text: 'If we leave the tens empty, the 1 slides into the tens place and becomes 1 ten. That is only RM14!' },
+      { who: 'leo', mood: 'teach', text: 'So we write a <b>0</b> in the tens place to hold it: <b>104</b>. Mum has <b>RM104</b>.' },
       { who: 'weiming', mood: 'happy', text: 'Zero is small, but it does an important job!' },
     ],
   },
@@ -153,14 +152,14 @@ const t02 = {
       template: '{0}', blanks: [{ answer: 94 }], hint: 'Put the tens on the left.', solution: ['9 tens = 90, 4 ones = 4.', '90 + 4 = <b>94</b>.'] },
     { id: 'f', level: 2, type: 'blanks', prompt: 'Write the number: <b>3 hundreds</b> and <b>5 ones</b>.',
       template: '{0}', blanks: [{ answer: 305 }], hint: 'There are no tens. Hold the place with a 0.', solution: ['Hundreds 3, tens 0, ones 5.', 'The number is <b>305</b>.'] },
-    { id: 'g', level: 3, type: 'blanks', prompt: 'Chloe has <b>5</b> beads. She puts them all on an abacus with a <b>tens</b> rod and a <b>ones</b> rod. What is the <b>biggest</b> number she can show? What is the <b>smallest</b>?',
+    { id: 'g', level: 3, type: 'blanks', prompt: 'Dayang has <b>5</b> beads. She puts them all on an abacus with a <b>tens</b> rod and a <b>ones</b> rod. What is the <b>biggest</b> number she can show? What is the <b>smallest</b>?',
       template: 'biggest {0}, smallest {1}', blanks: [{ answer: 50 }, { answer: 5 }],
       hint: 'To make it big, put the beads on the tens rod.', solution: ['All 5 beads on the tens rod: <b>50</b>.', 'All 5 beads on the ones rod: <b>5</b>.'] },
     { id: 'h', level: 3, type: 'blanks', prompt: 'Using <b>3</b> beads on a tens rod and a ones rod, how many different numbers can you show? (Use all 3 beads each time.)',
       template: '{0}', blanks: [{ answer: 4 }],
       hint: 'Tens beads can be 0, 1, 2 or 3.', solution: ['Tens 3, ones 0: 30. Tens 2, ones 1: 21. Tens 1, ones 2: 12. Tens 0, ones 3: 3.', 'That is <b>4</b> numbers.'] },
   ],
-  adult: '<b>Syllabus link:</b> MOE P1 Numbers to 100 (reading and writing numbers in numerals). Three-digit numbers with a zero (c, d, f) preview P2.<br><b>Common mistakes:</b> leaving out the 0 that holds an empty place (writing 37 for 3 hundreds and 7 ones); writing the digits in the order they are given instead of by place.<br><b>Tip:</b> draw an empty place-value chart first, fill every column, then copy the digits out.',
+  adult: '<b>KSSR link:</b> Within KSSR Mathematics Year 1 (Whole Numbers up to 100: reading and writing numbers in numerals). Three-digit numbers with a zero (c, d, f) preview Year 2.<br><b>Common mistakes:</b> leaving out the 0 that holds an empty place (writing 37 for 3 hundreds and 7 ones); writing the digits in the order they are given instead of by place.<br><b>Tip:</b> draw an empty place-value chart first, fill every column, then copy the digits out.',
 };
 
 // ---------- t03 · Reading numbers ----------
@@ -207,10 +206,10 @@ const t03 = {
     { id: 'g', level: 3, type: 'mcq', prompt: 'Which of these numbers is read with <b>no</b> "and" in it?',
       options: ['105', '300', '250', '119'], answer: 1,
       hint: 'We only say "and" when something comes after the hundreds.', solution: ['105: one hundred and five. 250: two hundred and fifty. 119: one hundred and nineteen.', '<b>300</b> is just "three hundred".'] },
-    { id: 'h', level: 3, type: 'blanks', prompt: 'Chloe reads a number as "five hundred and five". Wei Ming writes it as <b>5005</b>. What should he have written?',
+    { id: 'h', level: 3, type: 'blanks', prompt: 'Dayang reads a number as "five hundred and five". Wei Ming writes it as <b>5005</b>. What should he have written?',
       template: '{0}', blanks: [{ answer: 505 }], hint: 'Put it in a hundreds, tens, ones chart.', solution: ['Hundreds 5, tens 0, ones 5.', 'The number is <b>505</b>. Wei Ming wrote "500" and then "5" side by side.'] },
   ],
-  adult: '<b>Syllabus link:</b> MOE P1 Numbers to 100 (reading and writing numbers in words). Three-digit numbers preview P2.<br><b>Common mistakes:</b> confusing "-teen" and "-ty" (15 and 50); writing "five hundred and five" as 5005 by copying 500 then 5.<br><b>Tip:</b> say numbers aloud on lift buttons, bus stops and price tags, and ask your child to write what they hear.',
+  adult: '<b>KSSR link:</b> Within KSSR Mathematics Year 1 (Whole Numbers up to 100: reading and writing numbers in words). Three-digit numbers preview Year 2. In the BM version pupils read numbers the Malay way (e.g. seratus tujuh puluh).<br><b>Common mistakes:</b> confusing "-teen" and "-ty" (15 and 50); writing "five hundred and five" as 5005 by copying 500 then 5.<br><b>Tip:</b> say numbers aloud on lift buttons, bus numbers and price tags at the pasar malam, and ask your child to write what they hear.',
 };
 
 export default { p1t01: t01, p1t02: t02, p1t03: t03 };

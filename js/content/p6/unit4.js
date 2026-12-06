@@ -1,4 +1,4 @@
-// P6 Unit 4 · Logical Thinking — original content, Singapore context.
+// P6 Unit 4 · Logical Thinking — original content, Malaysian context.
 // Topics: arrangements (order matters), choosing groups (order doesn't matter); Maths in Life: seats at a round reunion-dinner table.
 import { svg, T, INK } from './draw.js';
 
@@ -51,7 +51,7 @@ const t13 = {
   skills: ['Order matters', 'Tie together', 'Use the gaps'],
   img: { src: 'img/p6/t13-banner.webp', alt: 'A teacher sets up a camera on a tripod while five pupils in school uniform line up in a row for a class photo in the school courtyard.' },
   explore: {
-    setup: 'For the Book Week display at the school library, Chloe must arrange <b>5 different books</b> on a shelf in a row. <b>2</b> of them are Singapore picture books, and the librarian wants those two <b>next to each other</b>.',
+    setup: 'For the Bulan Membaca (Reading Month) display at the school library, Dayang must arrange <b>5 different books</b> on a shelf in a row. <b>2</b> of them are Malaysian picture books, and the librarian wants those two <b>next to each other</b>.',
     img: { src: 'img/p6/t13-explore.webp', alt: 'A girl arranges a row of picture books on a low shelf in the school library while her teacher watches; two of the books are tied together with a red ribbon.' },
     steps: [
       { who: 'chloe', mood: 'think', text: 'First, with no rule at all: how many ways can 5 books stand in a row?' },
@@ -98,11 +98,11 @@ const t13 = {
       template: '{0} numbers', blanks: [{ answer: 48 }],
       hint: 'A 3-digit number cannot start with 0. So how many choices are there for the hundreds digit?',
       solution: ['Hundreds digit: 4 choices (not 0)', 'Tens digit: 4 choices (0 is now allowed, but not the digit already used)', 'Ones digit: 3 choices', '4 × 4 × 3 = <b>48</b> numbers'] },
-    { id: 'g', level: 2, type: 'blanks', prompt: 'At the Chingay parade, <b>7</b> floats move in a line. The lion-dance float must be <b>first or last</b>. How many orders are possible?',
+    { id: 'g', level: 2, type: 'blanks', prompt: 'At the Chingay parade in Johor Bahru, <b>7</b> floats move in a line. The lion-dance float must be <b>first or last</b>. How many orders are possible?',
       template: '{0} orders', blanks: [{ answer: 1440 }],
       hint: 'Place the lion-dance float first (2 choices). Then arrange the other 6.',
       solution: ['Lion-dance float: 2 choices (first or last)', 'Other 6 floats: 6 × 5 × 4 × 3 × 2 × 1 = 720', '2 × 720 = <b>1440</b> orders'] },
-    { id: 'h', level: 3, type: 'blanks', prompt: 'Uncle Lim has <b>3</b> different pots of orchids and <b>4</b> different pots of bougainvillea to put in a row along his HDB corridor. No two orchid pots may be next to each other. How many arrangements are there?',
+    { id: 'h', level: 3, type: 'blanks', prompt: 'Uncle Lim has <b>3</b> different pots of orchids and <b>4</b> different pots of bougainvillea to put in a row along the corridor outside his flat. No two orchid pots may be next to each other. How many arrangements are there?',
       template: '{0} arrangements', blanks: [{ answer: 1440 }],
       hint: 'Arrange the 4 bougainvillea first. That makes 5 gaps. Put the 3 orchids into 3 different gaps.',
       solution: ['Bougainvillea: 4 × 3 × 2 × 1 = 24', '4 pots make 5 gaps. Orchids into 3 of them, in order: 5 × 4 × 3 = 60', '24 × 60 = <b>1440</b> arrangements'] },
@@ -111,7 +111,7 @@ const t13 = {
       hint: 'The first digit must be 7 or 8. The last digit must be even (2, 4 or 8). Split into two cases, and don\'t use the same digit twice.',
       solution: ['Case 1: first digit 7. Last digit 2, 4 or 8: 3 choices. The middle two digits come from the 4 digits left: 4 × 3 = 12. Total 3 × 12 = 36.', 'Case 2: first digit 8. Last digit 2 or 4 (8 is already used): 2 choices. Middle: 4 × 3 = 12. Total 2 × 12 = 24.', '36 + 24 = <b>60</b> numbers'] },
   ],
-  adult: '<b>Syllabus link:</b> counting arrangements (permutations) is <b>beyond</b> the primary syllabus; it is a classic enrichment topic and appears formally in A-level Mathematics. P6 pupils already have the skills: careful listing, multiplication and spotting structure.<br><b>Common mistakes:</b> forgetting to arrange the things <i>inside</i> a tied block; forgetting the two end gaps; allowing 0 as the first digit of a number.<br><b>Tip:</b> for small cases, list everything to check the multiplication rule really works.',
+  adult: '<b>KSSR link:</b> counting arrangements (permutations) is <b>beyond</b> the KSSR primary content; it is a classic <b>enrichment (KBAT)</b> topic and appears formally in KSSM Additional Mathematics (Form 4). Year 6 pupils already have the skills: careful listing, multiplication and spotting structure.<br><b>Common mistakes:</b> forgetting to arrange the things <i>inside</i> a tied block; forgetting the two end gaps; allowing 0 as the first digit of a number.<br><b>Tip:</b> for small cases, list everything to check the multiplication rule really works.',
 };
 
 // ---------- t14 · Choosing groups ----------
@@ -122,7 +122,7 @@ const t14 = {
   skills: ['Order doesn\'t matter', 'Divide away repeats', 'Sharing with at least one each'],
   img: { src: 'img/p6/t14-banner.webp', alt: 'A fruit stall with a striped awning and boxes of watermelons, pineapples, papayas, mangoes and dragon fruit, with six cups of mixed cut fruit on the counter.' },
   explore: {
-    setup: 'At the fruit stall in the hawker centre, Uncle Ah Seng has <b>5</b> kinds of fruit: mango, papaya, pineapple, watermelon and dragon fruit. A fruit cup has <b>2 different</b> kinds. How many different fruit cups can he make?',
+    setup: 'At the fruit stall in the food court, Uncle Ah Seng has <b>5</b> kinds of fruit: mango, papaya, pineapple, watermelon and dragon fruit. A fruit cup has <b>2 different</b> kinds. How many different fruit cups can he make?',
     img: { src: 'img/p6/t14-explore.webp', alt: 'A smiling fruit-stall uncle holds up a cup of cut fruit while a schoolboy points at the trays of mango, papaya, pineapple, watermelon and dragon fruit.' },
     steps: [
       { who: 'weiming', text: 'First fruit: 5 choices. Second fruit: 4 choices. So 5 × 4 = 20 fruit cups!' },
@@ -146,14 +146,14 @@ const t14 = {
       hint: 'Each handshake is a pair. 6 × 5 counts each pair twice.',
       solution: ['6 × 5 = 30 ordered pairs', 'Each handshake is counted twice: 30 ÷ 2 = <b>15</b>'] },
     { id: 'b', level: 1, type: 'mcq', prompt: 'Which of these situations are about <b>choosing a group</b>, where the order does <b>not</b> matter? Choose all that apply.',
-      options: ['Picking 3 pupils for the quiz team', 'Giving out gold, silver and bronze medals', 'Choosing 2 toppings for an ice kachang', 'Making a 4-digit door code', 'Choosing 5 books to borrow'], answer: [0, 2, 4],
+      options: ['Picking 3 pupils for the quiz team', 'Giving out gold, silver and bronze medals', 'Choosing 2 toppings for an ais kacang', 'Making a 4-digit door code', 'Choosing 5 books to borrow'], answer: [0, 2, 4],
       hint: 'Ask: if I swap two of the chosen things, do I get something different?',
       solution: ['A quiz team, 2 toppings and 5 books: swapping changes nothing, so order does not matter ✓', 'Medals and a door code: swapping gives a different result, so order matters ✗'] },
     { id: 'c', level: 1, type: 'blanks', prompt: 'Mrs Pillai picks <b>3</b> pupils from <b>7</b> volunteers to help at the school library. How many different groups can she pick?',
       template: '{0} groups', blanks: [{ answer: 35 }],
       hint: '7 × 6 × 5 ordered picks, then divide by the 3 × 2 × 1 orders of each group.',
       solution: ['7 × 6 × 5 = 210', 'Each group is counted 3 × 2 × 1 = 6 times', '210 ÷ 6 = <b>35</b> groups'] },
-    { id: 'd', level: 2, type: 'blanks', prompt: 'In a round-robin football tournament, each of <b>8</b> CCA teams plays every other team <b>once</b>. How many matches are there?',
+    { id: 'd', level: 2, type: 'blanks', prompt: 'In a round-robin football tournament, each of <b>8</b> co-curricular (kokurikulum) club teams plays every other team <b>once</b>. How many matches are there?',
       template: '{0} matches', blanks: [{ answer: 28 }],
       hint: 'A match is a pair of teams.',
       solution: ['Choose 2 from 8: 8 × 7 ÷ 2 = <b>28</b> matches'] },
@@ -161,7 +161,7 @@ const t14 = {
       template: '{0} triangles', blanks: [{ answer: 120 }],
       hint: 'No three points on a circle lie in a straight line, so every choice of 3 points makes a triangle.',
       solution: ['Choose 3 from 10: 10 × 9 × 8 ÷ (3 × 2 × 1)', '= 720 ÷ 6 = <b>120</b> triangles'] },
-    { id: 'f', level: 2, type: 'blanks', prompt: 'The school canteen\'s mixed-rice stall has <b>6</b> vegetable dishes and <b>4</b> meat dishes. A set meal has <b>2</b> vegetables and <b>1</b> meat. How many different set meals are possible?',
+    { id: 'f', level: 2, type: 'blanks', prompt: 'The school canteen\'s nasi campur (mixed-rice) stall has <b>6</b> vegetable dishes and <b>4</b> meat dishes. A set meal has <b>2</b> vegetables and <b>1</b> meat. How many different set meals are possible?',
       template: '{0} set meals', blanks: [{ answer: 60 }],
       hint: 'Count the vegetable choices and the meat choices separately, then multiply.',
       solution: ['2 vegetables from 6: 6 × 5 ÷ 2 = 15', '1 meat from 4: 4', '15 × 4 = <b>60</b> set meals'] },
@@ -174,12 +174,12 @@ const t14 = {
       template: '{0} ways', blanks: [{ answer: 685 }],
       hint: 'It is easier to count the opposite: all ways to pick 3, minus the ways with <b>no</b> faulty calculator.',
       solution: ['All ways: choose 3 from 20 = 20 × 19 × 18 ÷ 6 = 1140', 'No faulty: choose 3 from the 15 good ones = 15 × 14 × 13 ÷ 6 = 455', 'At least one faulty: 1140 − 455 = <b>685</b> ways'] },
-    { id: 'i', level: 3, type: 'blanks', prompt: 'Jun Jie has <b>10</b> identical practice papers for the PSLE. He wants to finish them in <b>7</b> days, doing at least <b>1</b> paper every day. In how many different ways can he plan it?',
+    { id: 'i', level: 3, type: 'blanks', prompt: 'Jun Jie has <b>10</b> identical practice papers to revise before the end of Year 6. He wants to finish them in <b>7</b> days, doing at least <b>1</b> paper every day. In how many different ways can he plan it?',
       template: '{0} ways', blanks: [{ answer: 84 }],
       hint: 'Line up the 10 papers. Place 6 dividers in the 9 gaps to split them into 7 days.',
       solution: ['10 papers in a row: 9 gaps', '6 dividers make 7 non-empty days: choose 6 from 9', 'Choose 6 from 9 = choose 3 from 9 = 9 × 8 × 7 ÷ 6 = <b>84</b> ways'] },
   ],
-  adult: '<b>Syllabus link:</b> counting combinations is <b>enrichment</b> (it appears formally in A-level Mathematics). It builds on P4–P5 listing and organised counting. The "dividers" method in questions g and i is a classic competition idea.<br><b>Common mistakes:</b> forgetting to divide (treating a group as ordered); dividing when order <i>does</i> matter; in "at least one" problems, trying to add many cases instead of subtracting the opposite.<br><b>Tip:</b> always ask "if I swap two chosen things, is it different?" If not, divide away the repeats.',
+  adult: '<b>KSSR link:</b> counting combinations is <b>enrichment (KBAT)</b>, beyond the KSSR primary content (it appears formally in KSSM Additional Mathematics, Form 4). It builds on careful listing and organised counting from Years 4 to 6. The "dividers" method in questions g and i is a classic competition idea.<br><b>Common mistakes:</b> forgetting to divide (treating a group as ordered); dividing when order <i>does</i> matter; in "at least one" problems, trying to add many cases instead of subtracting the opposite.<br><b>Tip:</b> always ask "if I swap two chosen things, is it different?" If not, divide away the repeats.',
 };
 
 // ---------- L2 · Reunion dinner seats ----------
@@ -191,7 +191,7 @@ const L2 = {
   img: { src: 'img/p6/l2-banner.webp', alt: 'A family of eight shares a reunion dinner at a round table with a steamboat in the middle, under red lanterns.' },
   explore: {
     setup: '<b>6</b> members of Wei Ming\'s family sit at a round table for the reunion dinner. Two plans are the <b>same</b> if one is just the other turned round. How many different seating plans are there?',
-    img: { src: 'img/p6/l2-explore.webp', alt: 'Two boys help their grandmother to her seat at an empty round dining table with six chairs and a bowl of mandarin oranges, in an HDB flat decorated with red lanterns.' },
+    img: { src: 'img/p6/l2-explore.webp', alt: 'Two boys help their grandmother to her seat at an empty round dining table with six chairs and a bowl of mandarin oranges, in a flat decorated with red lanterns.' },
     art: () => roundTable(6, ['A', 'B', 'C', 'D', 'E', 'F']),
     steps: [
       { who: 'weiming', mood: 'think', text: 'In a row, 6 people can sit in 6 × 5 × 4 × 3 × 2 × 1 = 720 ways. Is it the same round a table?' },
@@ -215,7 +215,7 @@ const L2 = {
       template: '{0} plans', blanks: [{ answer: 6 }],
       hint: 'Fix one friend\'s seat, then arrange the other 3.',
       solution: ['Fix one friend. The other 3: 3 × 2 × 1 = <b>6</b> plans'] },
-    { id: 'b', level: 1, type: 'blanks', prompt: '<b>5</b> scouts sit round a campfire at Pulau Ubin. How many different circle arrangements are there?',
+    { id: 'b', level: 1, type: 'blanks', prompt: '<b>5</b> scouts sit round a campfire at a camp in Taman Negara. How many different circle arrangements are there?',
       template: '{0} arrangements', blanks: [{ answer: 24 }],
       hint: 'Fix one scout, then arrange the other 4.',
       solution: ['4 × 3 × 2 × 1 = <b>24</b> arrangements'] },
@@ -250,7 +250,7 @@ const L2 = {
       hint: 'First count as a round table (turning only). Then each bracelet has been counted twice, once for each side.',
       solution: ['Turning only: fix one bead, arrange 5: 120', 'Flipping over pairs each plan with its mirror image (they are always different for 6 different beads).', '120 ÷ 2 = <b>60</b> bracelets'] },
   ],
-  adult: '<b>Syllabus link:</b> circular arrangements are <b>enrichment</b> (A-level permutations). The setting, a reunion dinner, is a familiar Chinese New Year tradition; the same ideas apply to any round table, such as a Hari Raya open house or a class meeting.<br><b>Common mistakes:</b> using the row count (n × (n − 1) × …) for a round table; forgetting that a fixed "special" seat (facing the door) makes the seats different again; forgetting the ×2 for a tied pair.<br><b>Tip:</b> try it with 4 coins round a plate: list the 6 plans to see why it is (4 − 1) × 2 × 1.',
+  adult: '<b>KSSR link:</b> circular arrangements are <b>enrichment (KBAT)</b>, beyond the KSSR primary content (permutations are in KSSM Additional Mathematics, Form 4). The setting, a reunion dinner, is a familiar Chinese New Year tradition; the same ideas apply to any round table, such as a Hari Raya or Deepavali open house, a Gawai gathering or a class meeting.<br><b>Common mistakes:</b> using the row count (n × (n − 1) × …) for a round table; forgetting that a fixed "special" seat (facing the door) makes the seats different again; forgetting the ×2 for a tied pair.<br><b>Tip:</b> try it with 4 coins round a plate: list the 6 plans to see why it is (4 − 1) × 2 × 1.',
 };
 
 export default { p6t13: t13, p6t14: t14, p6L2: L2 };

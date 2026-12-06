@@ -1,5 +1,6 @@
 // Builds js/i18n/ms/<level>.json from the translator files in i18n/ms/*.json.
 // Usage: node tools/i18n/build.mjs [--check i18n/ms/p1-unit1.json]   (--check validates one file and writes nothing)
+// i18n/ms/catalog.json (level and topic titles, English -> BM) is not built: the site fetches it as is.
 // Each output entry is key -> [hash of current English, Malay]. The browser drops an entry whose hash no longer
 // matches the English, so a later English edit falls back to English instead of showing a stale translation.
 import fs from 'fs';
@@ -19,7 +20,7 @@ const tokens = s => [
 const nums = s => (s.replace(/<[^>]*>/g, '').match(/\d+(?:[.,]\d+)*/g) || []).sort().join(' ');
 const args = process.argv.slice(2);
 const check = args[0] === '--check' ? args[1] : null;
-const files = check ? [check] : fs.readdirSync(ROOT + '/i18n/ms').filter(f => f.endsWith('.json')).map(f => 'i18n/ms/' + f);
+const files = check ? [check] : fs.readdirSync(ROOT + '/i18n/ms').filter(f => f.endsWith('.json') && f !== 'catalog.json').map(f => 'i18n/ms/' + f);
 const out = {}; let ok = 0, bad = 0, warn = 0, missing = 0;
 for (const f of files) {
   const tr = JSON.parse(fs.readFileSync(path.resolve(ROOT, f), 'utf8'));

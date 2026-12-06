@@ -1,4 +1,4 @@
-// P1 Unit 7 · Maths Modelling — original content, Singapore context.
+// P1 Unit 7 · Maths Modelling — original content, Malaysian context.
 // Topics: counting shapes in a figure; counting line segments; making numbers with digit cards;
 // Maths in Life: how many games in a round robin.
 import { svg, T, INK } from './draw.js';
@@ -88,7 +88,7 @@ const t19 = {
     { id: 'h', level: 3, type: 'blanks', prompt: 'How many squares?', art: grid(3, 3),
       template: '{0} squares', blanks: [{ answer: 14 }], hint: 'Small, 2 by 2 and 3 by 3.', solution: ['Small: 9. 2 by 2: 4. 3 by 3: 1.', '9 + 4 + 1 = <b>14</b> squares.'] },
   ],
-  adult: '<b>Syllabus link:</b> MOE P1 Geometry (identifying triangles, squares and rectangles in figures). Systematic counting is enrichment and leads to later work on combinations.<br><b>Common mistakes:</b> counting only the small pieces; counting the same shape twice.<br><b>Tip:</b> trace each shape with a different coloured pencil as you count it.',
+  adult: '<b>Syllabus link:</b> Within KSSR Mathematics Year 1 (Space: 2D shapes, identifying triangles, squares and rectangles). Systematic counting of shapes in a figure is enrichment (KBAT) and leads to later work on combinations.<br><b>Common mistakes:</b> counting only the small pieces; counting the same shape twice.<br><b>Tip:</b> trace each shape with a different coloured pencil as you count it.',
 };
 
 // ---------- t20 · Counting line segments ----------
@@ -97,10 +97,10 @@ const t20 = {
   title: 'Counting Line Segments',
   intro: 'A <b>line segment</b> is a straight piece of line between two points. With points A, B, C on a line, the segments are AB, AC and BC. Count in order: all the segments that start at A, then all that start at B, and so on.',
   skills: ['Start at each point', 'Count in order', 'Spot the pattern 1 + 2 + 3 …'],
-  img: { src: 'img/p1/t20-banner.webp', alt: 'A yellow minibus full of waving children drives along a road past bus shelters and HDB blocks.' },
+  img: { src: 'img/p1/t20-banner.webp', alt: 'A yellow minibus full of waving children drives along a road past bus shelters and blocks of flats.' },
   explore: {
-    setup: 'A shuttle bus runs along a straight road with <b>4</b> stops: A, B, C and D. The driver needs one fare card for every trip <b>between two stops</b> (A to B is the same as B to A). How many different trips are there?',
-    img: { src: 'img/p1/t20-explore.webp', alt: 'Arjun and Chloe wait at a bus shelter beside a long, straight road lined with trees.' },
+    setup: 'A shuttle bus runs along a straight road in Seremban with <b>4</b> stops: A, B, C and D. The driver needs one fare card for every trip <b>between two stops</b> (A to B is the same as B to A). How many different trips are there?',
+    img: { src: 'img/p1/t20-explore.webp', alt: 'Arjun and Dayang wait at a bus shelter beside a long, straight road lined with trees.' },
     art: () => pointsLine(4, { label: '4 bus stops A, B, C, D on a straight road' }),
     steps: [
       { who: 'arjun', mood: 'think', text: 'A to B, B to C, C to D… only 3 trips?' },
@@ -127,14 +127,14 @@ const t20 = {
       template: '{0} segments', blanks: [{ answer: 10 }], hint: '4 + 3 + 2 + 1.', solution: ['From A: 4, B: 3, C: 2, D: 1.', '4 + 3 + 2 + 1 = <b>10</b>.'] },
     { id: 'e', level: 2, type: 'blanks', prompt: 'A straight road has <b>6</b> lamp posts. How many line segments join two lamp posts?',
       template: '{0} segments', blanks: [{ answer: 15 }], hint: '5 + 4 + 3 + 2 + 1.', solution: ['5 + 4 + 3 + 2 + 1 = <b>15</b>.'] },
-    { id: 'f', level: 2, type: 'blanks', prompt: 'A train line has <b>4</b> stations. A ticket from A to B is <b>different</b> from a ticket from B to A. How many kinds of tickets are needed?',
+    { id: 'f', level: 2, type: 'blanks', prompt: 'A short train line has <b>4</b> stations. A ticket from A to B is <b>different</b> from a ticket from B to A. How many kinds of tickets are needed?',
       template: '{0} tickets', blanks: [{ answer: 12 }], hint: 'There are 6 trips. Each trip goes two ways.', solution: ['4 stations make 3 + 2 + 1 = 6 trips.', 'Each trip has 2 directions: 6 + 6 = <b>12</b> tickets.'] },
     { id: 'g', level: 3, type: 'blanks', prompt: 'AB is 2 cm, BC is 3 cm and CD is 4 cm. Add up the lengths of <b>all</b> the line segments.', art: pointsLine(4, { gaps: [2, 3, 4], label: 'Points A, B, C, D: AB 2 cm, BC 3 cm, CD 4 cm' }),
       template: '{0} cm', blanks: [{ answer: 30 }], hint: 'List all 6: AB, AC, AD, BC, BD, CD.', solution: ['AB 2, AC 5, AD 9, BC 3, BD 7, CD 4.', '2 + 5 + 9 + 3 + 7 + 4 = <b>30</b> cm.'] },
     { id: 'h', level: 3, type: 'blanks', prompt: 'A broken ruler only has marks at <b>0</b>, <b>1</b>, <b>3</b> and <b>7</b> cm. Measuring from one mark to another, how many <b>different</b> lengths can you measure?',
       template: '{0} lengths', blanks: [{ answer: 6 }], hint: 'List all pairs of marks and work out each length.', solution: ['0–1: 1, 0–3: 3, 0–7: 7, 1–3: 2, 1–7: 6, 3–7: 4.', 'All 6 lengths are different: <b>6</b> lengths.'] },
   ],
-  adult: '<b>Syllabus link:</b> line segments and straight lines appear in MOE P1 Geometry; counting all segments systematically is enrichment (the triangle numbers 1, 3, 6, 10, 15).<br><b>Common mistakes:</b> counting only neighbouring points; counting AB and BA as two segments.<br><b>Tip:</b> list segments in a neat table, one row for each starting point.',
+  adult: '<b>Syllabus link:</b> Enrichment (KBAT): beyond the KSSR Year 1 content. Straight lines are met informally with 2D shapes; counting all segments systematically builds on addition within 100 (the triangle numbers 1, 3, 6, 10, 15).<br><b>Common mistakes:</b> counting only neighbouring points; counting AB and BA as two segments.<br><b>Tip:</b> list segments in a neat table, one row for each starting point.',
 };
 
 // ---------- t21 · Making numbers with cards ----------
@@ -146,7 +146,7 @@ const t21 = {
   img: { src: 'img/p1/t21-banner.webp', alt: 'Four children sit on a round rug, sorting coloured paper squares into piles.' },
   explore: {
     setup: 'Aisyah has three digit cards: <b>0</b>, <b>4</b> and <b>5</b>. How many different <b>3-digit</b> numbers can she make, using each card once?',
-    img: { src: 'img/p1/t21-explore.webp', alt: 'Aisyah thinks hard over three blank cards on a table while Arjun and Chloe lean in to watch.' },
+    img: { src: 'img/p1/t21-explore.webp', alt: 'Aisyah thinks hard over three blank cards on a table while Arjun and Dayang lean in to watch.' },
     art: () => cards([0, 4, 5], { label: 'Three digit cards: 0, 4 and 5' }),
     steps: [
       { who: 'aisyah', mood: 'think', text: 'Can 0 go first? 045 is just 45, not a 3-digit number.' },
@@ -180,7 +180,7 @@ const t21 = {
     { id: 'h', level: 3, type: 'blanks', prompt: 'Using two of the cards <b>1</b>, <b>2</b>, <b>3</b> and <b>4</b> (different cards), how many 2-digit numbers are <b>bigger than 30</b>?', art: cards([1, 2, 3, 4]),
       template: '{0} numbers', blanks: [{ answer: 6 }], hint: 'The tens digit must be 3 or 4.', solution: ['Tens 3: 31, 32, 34. Tens 4: 41, 42, 43.', '<b>6</b> numbers.'] },
   ],
-  adult: '<b>Syllabus link:</b> MOE P1 Numbers to 100 (place value, comparing numbers). Listing all arrangements systematically is enrichment that prepares for later counting work.<br><b>Common mistakes:</b> putting 0 in the first place; missing or repeating numbers because the list is not in order.<br><b>Tip:</b> use real cards and physically swap them while your child writes the list.',
+  adult: '<b>Syllabus link:</b> Within KSSR Mathematics Year 1 (Whole Numbers up to 100: place value, comparing numbers). 3-digit numbers are KSSR Year 2, and listing all arrangements systematically is enrichment (KBAT) that prepares for later counting work.<br><b>Common mistakes:</b> putting 0 in the first place; missing or repeating numbers because the list is not in order.<br><b>Tip:</b> use real cards and physically swap them while your child writes the list.',
 };
 
 // ---------- L4 · How many games? ----------
@@ -189,9 +189,9 @@ const L4 = {
   title: 'Maths in Life: How Many Games?',
   intro: 'In a <b>round robin</b>, every player plays every other player <b>once</b>. To count the games, draw each player as a dot and join every pair with a line. Each line is one game. It is the same as counting line segments: 1 + 2 + 3 + …',
   skills: ['Draw dots and lines', 'Each pair plays once', 'Spot the pattern'],
-  img: { src: 'img/p1/l4-banner.webp', alt: 'At the community centre, children cheer as two of them play carrom on a wooden board.' },
+  img: { src: 'img/p1/l4-banner.webp', alt: 'At the community hall, children cheer as two of them play carrom on a wooden board.' },
   explore: {
-    setup: 'At the community centre, <b>6</b> children enter a carrom competition. Every pair of children plays each other <b>once</b>. How many games will be played?',
+    setup: 'At the dewan orang ramai (community hall) in their taman, <b>6</b> children enter a carrom competition. Every pair of children plays each other <b>once</b>. How many games will be played?',
     img: { src: 'img/p1/l4-explore.webp', alt: 'Children gather round a carrom board at a low table, watching a game.' },
     art: () => roundRobin(6, { label: '6 players in a circle, every pair joined by a line: 15 lines' }),
     steps: [
@@ -226,7 +226,7 @@ const L4 = {
     { id: 'h', level: 3, type: 'blanks', prompt: 'In a <b>knock-out</b> game, the loser of each game goes out. <b>8</b> players start. How many games until there is one winner?',
       template: '{0} games', blanks: [{ answer: 7 }], hint: 'Each game knocks out exactly 1 player.', solution: ['7 players must be knocked out, and each game knocks out 1.', 'So <b>7</b> games. (4 + 2 + 1 = 7 ✓)'] },
   ],
-  adult: '<b>About this page:</b> in a round robin of n players there are 1 + 2 + … + (n − 1) games. A knock-out needs one game fewer than the number of players.<br><b>Syllabus link:</b> addition within 100 (MOE P1); counting pairs is enrichment.<br><b>Tip:</b> draw the dots-and-lines picture for a real family games night.',
+  adult: '<b>About this page:</b> in a round robin of n players there are 1 + 2 + … + (n − 1) games. A knock-out needs one game fewer than the number of players.<br><b>Syllabus link:</b> addition within 100 (KSSR Mathematics Year 1); counting pairs is enrichment (KBAT).<br><b>Tip:</b> draw the dots-and-lines picture for a real family games night.',
 };
 
 export default { p1t19: t19, p1t20: t20, p1t21: t21, p1L4: L4 };

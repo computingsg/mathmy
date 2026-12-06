@@ -1,4 +1,4 @@
-// P5 Unit 5 · Maths Modelling — original content, Singapore context.
+// P5 Unit 5 · Maths Modelling — original content, Malaysian context.
 // Journey graphs are drawn from the same point lists that tools/verify/p5/unit5.py checks.
 import { T, INK, svg } from './draw.js';
 
@@ -40,10 +40,10 @@ const t15 = {
   title: 'Reading Journey Graphs',
   intro: 'A journey graph tells a whole story: when you set off, how fast you went, when you stopped and when you came home. Learn to read it like a pro!',
   skills: ['Line graphs', 'Speed from a graph', 'Two journeys'],
-  img: { src: 'img/p5/t15-banner.webp', alt: 'A double-decker bus leaving a bus interchange while pupils wave from the pavement' },
+  img: { src: 'img/p5/t15-banner.webp', alt: 'A double-decker bus leaving a bus terminal while pupils wave from the pavement' },
   explore: {
-    img: { src: 'img/p5/t15-explore.webp', alt: 'A boy cycling along a park connector by a canal with his father jogging behind' },
-    setup: 'Hafiz cycles along the park connector from home to the library to return a book, then cycles home. The graph shows his <b>distance from home</b> during the trip.',
+    img: { src: 'img/p5/t15-explore.webp', alt: 'A boy cycling along a riverside park path with his father jogging behind' },
+    setup: 'Hafiz cycles along the riverside park path from home to the town library to return a book, then cycles home. The graph shows his <b>distance from home</b> during the trip.',
     steps: [
       { who: 'arjun', mood: 'think', text: 'The line goes up, then flat, then down. What does each part mean?', art: hGraph },
       { who: 'leo', text: '<b>Going up</b> (0 to 12 min): he moves away from home and reaches <b>2400 m</b> after 12 minutes. His speed is 2400 ÷ 12 = <b>200 m per minute</b>.' },
@@ -68,7 +68,7 @@ const t15 = {
       template: 'To the library: {0} m/min &nbsp; Back home: {1} m/min', blanks: [{ answer: 200, label: 'speed there' }, { answer: 150, label: 'speed back' }],
       hint: 'Speed = distance ÷ time. Read the distance and the time for each part.',
       solution: ['There: 2400 m in 12 min → 2400 ÷ 12 = <b>200 m/min</b>.', 'Back: 2400 m in 34 − 18 = 16 min → <b>150 m/min</b>.'] },
-    { id: 'c', level: 1, type: 'mcq', prompt: 'A bus goes from the interchange to the town centre. Its journey graph is shown. During which part was the bus <b>fastest</b>?',
+    { id: 'c', level: 1, type: 'mcq', prompt: 'A bus goes from the bus terminal to the town centre. Its journey graph is shown. During which part was the bus <b>fastest</b>?',
       art: graph([{ pts: BUS, color: '#7b61ff', label: 'Bus', lp: 3, dx: -40 }], { xmax: 30, ymax: 16, xstep: 5, ystep: 2, ylab: 'Distance (km)', label: 'Graph of the bus journey' }),
       options: ['0 to 10 min', '10 to 15 min', '15 to 30 min'], answer: 0,
       hint: 'Find the steepest part, or work out each speed in km per minute.',
@@ -87,22 +87,22 @@ const t15 = {
       template: 'They meet after {0} minutes. Total speed: {1} m/min', blanks: [{ answer: 10, label: 'meeting time' }, { answer: 150, label: 'total speed' }],
       hint: 'They meet when the distance between them is 0. Each minute they close the gap by both speeds added together.',
       solution: ['The distance reaches 0 at <b>10 minutes</b>: that is when they meet.', '1500 m closed in 10 min: 1500 ÷ 10 = <b>150 m/min</b> together.', '(After that the gap grows again at the same rate: 600 m after 4 more minutes.)'] },
-    { id: 'g', level: 2, type: 'blanks', prompt: 'Leo walks to the Botanic Gardens, rests, then walks home. The graph shows his distance from home. At which two times was he exactly <b>800 m</b> from home?',
-      art: graph([{ pts: LEO, color: '#f2a516', label: 'Leo', lp: 1 }], { xmax: 40, ymax: 1800, xstep: 5, ystep: 200, label: 'Graph of Leo\'s walk' }),
+    { id: 'g', level: 2, type: 'blanks', prompt: 'Rimau walks to the Perdana Botanical Garden, rests, then walks home. The graph shows his distance from home. At which two times was he exactly <b>800 m</b> from home?',
+      art: graph([{ pts: LEO, color: '#f2a516', label: 'Rimau', lp: 1 }], { xmax: 40, ymax: 1800, xstep: 5, ystep: 200, label: 'Graph of Rimau\'s walk' }),
       template: 'At {0} minutes and at {1} minutes', blanks: [{ answer: 10, label: 'first time' }, { answer: 35, label: 'second time' }],
       hint: 'On the way out he walks 1600 m in 20 min. On the way back he walks 1600 m in 10 min. 800 m is half of 1600 m.',
       solution: ['Going: 800 m is halfway, so halfway through 0–20 min: <b>10 minutes</b>.', 'Returning (30 to 40 min): he is halfway home at <b>35 minutes</b>.'] },
-    { id: 'h', level: 3, type: 'blanks', prompt: 'Ravi cycles from home to the Science Centre, <b>4500 m</b> away, at 150 m/min. <b>10 minutes</b> later his dad drives the same route at 450 m/min. When and where does Dad catch up?',
+    { id: 'h', level: 3, type: 'blanks', prompt: 'Ravi cycles from home to Petrosains, <b>4500 m</b> away, at 150 m/min. <b>10 minutes</b> later his dad drives the same route at 450 m/min. When and where does Dad catch up?',
       art: graph([{ pts: RAVI, color: '#0f9d94', label: 'Ravi', lp: 1, dx: -50, dy: -10 }, { pts: DAD, color: '#ff6b5b', label: 'Dad', lp: 1, dx: 6, dy: 12 }], { xmax: 30, ymax: 4500, xstep: 5, ystep: 500, label: 'Graph of Ravi and his dad' }),
       template: '{0} minutes after Ravi leaves, {1} m from home', blanks: [{ answer: 15, label: 'time' }, { answer: 2250, label: 'distance' }],
       hint: 'When Dad starts, Ravi is 10 × 150 m ahead. Dad gains 450 − 150 m per minute.',
       solution: ['Head start: 10 × 150 = 1500 m.', 'Dad gains 300 m/min: 1500 ÷ 300 = 5 min.', 'Catch-up at 10 + 5 = <b>15 minutes</b>, at 15 × 150 = <b>2250 m</b> from home.'] },
-    { id: 'i', level: 3, type: 'blanks', prompt: 'Aisyah and Chloe walk back and forth along a <b>60 m</b> covered walkway at school, starting at <b>opposite ends</b> at the same time. Aisyah walks at <b>1.5 m/s</b> and Chloe at <b>1 m/s</b>, and they turn around instantly at each end. How many times do they meet <b>face to face</b> (walking towards each other) in the first <b>100 seconds</b>?',
+    { id: 'i', level: 3, type: 'blanks', prompt: 'Aisyah and Dayang walk back and forth along a <b>60 m</b> covered walkway at school, starting at <b>opposite ends</b> at the same time. Aisyah walks at <b>1.5 m/s</b> and Dayang at <b>1 m/s</b>, and they turn around instantly at each end. How many times do they meet <b>face to face</b> (walking towards each other) in the first <b>100 seconds</b>?',
       template: '{0} times', blanks: [{ answer: 2 }],
       hint: 'Together they close 2.5 m every second, so the first meeting is at 60 ÷ 2.5 seconds. Then draw a time-line: where is each girl every 20 seconds?',
-      solution: ['First meeting: 60 ÷ 2.5 = <b>24 s</b> (Aisyah has walked 36 m).', 'Aisyah reaches the far end at 40 s and turns; Chloe reaches the other end at 60 s and turns. They now walk towards each other again.', 'Second meeting at <b>72 s</b> (12 m from Aisyah\'s starting end).', 'Next, both reach the same end at 120 s, which is after 100 s.', 'So they meet face to face <b>2</b> times.'] },
+      solution: ['First meeting: 60 ÷ 2.5 = <b>24 s</b> (Aisyah has walked 36 m).', 'Aisyah reaches the far end at 40 s and turns; Dayang reaches the other end at 60 s and turns. They now walk towards each other again.', 'Second meeting at <b>72 s</b> (12 m from Aisyah\'s starting end).', 'Next, both reach the same end at 120 s, which is after 100 s.', 'So they meet face to face <b>2</b> times.'] },
   ],
-  adult: '<b>Syllabus link:</b> reading line graphs is P4–P5 data analysis; distance–time relationships (speed) are <b>no longer in the MOE primary syllabus</b>, so this topic is <b>enrichment</b>, using metres per minute to keep the numbers friendly.<br><b>Common mistakes:</b> reading a flat part as "slow" instead of "stopped"; forgetting to include stopping time in average speed; mixing up "distance from home" with "distance travelled".<br><b>Tip:</b> ask children to tell the story of a graph in words before doing any calculation.',
+  adult: '<b>KSSR link:</b> reading graphs builds on KSSR data handling (pictographs, bar charts and pie charts, Years 1 to 6); distance–time relationships (speed) are <b>not in primary KSSR</b> (speed is taught in Form 2), so this topic is <b>Enrichment (KBAT)</b>, using metres per minute to keep the numbers friendly.<br><b>Common mistakes:</b> reading a flat part as "slow" instead of "stopped"; forgetting to include stopping time in average speed; mixing up "distance from home" with "distance travelled".<br><b>Tip:</b> ask children to tell the story of a graph in words before doing any calculation.',
 };
 
 /* ===================== Topic 16: Catching Up ===================== */
@@ -130,9 +130,9 @@ const t16 = {
     { title: 'Sum or difference?', text: 'Same direction → use the <b>difference</b> of speeds. Towards each other → use the <b>sum</b>.' },
   ],
   practice: [
-    { id: 'a', level: 1, type: 'blanks', prompt: 'Chloe walks to school at 60 m/min. Her brother leaves home <b>5 minutes later</b> on his bicycle at 160 m/min. How long after he sets off does he catch up?',
+    { id: 'a', level: 1, type: 'blanks', prompt: 'Dayang walks to school at 60 m/min. Her brother leaves home <b>5 minutes later</b> on his bicycle at 160 m/min. How long after he sets off does he catch up?',
       template: '{0} minutes', blanks: [{ answer: 3 }],
-      hint: 'How far ahead is Chloe after 5 minutes? How much does he gain each minute?',
+      hint: 'How far ahead is Dayang after 5 minutes? How much does he gain each minute?',
       solution: ['Head start: 5 × 60 = 300 m.', 'He gains 160 − 60 = 100 m per minute.', '300 ÷ 100 = <b>3 minutes</b>.'] },
     { id: 'b', level: 1, type: 'mcq', prompt: 'Two people walk in the <b>same direction</b>, one ahead of the other. Which do you use to find when the faster one catches up?',
       options: ['The sum of their speeds', 'The difference of their speeds', 'The faster speed only'], answer: 1,
@@ -146,7 +146,7 @@ const t16 = {
       template: 'After {0} minutes', blanks: [{ answer: 30 }],
       hint: 'The third catch means the faster runner has gained 3 full laps.',
       solution: ['Gain per minute: 40 m.', 'Three laps: 3 × 400 = 1200 m.', '1200 ÷ 40 = <b>30 minutes</b>.'] },
-    { id: 'e', level: 2, type: 'blanks', prompt: 'On a straight path at the Botanic Gardens, Hafiz is <b>120 m behind</b> Daniel. Hafiz jogs at 90 m/min and Daniel walks at 70 m/min. How long does Hafiz take to catch up, and how far does Hafiz jog in that time?',
+    { id: 'e', level: 2, type: 'blanks', prompt: 'On a straight path at the Perdana Botanical Garden, Hafiz is <b>120 m behind</b> Daniel. Hafiz jogs at 90 m/min and Daniel walks at 70 m/min. How long does Hafiz take to catch up, and how far does Hafiz jog in that time?',
       template: '{0} minutes, {1} m', blanks: [{ answer: 6, label: 'time' }, { answer: 540, label: 'distance Hafiz jogs' }],
       hint: 'Gap ÷ difference in speed gives the time. Then Hafiz\'s distance = his speed × time.',
       solution: ['120 ÷ (90 − 70) = <b>6 minutes</b>.', 'Hafiz jogs 90 × 6 = <b>540 m</b>.'] },
@@ -154,9 +154,9 @@ const t16 = {
       template: 'First: {0} min &nbsp; Third: {1} min', blanks: [{ answer: 5, label: 'first catch' }, { answer: 45, label: 'third catch' }],
       hint: 'First catch: make up 150 m. Each later catch: one more full lap of 600 m.',
       solution: ['Siti gains 30 m per minute.', 'First catch: 150 ÷ 30 = <b>5 min</b>.', 'Third catch: (150 + 600 + 600) ÷ 30 = 1350 ÷ 30 = <b>45 min</b>.'] },
-    { id: 'g', level: 2, type: 'blanks', prompt: 'Leo walks along the park connector at 80 m/min. <b>15 minutes</b> later Aisyah sets off from the same place on her bicycle at 200 m/min. How long does she take to catch up, and how far from the start are they then?',
+    { id: 'g', level: 2, type: 'blanks', prompt: 'Rimau walks along the riverside park path at 80 m/min. <b>15 minutes</b> later Aisyah sets off from the same place on her bicycle at 200 m/min. How long does she take to catch up, and how far from the start are they then?',
       template: '{0} minutes, {1} m from the start', blanks: [{ answer: 10, label: 'time' }, { answer: 2000, label: 'distance' }],
-      hint: 'Leo\'s head start is 15 × 80 m.',
+      hint: 'Rimau\'s head start is 15 × 80 m.',
       solution: ['Head start: 15 × 80 = 1200 m.', 'Aisyah gains 120 m/min: 1200 ÷ 120 = <b>10 min</b>.', 'Distance: 10 × 200 = <b>2000 m</b>.'] },
     { id: 'h', level: 3, type: 'blanks', prompt: 'Three delivery vans leave a depot at the same time and chase a motorcyclist who is ahead on the same road. Van A catches him after <b>6 min</b>, van B after <b>8 min</b>, van C after <b>10 min</b>. Van A travels at <b>1000 m/min</b> and van C at <b>800 m/min</b>. What is van B\'s speed?',
       template: '{0} m/min', blanks: [{ answer: 875 }],
@@ -171,7 +171,7 @@ const t16 = {
       hint: 'Call the gap between two buses 12 units. A bus from behind closes that gap on Wei Ming at 12 ÷ 12 = 1 unit a minute; a bus from the front closes it at 12 ÷ 4 = 3 units a minute.',
       solution: ['Gap between buses: 12 units.', 'Bus − Wei Ming = 1 unit a minute (catching up). Bus + Wei Ming = 3 units a minute (meeting).', 'So the bus covers (1 + 3) ÷ 2 = 2 units a minute, and Wei Ming 1 unit a minute.', 'A bus covers the 12-unit gap in 12 ÷ 2 = <b>6 minutes</b>: that is the interval.'] },
   ],
-  adult: '<b>Syllabus link:</b> speed is <b>not</b> in the current MOE primary syllabus, so this is <b>enrichment</b>; the reasoning (difference of rates) is excellent preparation for rates in P5 and algebra in P6.<br><b>Common mistakes:</b> adding speeds instead of subtracting; forgetting the head start; on tracks, using the time to catch up once and forgetting to multiply for later laps.<br><b>Tip:</b> act it out in the school hall: two children walking at different paces show the gap shrinking.',
+  adult: '<b>KSSR link:</b> speed is <b>not</b> in primary KSSR (it is taught in Form 2), so this is <b>Enrichment (KBAT)</b>; the reasoning (difference of rates) is excellent preparation for rate in KSSR Year 5 and for algebra in Form 1.<br><b>Common mistakes:</b> adding speeds instead of subtracting; forgetting the head start; on tracks, using the time to catch up once and forgetting to multiply for later laps.<br><b>Tip:</b> act it out in the school hall: two children walking at different paces show the gap shrinking.',
 };
 
 export default { p5t15: t15, p5t16: t16 };

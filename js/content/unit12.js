@@ -1,4 +1,4 @@
-// Unit 12 · Think About the Worst Case (t26 The Pigeonhole Principle) — original content, Singapore context.
+// Unit 12 · Think About the Worst Case (t26 The Pigeonhole Principle) — original content, Malaysian context.
 import * as A from '../art.js';
 const { svg, kid } = A;
 const INK = A.ink, S = A.stroke;
@@ -193,7 +193,7 @@ const exploreArt = () => {
     <path d="M0 236 h340" ${S}/>
     ${kid('arjun', { x: 52, y: 230, s: .58, pose: 'think', mood: 'think' })}
     ${kid('aisyah', { x: 296, y: 230, s: .58, pose: 'wave', flip: true })}`,
-  'An HDB corridor on the 9th floor: pillars split the railing into sections A, B and C. Four pigeons rest on it, two of them in section C. Arjun and Aisyah watch.');
+  'A corridor on the 9th floor of a block of flats: pillars split the railing into sections A, B and C. Four pigeons rest on it, two of them in section C. Arjun and Aisyah watch.');
 };
 
 const bagStep = () => {
@@ -251,10 +251,10 @@ const angbaoArt = (() => {
     const x = 10 + i * 26;
     g += `<rect x="${x}" y="10" width="20" height="32" rx="3" fill="#e0282e" ${S2}/><path d="M${x} 16 l10 7 l10 -7" fill="none" stroke="#ffd45c" stroke-width="2"/><circle cx="${x + 10}" cy="31" r="4" fill="#ffd45c"/>`;
   }
-  g += `<text x="160" y="60" text-anchor="middle" ${BODY} font-size="13" fill="#55607a">12 ang baos</text>`;
-  for (let i = 0; i < 3; i++) g += `<g transform="translate(${96 + i * 14} ${70 + i * 3})"><rect width="64" height="30" rx="3" fill="#b9a2e6" ${S2}/><text x="32" y="21" text-anchor="middle" ${HEAD} font-size="16" fill="${INK}">$2</text></g>`;
-  g += `<text x="210" y="96" ${BODY} font-size="13" fill="#55607a">$2 notes</text>`;
-  return svg('0 0 324 112', g, 'Twelve red ang bao packets and a stack of 2-dollar notes', 'style="max-width:330px"');
+  g += `<text x="160" y="60" text-anchor="middle" ${BODY} font-size="13" fill="#55607a">12 ang paus</text>`;
+  for (let i = 0; i < 3; i++) g += `<g transform="translate(${96 + i * 14} ${70 + i * 3})"><rect width="64" height="30" rx="3" fill="#b9a2e6" ${S2}/><text x="32" y="21" text-anchor="middle" ${HEAD} font-size="16" fill="${INK}">RM2</text></g>`;
+  g += `<text x="210" y="96" ${BODY} font-size="13" fill="#55607a">old RM2 notes</text>`;
+  return svg('0 0 324 112', g, 'Twelve red ang pau packets and a stack of old 2-ringgit notes', 'style="max-width:330px"');
 })();
 
 const sweetsArt = (() => {
@@ -290,10 +290,10 @@ const t26 = {
   title: 'The Pigeonhole Principle',
   intro: 'Four pigeons, three holes: someone has to share! This simple idea lets you be <b>100% sure</b> of things without checking. The trick is to imagine the <b>unluckiest</b> case.',
   skills: ['Worst-case thinking', 'Division with remainder', 'Finding the boxes'],
-  img: { src: 'img/p4/t26-banner.webp', alt: 'Pigeons resting on an HDB corridor railing' },
+  img: { src: 'img/p4/t26-banner.webp', alt: 'Pigeons resting on the corridor railing of a block of flats' },
   art: bannerArt,
   explore: {
-    setup: 'On the 9th floor of an HDB block in Tampines, Arjun and Aisyah are waiting for the lift. Pillars split the corridor railing into <b>3 sections</b>, A, B and C, and pigeons like to rest there. (Remember: feeding pigeons is not allowed!)',
+    setup: 'On the 9th floor of a block of flats in Seremban, Arjun and Aisyah are waiting for the lift. Pillars split the corridor railing into <b>3 sections</b>, A, B and C, and pigeons like to rest there. (Remember: feeding pigeons is not allowed!)',
     img: { src: 'img/p4/t26-explore.webp', alt: 'Arjun and Aisyah waiting for the lift on a high floor while pigeons perch on the railing' },
     art: exploreArt,
     steps: [
@@ -305,7 +305,7 @@ const t26 = {
         art: () => holes([['g', 'g'], ['g', 'g'], ['g', 'g', 'n']], { labels: ['A', 'B', 'C'], note: '7 ÷ 3 = 2 r 1, so at least 2 + 1 = 3', label: '7 pigeons in 3 sections spread as 2, 2 and 3' }) },
       { who: 'weiming', mood: 'think', text: 'Here\'s a sweeter puzzle! My bag has <b>5 strawberry, 4 orange and 3 lemon</b> sweets. Close your eyes and take some out. How many must you take to be <b>sure</b> of getting 2 of the same flavour?',
         art: bagStep },
-      { who: 'leo', mood: 'teach', text: 'If you\'re lucky, 2 sweets might do. But <b>sure</b> means it must work even for the <b>unluckiest</b> person in Singapore! Unluckiest case: strawberry, orange, lemon, all different. The 3 flavours are the boxes, so the next sweet <b>must</b> match one of them. Answer: <b>4</b> sweets.',
+      { who: 'leo', mood: 'teach', text: 'If you\'re lucky, 2 sweets might do. But <b>sure</b> means it must work even for the <b>unluckiest</b> person in Malaysia! Unluckiest case: strawberry, orange, lemon, all different. The 3 flavours are the boxes, so the next sweet <b>must</b> match one of them. Answer: <b>4</b> sweets.',
         art: () => pickRow(['S', 'O', 'L'], { label: 'Unlucky picks strawberry, orange and lemon; the 4th sweet must match one of them' }) },
       { who: 'aisyah', text: 'And to be sure of <b>2 strawberry</b> sweets? Be very unlucky: all 4 orange and all 3 lemon come out first. Now only strawberries are left, so 2 more sweets give 2 strawberry. That makes 4&nbsp;+&nbsp;3&nbsp;+&nbsp;2&nbsp;=&nbsp;<b>9</b> sweets.',
         art: () => groupRow([{ f: 'O', n: 4 }, { f: 'L', n: 3 }, { f: 'S', n: 2, sure: true }], { label: 'Worst case: all 4 orange, all 3 lemon, then 2 strawberry' }) },
@@ -326,7 +326,7 @@ const t26 = {
         holes([['p', 'p', 'p'], ['p', 'p'], ['p', 'p'], ['p', 'p']], { item: 'puff', bw: 56, gap: 10, label: 'Nine curry puffs packed 3, 2, 2, 2', max: 240 }),
         'Why is it sure? If every box had 2 or fewer, there would be at most 4 × 2 = 8 curry puffs. But there are 9! So <b>some box has 3 or more</b> curry puffs.',
         'The other sentences are not sure: she could pack 9, 0, 0, 0 (so not every box has 2), or 3, 2, 2, 2 (no box is empty, and no box has 4).'] },
-    { id: 'b', level: 1, type: 'blanks', prompt: 'Mrs Pillai\'s P4 class has <b>38</b> pupils. Without knowing anyone\'s birthday, what is the <b>biggest</b> number that makes this sentence <b>sure</b> to be true?<br>"At least ☐ pupils in the class were born in the same month."',
+    { id: 'b', level: 1, type: 'blanks', prompt: 'Mrs Pillai\'s Year 4 class has <b>38</b> pupils. Without knowing anyone\'s birthday, what is the <b>biggest</b> number that makes this sentence <b>sure</b> to be true?<br>"At least ☐ pupils in the class were born in the same month."',
       template: '38 ÷ 12 = {0} remainder {1}<br>At least {2} pupils were born in the same month.', blanks: [{ answer: 3, size: 'sm' }, { answer: 2, size: 'sm' }, { answer: 4, size: 'sm' }],
       hint: 'The 12 months are the boxes. Spread the 38 birthdays over the 12 months as evenly as possible.',
       solution: ['The 12 months are the boxes, and the 38 pupils are the items.', '38 ÷ 12 = 3 remainder 2. If every month had only 3 birthdays, that would be just 12 × 3 = 36 pupils.',
@@ -335,11 +335,11 @@ const t26 = {
     { id: 'c', level: 1, type: 'blanks', prompt: 'It is 6.15 a.m. Jun Jie does not want to switch on the light and wake his little brother. His drawer has <b>12 white</b> socks and <b>10 black</b> socks, all mixed up, and in the dark he cannot tell the colours apart. What is the smallest number of socks he must take out to be <b>sure</b> of getting a matching pair (2 socks of the same colour)?',
       art: drawerArt,
       template: '{0} socks', blanks: [{ answer: 3, size: 'sm' }],
-      hint: 'Be the unluckiest boy in Singapore! How many socks could he take out and still have no matching pair?',
+      hint: 'Be the unluckiest boy in Malaysia! How many socks could he take out and still have no matching pair?',
       solution: ['There are only 2 colours, white and black. These are the boxes.', 'Unluckiest case: his first 2 socks are 1 white and 1 black. No pair yet!',
         pickRow(['W', 'B'], { kind: 'sock', sp: 70, r: 16, label: 'Unlucky picks: one white sock and one black sock; the 3rd sock must match one of them', max: 220 }),
         'The 3rd sock must be white or black, so it matches one of them.', 'He must take out <b>3</b> socks. (2 socks might be enough if he is lucky, but that is not <b>sure</b>.)'] },
-    { id: 'd', level: 2, type: 'blanks', prompt: 'For a Racial Harmony Day art project, Mr Rahman puts ice-cream sticks in a box: <b>15 red, 15 yellow, 15 green and 15 blue</b>. Nurul takes sticks out without looking. How many must she take out to be <b>sure</b> of getting <b>3</b> sticks of the same colour?',
+    { id: 'd', level: 2, type: 'blanks', prompt: 'For a Malaysia Day art project, Mr Rahman puts ice-cream sticks in a box: <b>15 red, 15 yellow, 15 green and 15 blue</b>. Nurul takes sticks out without looking. How many must she take out to be <b>sure</b> of getting <b>3</b> sticks of the same colour?',
       art: stickArt,
       template: 'Unluckiest case: the most sticks she can take without getting 3 of one colour is {0}.<br>So she must take {1} sticks to be sure.', blanks: [{ answer: 8 }, { answer: 9 }],
       hint: 'In the unluckiest case she takes as many sticks as possible without 3 of any colour. How many of each colour can she have?',
@@ -355,14 +355,14 @@ const t26 = {
         'So there are 9 − 3 + 1 = <b>7</b> possible scores. These are the 7 boxes.',
         '30 ÷ 7 = 4 remainder 2. Even if the scores are spread out as evenly as possible (4 players for each score), 2 players are left over.',
         'So at least 4 + 1 = <b>5</b> players got the same score.'] },
-    { id: 'f', level: 2, type: 'blanks', prompt: 'At Chinese New Year, Ah Ma has a stack of <b>$2 notes</b> and <b>12</b> ang baos. Her grandchildren help to put every note into an ang bao, any way they like. Ah Ma says: "However you pack them, at least one ang bao will have <b>$10 or more</b>." She is right. What is the <b>smallest</b> number of $2 notes she could have?',
+    { id: 'f', level: 2, type: 'blanks', prompt: 'At Chinese New Year, Ah Ma has a stack of <b>old RM2 notes</b> from her money collection and <b>12</b> ang paus. Her grandchildren help to put every note into an ang pau, any way they like. Ah Ma says: "However you pack them, at least one ang pau will have <b>RM10 or more</b>." She is right. What is the <b>smallest</b> number of RM2 notes she could have?',
       art: angbaoArt,
-      template: '$10 = {0} notes of $2<br>Smallest number of notes: {1}<br>That is ${2} altogether.', blanks: [{ answer: 5, size: 'sm' }, { answer: 49 }, { answer: 98 }],
-      hint: 'Think of the unluckiest packing for Ah Ma: what is the greatest number of notes they could pack so that <b>every</b> ang bao has less than $10?',
-      solution: ['$10 = 5 notes of $2. So Ah Ma is promising that some ang bao has at least 5 notes.',
-        'Unluckiest case for Ah Ma: every ang bao gets only 4 notes ($8). That uses 12 × 4 = 48 notes, and no ang bao has $10.',
-        'So with 48 notes (or fewer), Ah Ma could be wrong. With one more note, some ang bao must get a 5th note.',
-        'The smallest number is 48 + 1 = <b>49</b> notes, which is 49 × $2 = <b>$98</b>.'] },
+      template: 'RM10 = {0} notes of RM2<br>Smallest number of notes: {1}<br>That is RM{2} altogether.', blanks: [{ answer: 5, size: 'sm' }, { answer: 49 }, { answer: 98 }],
+      hint: 'Think of the unluckiest packing for Ah Ma: what is the greatest number of notes they could pack so that <b>every</b> ang pau has less than RM10?',
+      solution: ['RM10 = 5 notes of RM2. So Ah Ma is promising that some ang pau has at least 5 notes.',
+        'Unluckiest case for Ah Ma: every ang pau gets only 4 notes (RM8). That uses 12 × 4 = 48 notes, and no ang pau has RM10.',
+        'So with 48 notes (or fewer), Ah Ma could be wrong. With one more note, some ang pau must get a 5th note.',
+        'The smallest number is 48 + 1 = <b>49</b> notes, which is 49 × RM2 = <b>RM98</b>.'] },
     { id: 'g', level: 3, type: 'blanks', prompt: 'Priya is packing Deepavali goodie bags. Her bag of sweets has <b>8 orange</b>, <b>6 lemon</b> and <b>5 strawberry</b> sweets. She takes sweets out without looking.<br>(i) How many must she take out to be <b>sure</b> of getting at least <b>2 strawberry</b> sweets?<br>(ii) How many must she take out to be <b>sure</b> of getting at least <b>one of each</b> flavour?',
       art: sweetsArt,
       template: '(i) {0} sweets<br>(ii) {1} sweets', blanks: [{ answer: 16 }, { answer: 15 }],
@@ -374,7 +374,7 @@ const t26 = {
         groupRow([{ f: 'O', n: 8 }, { f: 'L', n: 6 }, { f: 'S', n: 1, sure: true }], { label: 'Worst case for (ii): 8 orange, 6 lemon, then 1 strawberry' }),
         'The 15th sweet must be strawberry, and then she has all three flavours: <b>15</b> sweets.',
         'Careful: 3 sweets is the <i>lucky</i> answer, not the <i>sure</i> one!'] },
-    { id: 'h', level: 3, type: 'blanks', prompt: 'At a community centre games day, Daniel lays <b>10</b> number cards, 1 to 10, face down. Farah picks cards without looking. What is the <b>smallest</b> number of cards she must pick to be <b>sure</b> that two of her cards add up to <b>11</b>?',
+    { id: 'h', level: 3, type: 'blanks', prompt: 'At a community hall games day, Bah Tuan lays <b>10</b> number cards, 1 to 10, face down. Farah picks cards without looking. What is the <b>smallest</b> number of cards she must pick to be <b>sure</b> that two of her cards add up to <b>11</b>?',
       art: cardArt,
       template: '{0} cards', blanks: [{ answer: 6, size: 'sm' }],
       hint: 'Pair up the cards that add up to 11: 1 + 10, 2 + 9, … How many pairs are there? Make each pair a box.',
@@ -383,7 +383,7 @@ const t26 = {
         'Unluckiest case: she picks one card from each box, for example 1, 2, 3, 4 and 5. No two of these add up to 11.',
         'Her 6th card must go into a box that already has a card, and that completes a pair that adds up to 11.',
         'She must pick <b>6</b> cards.'] },
-    { id: 'i', level: 3, type: 'blanks', prompt: 'For National Day, Chloe\'s class colours a long paper banner with <b>2 rows</b> of squares, so each column has a top square and a bottom square. They use <b>red, white and yellow</b>, and in every column the top and bottom squares must be <b>different</b> colours.<br>(i) How many different ways are there to colour one column?<br>(ii) What is the smallest number of columns a banner must have to be <b>sure</b> that two columns are coloured exactly the same way?<br>(iii) Chloe\'s banner has <b>20</b> columns. What is the <b>biggest</b> number that makes this sentence <b>sure</b> to be true? "At least ☐ columns are coloured exactly the same way."',
+    { id: 'i', level: 3, type: 'blanks', prompt: 'For Hari Merdeka, Dayang\'s class colours a long paper banner with <b>2 rows</b> of squares, so each column has a top square and a bottom square. They use <b>red, white and yellow</b>, and in every column the top and bottom squares must be <b>different</b> colours.<br>(i) How many different ways are there to colour one column?<br>(ii) What is the smallest number of columns a banner must have to be <b>sure</b> that two columns are coloured exactly the same way?<br>(iii) Dayang\'s banner has <b>20</b> columns. What is the <b>biggest</b> number that makes this sentence <b>sure</b> to be true? "At least ☐ columns are coloured exactly the same way."',
       art: bannerStrip,
       template: '(i) {0} ways<br>(ii) {1} columns<br>(iii) At least {2} columns', blanks: [{ answer: 6, size: 'sm' }, { answer: 7, size: 'sm' }, { answer: 4, size: 'sm' }],
       hint: 'The top square can be any of the 3 colours, and then the bottom square must be one of the other 2. The different column patterns are the boxes.',
@@ -393,7 +393,7 @@ const t26 = {
         '(iii) 20 columns in 6 boxes: 20 ÷ 6 = 3 remainder 2. Even if the patterns are shared out as evenly as possible (3 columns each), 2 columns are left over.',
         'So some pattern is used at least 3 + 1 = <b>4</b> times.'] },
   ],
-  adult: 'Links to school work: the pigeonhole principle is <b>not</b> in the MOE primary syllabus, so this topic is <b>enrichment</b> (it appears often in primary maths olympiad-style competitions). It builds on <b>division with remainder</b> (P3–P4 Whole Numbers): items ÷ boxes = <i>q</i> remainder <i>r</i>, so some box has at least <i>q</i> + 1 when <i>r</i> is not 0 (and at least <i>q</i> when <i>r</i> = 0). The second big idea is <b>worst-case thinking</b>: to be <i>sure</i>, picture the unluckiest picks, then add one more. Common mistakes: giving the <i>lucky</i> answer (for example 2 socks instead of 3); forgetting the "+ 1"; adding 1 even when the remainder is 0 (12 items in 4 boxes only promises 3, not 4); in "sure of 2 strawberry" questions, forgetting that every sweet of the <i>other</i> flavours can come out first; and miscounting the boxes (scores from 3 to 9 give 7 boxes, not 6). Tips: as with model drawing, get your child to <b>draw the boxes</b> (months, colours, scores) and share the items out unit by unit, so the leftover "remainder" items can be seen. Then act it out with a real bag of sweets. Let your child play the "unlucky picker" who tries as hard as possible <i>not</i> to get a pair, and see that the next pick always breaks the streak.',
+  adult: 'Links to school work: the pigeonhole principle (prinsip sarang merpati) is <b>not</b> in KSSR Mathematics, so this topic is <b>enrichment (KBAT)</b>, beyond the KSSR Year 4 content (it appears often in primary maths olympiad-style competitions). It builds on <b>division with remainder</b> (KSSR Year 2 to Year 4, Whole Numbers and Operations): items ÷ boxes = <i>q</i> remainder <i>r</i>, so some box has at least <i>q</i> + 1 when <i>r</i> is not 0 (and at least <i>q</i> when <i>r</i> = 0). The second big idea is <b>worst-case thinking</b>: to be <i>sure</i>, picture the unluckiest picks, then add one more. Common mistakes: giving the <i>lucky</i> answer (for example 2 socks instead of 3); forgetting the "+ 1"; adding 1 even when the remainder is 0 (12 items in 4 boxes only promises 3, not 4); in "sure of 2 strawberry" questions, forgetting that every sweet of the <i>other</i> flavours can come out first; and miscounting the boxes (scores from 3 to 9 give 7 boxes, not 6). Tips: as with a bar model (model bar), get your child to <b>draw the boxes</b> (months, colours, scores) and share the items out unit by unit, so the leftover "remainder" items can be seen. Then act it out with a real bag of sweets. Let your child play the "unlucky picker" who tries as hard as possible <i>not</i> to get a pair, and see that the next pick always breaks the streak.',
 };
 
 export default { t26 };

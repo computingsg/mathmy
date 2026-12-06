@@ -1,4 +1,4 @@
-// P5 Unit 1 · Number Sense — original content, Singapore context.
+// P5 Unit 1 · Number Sense — original content, Malaysian context.
 // Topic: the whole part [x] and the decimal part {x} of a number (Gauss's brackets / the floor function).
 import * as A from '../../art.js';
 import { frac } from '../../format.js';
@@ -27,7 +27,7 @@ function wholeDecLine(x, a, b, label = '') {
   `Number line: ${x} lies between ${n} and ${n + 1}`, 'style="max-width:420px"');
 }
 
-// Six-hole kueh boxes: `full` complete boxes and `left` loose pieces.
+// Six-hole kuih boxes: `full` complete boxes and `left` loose pieces.
 function kuehBoxes(full, left) {
   const box = (x, y) => `<g transform="translate(${x} ${y})"><rect width="70" height="48" rx="8" fill="#fff4d1" stroke="${A.ink}" stroke-width="2.5"/>${[0, 1, 2].map(c => [0, 1].map(r => `<circle cx="${14 + c * 21}" cy="${13 + r * 22}" r="8" fill="#3dbb6b" stroke="${A.ink}" stroke-width="2"/><circle cx="${12 + c * 21}" cy="${10 + r * 22}" r="2" fill="#fff" opacity=".8"/>`).join('')).join('')}</g>`;
   let g = '';
@@ -35,7 +35,7 @@ function kuehBoxes(full, left) {
   const rows = Math.ceil(full / 4);
   for (let j = 0; j < left; j++) g += `<circle cx="${30 + j * 22}" cy="${30 + rows * 58}" r="8" fill="#3dbb6b" stroke="${A.ink}" stroke-width="2"/>`;
   return svg(`0 0 340 ${48 + rows * 58}`, g + `<text x="${40 + left * 22}" y="${36 + rows * 58}" font-family="Nunito, sans-serif" font-weight="800" font-size="15" fill="#d6453a">${left} left over</text>`,
-    `${full} full boxes of 6 kueh and ${left} left over`, 'style="max-width:380px"');
+    `${full} full boxes of 6 kuih and ${left} left over`, 'style="max-width:380px"');
 }
 
 const t01 = {
@@ -72,7 +72,7 @@ const t01 = {
       answer: [1, 2, 3, 5],
       hint: W('x') + ' keeps only the whole-number part (it never rounds up). ' + D('x') + ' keeps <b>everything</b> after the decimal point. Change fractions to decimals first.',
       solution: [W('6.8') + ' = 6, not 7 (no rounding up). ✗', W('40.07') + ' = 40 ✓', F(5, 8) + ' = 0.625, so its whole part is 0 ✓', F(9, 4) + ' = 2.25, so its decimal part is 0.25 ✓', D('0.384') + ' = 0.384, not 0.3 (keep every decimal digit) ✗', '36 is a whole number, so its decimal part is 0 ✓'] },
-    { id: 'b', level: 1, type: 'blanks', prompt: 'A bakery in Tiong Bahru packs <b>75 kaya puffs</b> into boxes of <b>8</b>.',
+    { id: 'b', level: 1, type: 'blanks', prompt: 'A bakery in Ipoh packs <b>75 kaya puffs</b> into boxes of <b>8</b>.',
       template: 'Number of <b>full</b> boxes = ' + W('75 ÷ 8') + ' = {0}<br>Kaya puffs left over = {1}',
       blanks: [{ answer: 9, label: 'full boxes' }, { answer: 3, label: 'left over' }],
       hint: '75 ÷ 8 = 9.375. Take the whole part. Then work out how many puffs are in the full boxes.',
@@ -82,21 +82,21 @@ const t01 = {
       blanks: [{ answer: 7 }, { answer: 12 }, { answer: 2.75 }],
       hint: 'In the first one, subtract inside the bracket first. In the second, take the whole part first, then multiply.',
       solution: ['12.6 − 4.9 = 7.7, and ' + W('7.7') + ' = <b>7</b>.', W('4.5') + ' = 4, so 3 × 4 = <b>12</b>.', 'Whole part + decimal part = the number itself: 2 + 0.75 = <b>2.75</b>.'] },
-    { id: 'd', level: 2, type: 'blanks', prompt: 'Mdm Chua cuts 3 lengths of batik cloth, each <b>2.6 m</b> long. Compare these two calculations.',
+    { id: 'd', level: 2, type: 'blanks', prompt: 'Puan Zainab cuts 3 lengths of batik cloth, each <b>2.6 m</b> long. Compare these two calculations.',
       template: W('2.6 × 3') + ' = {0}<br>3 × ' + W('2.6') + ' = {1}',
       blanks: [{ answer: 7 }, { answer: 6 }],
       hint: 'In the first, multiply first, then take the whole part. In the second, take the whole part of 2.6 first.',
       solution: ['2.6 × 3 = 7.8, and ' + W('7.8') + ' = <b>7</b>. (She has 7 whole metres of cloth altogether.)', W('2.6') + ' = 2, and 3 × 2 = <b>6</b>. (Each piece has only 2 whole metres.)', 'The answers are different, so where you put the bracket matters!'] },
-    { id: 'e', level: 2, type: 'mcq', prompt: '<b>230 pupils</b> are going to Sentosa. Each bus can take <b>45 pupils</b>. Which calculation gives the number of buses <b>needed</b>?',
+    { id: 'e', level: 2, type: 'mcq', prompt: '<b>230 pupils</b> are going to Zoo Negara. Each bus can take <b>45 pupils</b>. Which calculation gives the number of buses <b>needed</b>?',
       options: [W('230 ÷ 45'), W('230 ÷ 45') + ' + 1', '230 ÷ 45, rounded to the nearest whole number', D('230 ÷ 45') + ' × 45'],
       answer: 1,
       hint: '230 ÷ 45 = 5.11… Five buses carry 225 pupils. Are there pupils left behind?',
       solution: ['230 ÷ 45 = 5.11…, so ' + W('230 ÷ 45') + ' = 5 buses can be filled.', '5 full buses carry 225 pupils, so 5 pupils are left over. They need one more bus.', 'Buses needed = ' + W('230 ÷ 45') + ' + 1 = <b>6</b>. (Rounding gives 5, which leaves pupils behind! ' + D('230 ÷ 45') + ' × 45 gives the 5 pupils left over, not the number of buses.)'] },
-    { id: 'f', level: 2, type: 'blanks', prompt: 'An HDB car park charges <b>$0.60 for every 30 minutes or part of 30 minutes</b>. Uncle Lim parks from 9.40 a.m. to 11.50 a.m. How much does he pay?',
-      template: 'He pays ${0}',
+    { id: 'f', level: 2, type: 'blanks', prompt: 'A car park in Seremban charges <b>RM0.60 for every 30 minutes or part of 30 minutes</b>. Uncle Lim parks from 9.40 a.m. to 11.50 a.m. How much does he pay?',
+      template: 'He pays RM{0}',
       blanks: [{ answer: 3 }],
       hint: 'How many minutes is he parked? Any part of a 30-minute block is charged as a whole block.',
-      solution: ['9.40 a.m. to 11.50 a.m. is 2 h 10 min = 130 minutes.', '130 ÷ 30 = 4.33…, so ' + W('130 ÷ 30') + ' = 4 full blocks, plus a part block.', 'He is charged for 4 + 1 = 5 blocks.', '5 × $0.60 = <b>$3.00</b>'] },
+      solution: ['9.40 a.m. to 11.50 a.m. is 2 h 10 min = 130 minutes.', '130 ÷ 30 = 4.33…, so ' + W('130 ÷ 30') + ' = 4 full blocks, plus a part block.', 'He is charged for 4 + 1 = 5 blocks.', '5 × RM0.60 = <b>RM3.00</b>'] },
     { id: 'g', level: 2, type: 'blanks', prompt: 'You know that ' + W('x') + ' = 2 and ' + W('y') + ' = 5. What are the smallest and largest possible values of ' + W('x + y') + '?',
       template: 'Smallest: {0} &nbsp; Largest: {1}',
       blanks: [{ answer: 7, label: 'smallest' }, { answer: 8, label: 'largest' }],
@@ -113,7 +113,7 @@ const t01 = {
       hint: 'Call the whole part n. Then 2 × ' + D('x') + ' = 7.4 − n. Since ' + D('x') + ' is between 0 and 1, 2 × ' + D('x') + ' must be at least 0 and less than 2. Which whole numbers n make that true?',
       solution: ['Let n = ' + W('x') + '. Then 2 × ' + D('x') + ' = 7.4 − n.', '0 ≤ ' + D('x') + ' &lt; 1, so 0 ≤ 7.4 − n &lt; 2. Only n = 6 or n = 7 work.', 'n = 6: 2 × ' + D('x') + ' = 1.4, so ' + D('x') + ' = 0.7 and x = <b>6.7</b>.', 'n = 7: 2 × ' + D('x') + ' = 0.4, so ' + D('x') + ' = 0.2 and x = <b>7.2</b>.', 'Check: 6 + 2 × 0.7 = 7.4 ✓ and 7 + 2 × 0.2 = 7.4 ✓'] },
   ],
-  adult: '<b>Syllabus link:</b> builds on P4–P5 decimals, division with remainder and rounding to the nearest whole number. The brackets themselves are <b>enrichment</b>: [x] is the <i>floor function</i>, usually written ⌊x⌋ and met properly in secondary school and beyond. Here we only use positive numbers.<br><b>Why it matters:</b> real-life "or part thereof" rules (car-park charges, taxi fares, postage) and "how many full boxes / how many buses" problems are exactly this idea.<br><b>Common mistakes:</b> treating [x] as rounding ([6.8] is 6, not 7); taking the whole part of each term instead of working inside first ([2.6 × 3] ≠ 3 × [2.6]); forgetting the "+1" when asked how many are <i>needed</i>.<br><b>Tip:</b> link {x} back to the remainder: for 50 ÷ 6, {8.333…} × 6 = 2, the remainder.',
+  adult: '<b>KSSR link:</b> builds on KSSR Mathematics Year 4–5 decimals, division with remainder and rounding to the nearest whole number. The brackets themselves are <b>Enrichment (KBAT)</b>, beyond the KSSR Year 5 content: [x] is the <i>floor function</i>, usually written ⌊x⌋ and met properly in secondary school (Form) and beyond. Here we only use positive numbers.<br><b>Why it matters:</b> real-life "or part thereof" rules (car-park charges, e-hailing and taxi fares, postage) and "how many full boxes / how many buses" problems are exactly this idea.<br><b>Common mistakes:</b> treating [x] as rounding ([6.8] is 6, not 7); taking the whole part of each term instead of working inside first ([2.6 × 3] ≠ 3 × [2.6]); forgetting the "+1" when asked how many are <i>needed</i>.<br><b>Tip:</b> link {x} back to the remainder: for 50 ÷ 6, {8.333…} × 6 = 2, the remainder.',
 };
 
 export default { p5t01: t01 };

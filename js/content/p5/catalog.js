@@ -1,6 +1,6 @@
-// Primary 5 course map. The topic list follows the structure of the source workbook (topics only);
-// all questions, stories and art in this site are original and set in Singapore.
-// Topic ids carry a "p5" prefix so they never clash with the P4 topics (progress is stored by id).
+// Year 5 course map. The topic list follows the structure of the source workbook (topics only);
+// all questions, stories and art in this site are original and set in Malaysia.
+// Topic ids carry a "p5" prefix so they never clash with the Year 4 topics (progress is stored by id).
 export const PARTS = [
   { id: 'A', title: 'Maths Abilities', blurb: 'Grow your number sense, calculation power, spatial sense, logical thinking and modelling skills.', color: '#0f9d94' },
   { id: 'B', title: 'Maths Methods', blurb: 'Master problem-solving methods: diagrams, supposition, equations, counting principles and worst-case thinking.', color: '#ff6b5b' },
@@ -19,7 +19,7 @@ export const UNITS = [
       { id: 'p5t06', n: 6, title: 'Divisibility Detective' },
       { id: 'p5t07', n: 7, title: 'Decimal Shortcuts' },
       { id: 'p5t08', n: 8, title: 'Make-Your-Own Operations' },
-      { id: 'p5S1', n: 'Story', title: 'Maths Story: Climbing the Void Deck Stairs', feature: true },
+      { id: 'p5S1', n: 'Story', title: 'Maths Story: Climbing the Block Stairs', feature: true },
     ] },
   { id: 3, part: 'A', title: 'Seeing Shapes', icon: 'geometry', color: '#7b61ff',
     topics: [
@@ -54,7 +54,7 @@ export const UNITS = [
     topics: [
       { id: 'p5t20', n: 20, title: 'Journey Problems with Equations' },
       { id: 'p5t21', n: 21, title: 'Heads and Legs with Equations' },
-      { id: 'p5S3', n: 'Story', title: 'Maths Story: Counting Across the Canal', feature: true },
+      { id: 'p5S3', n: 'Story', title: 'Maths Story: Counting Across the River', feature: true },
     ] },
   { id: 9, part: 'B', title: 'Addition Principle', icon: 'add', color: '#3dbb6b',
     topics: [

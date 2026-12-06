@@ -1,4 +1,4 @@
-// P2 Unit 2 · Sense of Size — original content, Singapore context.
+// P2 Unit 2 · Sense of Size — original content, Malaysian context.
 // Topics: units of length (cm, m); units of mass (g, kg) with balance puzzles.
 import { svg, T, INK } from './draw.js';
 
@@ -44,8 +44,8 @@ const t02 = {
   skills: ['Choose cm or m', '1 m = 100 cm', 'Check that it makes sense'],
   img: { src: 'img/p2/t02-banner.webp', alt: 'Children in a classroom measuring things: two measure a desk with a ruler and two boys stretch a tape measure up a doorway.' },
   explore: {
-    setup: 'Arjun writes in his diary: "My pencil is <b>15 m</b> long and my classroom door is <b>2 cm</b> tall." Chloe laughs. What has Arjun mixed up?',
-    img: { src: 'img/p2/t02-explore.webp', alt: 'Arjun writes carefully in his diary while Chloe, beside him, laughs.' },
+    setup: 'Arjun writes in his diary: "My pencil is <b>15 m</b> long and my classroom door is <b>2 cm</b> tall." Dayang laughs. What has Arjun mixed up?',
+    img: { src: 'img/p2/t02-explore.webp', alt: 'Arjun writes carefully in his diary while Dayang, beside him, laughs.' },
     art: () => ruler(15, 15, { name: 'pencil', label: 'A pencil lying along a ruler from 0 to 15 centimetres' }),
     steps: [
       { who: 'chloe', mood: 'happy', text: 'A pencil as long as 15 metres? That\'s longer than a bus!' },
@@ -76,7 +76,7 @@ const t02 = {
     { id: 'd', level: 2, type: 'blanks', prompt: 'Aisyah is <b>1 m 28 cm</b> tall. How tall is she in centimetres?',
       template: '{0} cm', blanks: [{ answer: 128 }],
       hint: '1 m = 100 cm. Add the 28 cm.', solution: ['1 m 28 cm = 100 cm + 28 cm = <b>128 cm</b>.'] },
-    { id: 'e', level: 2, type: 'blanks', prompt: 'A ribbon is <b>2 m</b> long. Chloe cuts it into <b>4</b> equal pieces. How long is each piece?',
+    { id: 'e', level: 2, type: 'blanks', prompt: 'A ribbon is <b>2 m</b> long. Dayang cuts it into <b>4</b> equal pieces. How long is each piece?',
       template: '{0} cm', blanks: [{ answer: 50 }],
       hint: 'Change 2 m into cm first.', solution: ['2 m = 200 cm.', '200 cm ÷ 4 = <b>50 cm</b>.'] },
     { id: 'f', level: 2, type: 'blanks', prompt: 'Wei Ming joins a <b>1 m 60 cm</b> rope and an <b>80 cm</b> rope end to end. How long is the new rope?',
@@ -93,7 +93,7 @@ const t02 = {
       template: 'about {0} m', blanks: [{ answer: 12 }],
       hint: 'Two strides make 100 cm = 1 m.', solution: ['2 strides = 100 cm = 1 m.', '24 strides = 12 lots of 2 strides = <b>12 m</b>.'] },
   ],
-  adult: '<b>Syllabus link:</b> MOE <b>P2</b> Measurement: length in metres and centimetres, comparing and ordering lengths. Converting compound units (2 m 40 cm = 240 cm) is P3 work, so it appears here only in ★★ and ★★★ questions.<br><b>Common mistakes:</b> writing 2 m 5 cm as 25 cm; choosing a unit without picturing the real object.<br><b>Tip:</b> keep "benchmarks" in mind: a finger is about 1 cm, a big step or a door width is about 1 m.',
+  adult: '<b>Syllabus link:</b> Within KSSR Mathematics <b>Year 2</b> (Measurement and Geometry: length in metres and centimetres, comparing, ordering and converting units). Mixed units such as 2 m 40 cm = 240 cm get more practice in Year 3, so they appear here only in ★★ and ★★★ questions.<br><b>Common mistakes:</b> writing 2 m 5 cm as 25 cm; choosing a unit without picturing the real object.<br><b>Tip:</b> keep "benchmarks" in mind: a finger is about 1 cm, a big step or a door width is about 1 m.',
 };
 
 // ---------- t03 · Units of mass ----------
@@ -104,7 +104,7 @@ const t03 = {
   skills: ['Choose g or kg', '1 kg = 1000 g', 'Swap things that balance'],
   img: { src: 'img/p2/t03-banner.webp', alt: 'A smiling uncle behind a fruit stall with a pan balance, oranges, mangoes, papayas and pineapples.' },
   explore: {
-    setup: 'At the wet market, Aisyah sees a balance. <b>3 oranges</b> balance <b>1 mango</b>, and <b>2 mangoes</b> balance <b>1 papaya</b>. How many oranges would balance the papaya?',
+    setup: 'At the pasar pagi (morning market) in Kuantan, Aisyah sees a balance. <b>3 oranges</b> balance <b>1 mango</b>, and <b>2 mangoes</b> balance <b>1 papaya</b>. How many oranges would balance the papaya?',
     img: { src: 'img/p2/t03-explore.webp', alt: 'Aisyah watches a pan balance at a market stall: three oranges on one pan balance one mango on the other.' },
     art: () => balance(many('orange', 3), many('mango', 1), { label: 'A balance with 3 oranges on the left and 1 mango on the right, level' }) + balance(many('mango', 2), many('papaya', 1), { label: 'A balance with 2 mangoes on the left and 1 papaya on the right, level' }),
     steps: [
@@ -122,7 +122,7 @@ const t03 = {
     { title: 'Swap on a balance', text: 'If A balances B, you can replace A with B anywhere.' },
   ],
   practice: [
-    { id: 'a', level: 1, type: 'mcq', prompt: 'Which is about the mass of a <b>bag of rice</b> from the supermarket?',
+    { id: 'a', level: 1, type: 'mcq', prompt: 'Which is about the mass of a <b>bag of rice</b> from the kedai runcit (grocery shop)?',
       options: ['5 g', '50 g', '5 kg', '500 kg'], answer: 2,
       hint: 'You can carry a bag of rice, but it feels heavy.',
       solution: ['5 g and 50 g are lighter than an egg.', '500 kg is heavier than a cow. A bag of rice is about <b>5 kg</b>.'] },
@@ -154,7 +154,7 @@ const t03 = {
       template: '{0} oranges', blanks: [{ answer: 6 }],
       hint: 'First find how many oranges balance one mango.', solution: ['1 mango = 1 orange + 1 apple = 1 orange + 2 oranges = 3 oranges.', '1 papaya = 2 mangoes = 2 × 3 = <b>6 oranges</b>.'] },
   ],
-  adult: '<b>Syllabus link:</b> MOE <b>P2</b> Measurement: mass in kilograms and grams, comparing masses. Conversion between kg and g is formally P3.<br><b>Common mistakes:</b> thinking big things are always heavy (a big balloon is light); writing 2 kg 300 g as 2300 kg or 23 g.<br><b>Tip:</b> the balance puzzles train the idea of substitution, which children will meet again in "Shapes That Stand for Numbers" (Topic 16).',
+  adult: '<b>Syllabus link:</b> Within KSSR Mathematics <b>Year 2</b> (Measurement and Geometry: mass in kilograms and grams, comparing masses). Converting mixed units (2 kg 300 g = 2300 g) gets more practice in Year 3.<br><b>Common mistakes:</b> thinking big things are always heavy (a big balloon is light); writing 2 kg 300 g as 2300 kg or 23 g.<br><b>Tip:</b> the balance puzzles train the idea of substitution, which children will meet again in "Shapes That Stand for Numbers" (Topic 16).',
 };
 
 export default { p2t02: t02, p2t03: t03 };

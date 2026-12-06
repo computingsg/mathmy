@@ -3,18 +3,19 @@
 //   { title, intro, slider: { min, max, step, value, label, unit }, view: x => ({ svg, readout, note }) }
 // view() returns HTML strings; `note` (optional) is a short message shown when x hits something worth noticing.
 // The drawing helpers below (lineGraph, track, fillBar) keep every explorer in the site's flat style.
+import { t } from './i18n.js';
 const INK = '#23304a';
 const F = 'font-family="Nunito, sans-serif" font-weight="800"';
 const txt = (x, y, s, { size = 14, fill = INK, anchor = 'middle' } = {}) =>
   `<text x="${x}" y="${y}" font-size="${size}" fill="${fill}" text-anchor="${anchor}" ${F}>${s}</text>`;
 const round = v => Math.round(v * 100) / 100;
-export const money = v => '$' + (Number.isInteger(round(v)) ? round(v) : round(v).toFixed(2));
+export const money = v => 'RM' + (Number.isInteger(round(v)) ? round(v) : round(v).toFixed(2));
 
 export function mountExplorer(root, ex) {
   const s = ex.slider;
   root.classList.add('explorer');
   root.innerHTML = `
-    <div class="ex-head"><span class="ex-badge">Explore</span> <b>${ex.title || 'Play with it'}</b></div>
+    <div class="ex-head"><span class="ex-badge">${t('Explore')}</span> <b>${ex.title || t('Play with it')}</b></div>
     ${ex.intro ? `<p class="ex-intro">${ex.intro}</p>` : ''}
     <div class="ex-pic"></div>
     <label class="ex-slider"><span class="ex-lab">${s.label}</span>
@@ -54,7 +55,7 @@ export function mountExplorer(root, ex) {
 
 // Cost (or distance) against x for several straight lines, with a marker at the current x.
 // lines: [{ label, color, f }]; fmtY formats the dot labels (default money).
-export function lineGraph({ x, xMax, yMax, xStep, yStep, xLabel, yLabel, lines, fmtY = money, label = 'Graph' }) {
+export function lineGraph({ x, xMax, yMax, xStep, yStep, xLabel, yLabel, lines, fmtY = money, label = t('Graph') }) {
   const W = 540, H = 336, L = 70, R = 515, T0 = 22, B = 272;
   const sx = v => L + v / xMax * (R - L), sy = v => B - v / yMax * (B - T0);
   let g = '';
@@ -71,7 +72,7 @@ export function lineGraph({ x, xMax, yMax, xStep, yStep, xLabel, yLabel, lines, 
   const ys = lines.map(ln => ln.f(x));
   if (ys.every(v => Math.abs(v - ys[0]) < 1e-9)) {
     const cy = sy(ys[0]), right = sx(x) < R - 120;
-    g += `<circle cx="${sx(x)}" cy="${cy}" r="9" fill="#ffc94a" stroke="${INK}" stroke-width="2.5"/>` + txt(sx(x) + (right ? 14 : -14), cy + 26, 'Both ' + fmtY(ys[0]), { size: 18, anchor: right ? 'start' : 'end' });
+    g += `<circle cx="${sx(x)}" cy="${cy}" r="9" fill="#ffc94a" stroke="${INK}" stroke-width="2.5"/>` + txt(sx(x) + (right ? 14 : -14), cy + 26, t('Both {0}', fmtY(ys[0])), { size: 18, anchor: right ? 'start' : 'end' });
     return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${label}" data-px0="${L}" data-px1="${R}" style="max-width:560px;width:100%;height:auto;display:block;touch-action:pan-y;cursor:ew-resize">${g}</svg>`;
   }
   lines.forEach((ln, i) => {
@@ -85,7 +86,7 @@ export function lineGraph({ x, xMax, yMax, xStep, yStep, xLabel, yLabel, lines, 
 }
 
 // A straight path with a start point and movers: marks = [{ at, label, color }]; length in the path's units.
-export function track({ length, step, unit, marks, start = 'School', label = 'Track' }) {
+export function track({ length, step, unit, marks, start = t('School'), label = t('Track') }) {
   const W = 540, L = 40, R = 505, y = 70, sx = v => L + Math.min(v, length) / length * (R - L);
   let g = `<rect x="${L}" y="${y - 9}" width="${R - L}" height="18" rx="9" fill="#e8eef6"/>`;
   for (let v = 0; v <= length + 1e-9; v += step) g += `<path d="M${sx(v)} ${y + 12} v8" stroke="${INK}" stroke-width="2"/>` + txt(sx(v), y + 38, round(v) + ' ' + unit, { size: 15, fill: '#56627a' });
@@ -99,7 +100,7 @@ export function track({ length, step, unit, marks, start = 'School', label = 'Tr
 }
 
 // One whole job as a bar of equal parts, coloured by who did them: parts = [{ n, color, label }].
-export function fillBar({ total, parts, label = 'Progress bar' }) {
+export function fillBar({ total, parts, label = t('Progress bar') }) {
   const W = 540, L = 20, R = 520, y = 24, h = 46, w = (R - L) / total;
   let g = '', at = 0;
   parts.forEach(p => {

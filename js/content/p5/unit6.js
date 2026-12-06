@@ -1,4 +1,4 @@
-// P5 Unit 6 · Draw a Diagram — original content, Singapore context.
+// P5 Unit 6 · Draw a Diagram — original content, Malaysian context.
 import { fig, T, INK, svg } from './draw.js';
 import { frac } from '../../format.js';
 const C = ['#ffc94a', '#ff8fb1', '#7fd4cf', '#c3b5ff', '#8edb9f', '#ffb3a7', '#bfe3ff'];
@@ -42,8 +42,7 @@ const t17 = {
   skills: ['Area models', 'Halving a square', 'Number patterns'],
   img: { src: 'img/p5/t17-banner.webp', alt: 'Two pupils laying coloured tiles in L-shaped rows on the classroom floor' },
   explore: {
-    img: { src: 'img/p5/t17-explore.webp', alt: 'Pupils cutting a square of paper into halves, quarters and eighths, with a lion plush on the table' },
-    setup: 'Leo challenges the class: "Work out ' + frac(1, 2) + ' + ' + frac(1, 4) + ' + ' + frac(1, 8) + ' + ' + frac(1, 16) + ' + ' + frac(1, 32) + ' without finding a common denominator!"',
+    setup: 'Rimau challenges the class: "Work out ' + frac(1, 2) + ' + ' + frac(1, 4) + ' + ' + frac(1, 8) + ' + ' + frac(1, 16) + ' + ' + frac(1, 32) + ' without finding a common denominator!"',
     steps: [
       { who: 'chloe', mood: 'think', text: 'Adding five fractions with different denominators… that will take forever!' },
       { who: 'leo', text: 'Draw a square for the whole, 1. Shade half of it. Then shade half of what is left, then half of what is left again…', art: () => halving(5) },
@@ -101,7 +100,7 @@ const t17 = {
       hint: 'Just like 51 × 51 − 50 × 50: the difference is a thin L-shape.',
       solution: ['The L-shape around a 2025 × 2025 square is 2025 + 2025 + 1.', '= <b>4051</b>.'] },
   ],
-  adult: '<b>Syllabus link:</b> adding fractions (P4–P5) and area of rectangles (P3–P5). Using pictures to evaluate sums is <b>enrichment</b>; the identities used (odd numbers make squares, a² − b² as an L-shape, (a + b)² by area) are formally algebra in secondary school.<br><b>Common mistakes:</b> forgetting the last white piece; counting odd numbers wrongly (1 to 39 is 20 numbers, not 39); missing one of the two thin rectangles in an area model.<br><b>Tip:</b> let children actually fold and cut paper squares. The visual proof sticks.',
+  adult: '<b>KSSR link:</b> builds on KSSR Mathematics Year 4–5 (Fractions: adding fractions; Space: area of rectangles and squares). Using pictures to evaluate sums is <b>Enrichment (KBAT)</b>: beyond the KSSR Year 5 content. The identities used (odd numbers make squares, a² − b² as an L-shape, (a + b)² by area) are formally algebra in secondary school (Form 1 onwards).<br><b>Common mistakes:</b> forgetting the last white piece; counting odd numbers wrongly (1 to 39 is 20 numbers, not 39); missing one of the two thin rectangles in an area model.<br><b>Tip:</b> let children actually fold and cut paper squares. The visual proof sticks.',
 };
 
 /* ===================== Story 2: Sharing the Rambutans ===================== */
@@ -109,7 +108,7 @@ const S2 = {
   id: 'p5S2',
   title: 'Maths Story: Sharing the Rambutans',
   intro: 'Thatha\'s rambutan tree has fruited, and all his grandchildren want a share. Some ways of sharing leave fruit over, others leave someone short. Can you work out how many children and how many rambutans there are?',
-  skills: ['Excess and shortage', 'Model drawing', 'Comparing two plans'],
+  skills: ['Excess and shortage', 'Bar models', 'Comparing two plans'],
   img: { src: 'img/p5/s2-banner.webp', alt: 'Children sharing rambutans into equal piles at a garden table under a rambutan tree' },
   explore: {
     img: { src: 'img/p5/s2-explore.webp', alt: 'A grandfather sharing a basket of rambutans with his grandchildren in a garden' },
@@ -141,11 +140,11 @@ const S2 = {
       template: '{0} pupils, {1} stickers', blanks: [{ answer: 4, label: 'pupils' }, { answer: 22, label: 'stickers' }],
       hint: 'Both plans are short. The difference in shortage is 10 − 2.',
       solution: ['Difference: 10 − 2 = 8. Per pupil: 8 − 6 = 2.', 'Pupils: <b>4</b>. Stickers: 4 × 6 − 2 = <b>22</b>.'] },
-    { id: 'd', level: 2, type: 'blanks', prompt: 'For Children\'s Day, a class packs goodie bags. With <b>8</b> sweets per bag, <b>14</b> sweets are left. With <b>10</b> per bag, they are <b>6</b> sweets short. How many bags and how many sweets?',
+    { id: 'd', level: 2, type: 'blanks', prompt: 'For their Malaysia Day party, a class packs goodie bags. With <b>8</b> sweets per bag, <b>14</b> sweets are left. With <b>10</b> per bag, they are <b>6</b> sweets short. How many bags and how many sweets?',
       template: '{0} bags, {1} sweets', blanks: [{ answer: 10, label: 'bags' }, { answer: 94, label: 'sweets' }],
       hint: 'Leftover + shortage, divided by the difference per bag.',
       solution: ['(14 + 6) ÷ (10 − 8) = <b>10</b> bags.', 'Sweets: 10 × 8 + 14 = <b>94</b>.'] },
-    { id: 'e', level: 2, type: 'blanks', prompt: 'At the void deck, if <b>4</b> people sit on each bench, <b>3</b> people have to stand. If <b>5</b> sit on each bench, <b>one bench is empty</b> and all the others are full. How many benches and how many people?',
+    { id: 'e', level: 2, type: 'blanks', prompt: 'At the playground in their taman, if <b>4</b> people sit on each bench, <b>3</b> people have to stand. If <b>5</b> sit on each bench, <b>one bench is empty</b> and all the others are full. How many benches and how many people?',
       template: '{0} benches, {1} people', blanks: [{ answer: 8, label: 'benches' }, { answer: 35, label: 'people' }],
       hint: '"One bench empty" means 5 seats are not used: that is a shortage of 5 people.',
       solution: ['Plan 1: 3 people too many. Plan 2: 5 seats too many (one empty bench).', '(3 + 5) ÷ (5 − 4) = <b>8</b> benches.', 'People: 8 × 4 + 3 = <b>35</b>. Check: 7 benches × 5 = 35 ✓.'] },
@@ -162,7 +161,7 @@ const S2 = {
       hint: 'Think in groups of 6 children. With the first plan, 6 children get 15 rambutans; with the second, 6 children get 16.',
       solution: ['For every 6 children: plan 1 gives 15, plan 2 gives 16, so plan 2 uses 1 more per group of 6.', 'Plan 2 uses 10 − 2 = 8 more rambutans in total, so there are 8 groups of 6 = <b>48</b> children.', 'Rambutans: 48 ÷ 2 × 5 + 10 = <b>130</b>. Check: 48 ÷ 3 × 8 + 2 = 130 ✓.'] },
   ],
-  adult: '<b>About this story:</b> "excess and shortage" problems are among the oldest puzzles in mathematics, appearing in old texts in many cultures, often as poems about sharing fruit. This page retells the idea around a Singapore family. <b>Syllabus link:</b> model drawing (P4–P6); P4 Topic 17 (Excess and Shortage) introduced the method, and this page revisits it with harder variations. <b>Enrichment</b> level.<br><b>Discussion:</b> ask children to write their own sharing puzzle for a friend, then check it has a whole-number answer.',
+  adult: '<b>About this story:</b> "excess and shortage" problems are among the oldest puzzles in mathematics, appearing in old texts in many cultures, often as poems about sharing fruit. This page retells the idea around a Malaysian family. <b>KSSR link:</b> bar models (model bar), used across KSSR Years 4–6; the Year 4 page on Excess and Shortage (Topic 17) introduced the method, and this page revisits it with harder variations. <b>Enrichment (KBAT)</b>: beyond the KSSR Year 5 content.<br><b>Discussion:</b> ask children to write their own sharing puzzle for a friend, then check it has a whole-number answer.',
 };
 
 export default { p5t17: t17, p5S2: S2 };

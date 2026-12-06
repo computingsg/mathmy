@@ -1,4 +1,4 @@
-// P3 Unit 2 · Sense of Size — original content, Singapore context.
+// P3 Unit 2 · Sense of Size — original content, Malaysian context.
 // Topics: units of area; units of volume and capacity; Maths Story: counting dots on the geoboard (Pick's rule).
 import { svg, T, INK, isoCubes } from './draw.js';
 
@@ -86,10 +86,10 @@ const t03 = {
       template: '{0}', blanks: [{ answer: 10000 }],
       hint: '1 m = 100 cm. How many rows of how many?',
       solution: ['1 m = 100 cm, so 100 rows of 100 small squares.', '100 × 100 = <b>10 000</b>. So 1 m² = 10 000 cm².'] },
-    { id: 'f', level: 2, type: 'blanks', prompt: 'Hafiz tiles a corridor <b>6 m</b> long and <b>2 m</b> wide with square tiles of side <b>1 m</b>. Each tile costs <b>$15</b>. How much do the tiles cost?',
-      template: '${0}', blanks: [{ answer: 180 }],
+    { id: 'f', level: 2, type: 'blanks', prompt: 'Hafiz tiles a corridor <b>6 m</b> long and <b>2 m</b> wide with square tiles of side <b>1 m</b>. Each tile costs <b>RM15</b>. How much do the tiles cost?',
+      template: 'RM{0}', blanks: [{ answer: 180 }],
       hint: 'First find the area: how many 1 m² tiles?',
-      solution: ['Area: 6 × 2 = 12 m², so 12 tiles.', '12 × $15 = <b>$180</b>'] },
+      solution: ['Area: 6 × 2 = 12 m², so 12 tiles.', '12 × RM15 = <b>RM180</b>'] },
     { id: 'g', level: 2, type: 'blanks', prompt: 'Two rectangles: P is 8 cm by 3 cm, Q is 5 cm by 5 cm. Which has the <b>bigger area</b>, and by how much?',
       template: 'Bigger by {0} cm²', blanks: [{ answer: 1 }],
       hint: 'Work out both areas.',
@@ -98,12 +98,12 @@ const t03 = {
       template: '{0} cm²', blanks: [{ answer: 3000 }],
       hint: 'Change 1 m into cm first.',
       solution: ['1 m = 100 cm', '100 × 30 = <b>3000 cm²</b>'] },
-    { id: 'i', level: 3, type: 'blanks', prompt: 'A square photo has an area of <b>81 cm²</b>. Chloe glues it on a card that is <b>2 cm wider on every side</b>. What is the area of the card?',
+    { id: 'i', level: 3, type: 'blanks', prompt: 'A square photo has an area of <b>81 cm²</b>. Dayang glues it on a card that is <b>2 cm wider on every side</b>. What is the area of the card?',
       template: '{0} cm²', blanks: [{ answer: 169 }],
       hint: 'What is the side of the photo? Add 2 cm on the left and 2 cm on the right.',
       solution: ['9 × 9 = 81, so the photo\'s side is 9 cm.', 'Card side: 9 + 2 + 2 = 13 cm', 'Area: 13 × 13 = <b>169 cm²</b>'] },
   ],
-  adult: '<b>Syllabus link:</b> area in cm² and m² and the area of rectangles and squares are <b>P3</b> topics in the MOE syllabus. The conversion 1 m² = 10 000 cm² (question e) is enrichment.<br><b>Common mistakes:</b> mixing units (1 m × 30 cm ≠ 30); confusing area with perimeter; writing cm instead of cm².<br><b>Tip:</b> cut out a 10 cm × 10 cm square and see that 100 of the little 1 cm² squares fit inside.',
+  adult: '<b>Syllabus link:</b> area in cm² and m² and the area of rectangles and squares are in KSSR Mathematics <b>Year 4</b> (Space: perimeter and area), so this topic is an early start for Year 3. The conversion 1 m² = 10 000 cm² (question e) is Enrichment (KBAT).<br><b>Common mistakes:</b> mixing units (1 m × 30 cm ≠ 30); confusing area with perimeter; writing cm instead of cm².<br><b>Tip:</b> cut out a 10 cm × 10 cm square and see that 100 of the little 1 cm² squares fit inside.',
 };
 
 // ---------- t04 · Units of volume and capacity ----------
@@ -114,7 +114,7 @@ const t04 = {
   skills: ['Litres and millilitres', 'Unit cubes', 'Changing units'],
   img: { src: 'img/p3/t04-banner.webp', alt: 'A smiling drinks-stall uncle at a hawker centre handing a cup of rose syrup drink to a girl, with packet drinks and bottles of water on the counter' },
   explore: {
-    setup: 'Wei Ming is making bandung for his family. The recipe needs <b>1 L</b> of water. His measuring jug shows <b>650 mL</b>. How much more water does he need?',
+    setup: 'Wei Ming is making air bandung (rose syrup milk drink) for his family. The recipe needs <b>1 L</b> of water. His measuring jug shows <b>650 mL</b>. How much more water does he need?',
     img: { src: 'img/p3/t04-explore.webp', alt: 'Wei Ming pouring water from a jug into a measuring jug beside a glass of pink rose syrup drink and a bottle of syrup' },
     art: () => jug(650, 1000),
     steps: [
@@ -172,19 +172,18 @@ const t04 = {
       hint: 'Each 1 cm³ cube pushes up exactly 1 mL of water.',
       solution: ['Rise: 427 − 400 = 27 mL = 27 cm³', 'Each cube is 1 cm³, so <b>27</b> cubes.'] },
   ],
-  adult: '<b>Syllabus link:</b> litres and millilitres are <b>P2–P3</b> in the MOE syllabus. Volume in cm³ and unit cubes is <b>P4–P5</b>, so that part is enrichment here, linked to the familiar fact that 1 cm³ of water = 1 mL.<br><b>Common mistakes:</b> adding L and mL without converting; writing 2 L 40 mL as 240 mL; mixing up mL and L when estimating.<br><b>Tip:</b> read the labels on drinks at home: 250 mL packets, 1 L cartons and 1.5 L bottles make the units feel real.',
+  adult: '<b>Syllabus link:</b> litres and millilitres (volume of liquid) are in KSSR Mathematics <b>Year 2–3</b> (Measurement). Volume of solids in cm³ and unit cubes is <b>Year 4–5</b>, so that part is enrichment here, linked to the familiar fact that 1 cm³ of water = 1 mL.<br><b>Common mistakes:</b> adding L and mL without converting; writing 2 L 40 mL as 240 mL; mixing up mL and L when estimating.<br><b>Tip:</b> read the labels on drinks at home: 250 mL packets, 1 L cartons and 1.5 L bottles make the units feel real.',
 };
 
 // ---------- S1 · Pick's rule on the geoboard ----------
 const S1 = {
   id: 'p3S1',
   title: 'Counting Dots on the Geoboard',
-  intro: 'A geoboard is a board of pegs in a square grid. Stretch a rubber band around some pegs and you get a shape. Leo shows the class a surprising shortcut: you can find the area just by <b>counting dots</b>!',
+  intro: 'A geoboard is a board of pegs in a square grid. Stretch a rubber band around some pegs and you get a shape. Rimau shows the class a surprising shortcut: you can find the area just by <b>counting dots</b>!',
   skills: ['Area on a grid', 'Edge dots and inside dots', 'Spotting a rule'],
   img: { src: 'img/p3/s1-banner.webp', alt: 'A teacher helping pupils stretch rubber bands over the pegs of wooden geoboards to make triangles and rectangles' },
   explore: {
-    setup: 'In the maths room, Chloe stretches a rubber band into a slanted shape on a geoboard. The pegs are 1 cm apart. "How do I find its area? It\'s not a rectangle!"',
-    img: { src: 'img/p3/s1-explore.webp', alt: 'Chloe stretching a blue rubber band around the pegs of a geoboard to make a shape while Leo the lion cub points at it' },
+    setup: 'In the maths room, Dayang stretches a rubber band into a slanted shape on a geoboard. The pegs are 1 cm apart. "How do I find its area? It\'s not a rectangle!"',
     art: () => geoboard([[1, 0], [4, 1], [3, 4], [0, 3]], { label: 'A tilted square on a 6 by 6 geoboard with corners at (1,0), (4,1), (3,4) and (0,3); 4 red dots on its edge and 9 green dots inside' }),
     steps: [
       { who: 'chloe', mood: 'think', text: 'I can\'t count whole squares, the edges cut through them.' },
@@ -240,12 +239,12 @@ const S1 = {
       template: '{0}', blanks: [{ answer: 8 }],
       hint: '9 = 6 + (edge ÷ 2) − 1. What must edge ÷ 2 be?',
       solution: ['6 + (edge ÷ 2) − 1 = 9, so edge ÷ 2 = 4', 'Edge dots = <b>8</b>'] },
-    { id: 'i', level: 3, type: 'blanks', prompt: 'Chloe makes a triangle with <b>no</b> pegs inside and <b>no</b> pegs on its sides except the 3 corners. Arjun makes one with <b>1</b> peg inside and only the 3 corner pegs on its edge. How much bigger is Arjun\'s triangle?',
+    { id: 'i', level: 3, type: 'blanks', prompt: 'Dayang makes a triangle with <b>no</b> pegs inside and <b>no</b> pegs on its sides except the 3 corners. Arjun makes one with <b>1</b> peg inside and only the 3 corner pegs on its edge. How much bigger is Arjun\'s triangle?',
       template: '{0} square units bigger', blanks: [{ answer: 1 }],
       hint: 'Use the rule for each triangle.',
-      solution: ['Chloe: 0 + 3 ÷ 2 − 1 = 0.5', 'Arjun: 1 + 3 ÷ 2 − 1 = 1.5', 'Difference: <b>1</b>. Every extra peg inside adds exactly 1 square unit!'] },
+      solution: ['Dayang: 0 + 3 ÷ 2 − 1 = 0.5', 'Arjun: 1 + 3 ÷ 2 − 1 = 1.5', 'Difference: <b>1</b>. Every extra peg inside adds exactly 1 square unit!'] },
   ],
-  adult: '<b>Syllabus link:</b> area on a square grid and of rectangles is <b>P3</b>; this dot rule is <b>enrichment</b> and a lovely example of finding a pattern and testing it.<br><b>Where the idea comes from:</b> the rule is called <b>Pick\'s theorem</b>, after the Austrian mathematician Georg Pick, who published it in 1899. It works for any shape with straight sides whose corners all sit on grid points and which has no holes.<br><b>Common mistakes:</b> forgetting the pegs in the middle of a side; counting a corner twice; using the rule when a corner is not on a peg.<br><b>Tip:</b> make a geoboard with a sheet of dotted paper and test the rule on your own shapes.',
+  adult: '<b>Syllabus link:</b> area on a square grid and of rectangles is KSSR Mathematics <b>Year 4</b>; this dot rule is not in KSSR: <b>Enrichment (KBAT)</b>, and a lovely example of finding a pattern and testing it.<br><b>Where the idea comes from:</b> the rule is called <b>Pick\'s theorem</b>, after the Austrian mathematician Georg Pick, who published it in 1899. It works for any shape with straight sides whose corners all sit on grid points and which has no holes.<br><b>Common mistakes:</b> forgetting the pegs in the middle of a side; counting a corner twice; using the rule when a corner is not on a peg.<br><b>Tip:</b> make a geoboard with a sheet of dotted paper and test the rule on your own shapes.',
 };
 
 export default { p3t03: t03, p3t04: t04, p3S1: S1 };

@@ -1,4 +1,4 @@
-// P6 Unit 5 · Maths Modelling — original content, Singapore context.
+// P6 Unit 5 · Maths Modelling — original content, Malaysian context.
 // Topics: clock hands as a chase on a circle; three kinds of work problem; Maths Story: the golden rectangle.
 import { svg, T, INK } from './draw.js';
 
@@ -106,7 +106,7 @@ const t15 = {
       template: '{0}°', blanks: [{ answer: 75 }],
       hint: 'Minute hand: 30 × 6 = 180°. Hour hand: 3 × 30 + 30 × 0.5.',
       solution: ['Minute hand: 30 × 6 = 180°', 'Hour hand: 3 × 30 + 30 × 0.5 = 90 + 15 = 105°', 'Angle: 180 − 105 = <b>75°</b>'] },
-    { id: 'd', level: 2, type: 'blanks', prompt: 'Uncle Lim opens his kopi stall at 6 a.m. At what time <b>after 6 o\'clock</b> do the clock hands first overlap?',
+    { id: 'd', level: 2, type: 'blanks', prompt: 'Uncle Lim opens his kopitiam at 6 a.m. At what time <b>after 6 o\'clock</b> do the clock hands first overlap?',
       template: '6 : {m:0,1,2}', blanks: [{ answer: 32, label: 'whole minutes' }, { answer: 8, label: 'numerator' }, { answer: 11, label: 'denominator' }],
       hint: 'At 6 o\'clock the hands are 180° apart. Gain 180° at 5.5° per minute.',
       solution: ['Angle to gain: 180°', '180 ÷ 5.5 = 180 × 2/11 = 360/11 = 32 8/11 minutes', 'The hands overlap at <b>6:32 8/11</b>.'] },
@@ -122,7 +122,7 @@ const t15 = {
       template: '{m:0,1,2} minutes', blanks: [{ answer: 65, label: 'whole minutes' }, { answer: 5, label: 'numerator' }, { answer: 11, label: 'denominator' }],
       hint: 'To overlap again, the minute hand must lap the hour hand: gain a full 360°.',
       solution: ['360 × 2/11 = 720/11 = <b>65 5/11 minutes</b>', 'So the next overlap is a little after 1:05, not at 1:05 exactly.'] },
-    { id: 'h', level: 3, type: 'blanks', prompt: 'Chloe starts her piano practice between 3 and 4 o\'clock, when the clock hands <b>overlap</b>. She stops, also before 4 o\'clock, when the hands are in a <b>straight line</b>. How long does she practise?',
+    { id: 'h', level: 3, type: 'blanks', prompt: 'Dayang starts her sape practice between 3 and 4 o\'clock, when the clock hands <b>overlap</b>. She stops, also before 4 o\'clock, when the hands are in a <b>straight line</b>. How long does she practise?',
       template: '{m:0,1,2} minutes', blanks: [{ answer: 32, label: 'whole minutes' }, { answer: 8, label: 'numerator' }, { answer: 11, label: 'denominator' }],
       hint: 'You don\'t need either clock time! From overlapping to a straight line, the minute hand gains exactly 180°.',
       solution: ['From overlap to straight line the minute hand gains 180°.', '180 × 2/11 = 360/11 = <b>32 8/11 minutes</b>', '(Check: overlap at 3:16 4/11, straight line at 3:49 1/11.)'] },
@@ -131,7 +131,7 @@ const t15 = {
       hint: 'In 12 hours, how many times does the minute hand lap the hour hand? In each lap, how many times are they at 90°?',
       solution: ['In 12 hours the minute hand turns 12 rounds and the hour hand 1 round, so the minute hand laps it 12 − 1 = 11 times.', 'In each lap the angle between them passes 90° twice (once on the way out, once on the way back).', '11 × 2 = <b>22</b> times. (Not 24: you might expect 2 in every hour, but at exactly 3:00 and 9:00 one right angle is shared by two hours.)'] },
   ],
-  adult: '<b>Syllabus link:</b> clock-angle problems are <b>enrichment</b>. They combine P4–P5 angles with the idea of speed (not in the current MOE primary syllabus; it is met in Secondary 1): the hands are two "runners" on a circular track, and the catch-up rule time = distance gap ÷ speed difference applies exactly as in the Catching Up topics of P3 and P5.<br><b>Common mistakes:</b> forgetting that the hour hand moves between the numbers (3:30 is not 90°); dividing by 6 instead of 5.5; writing 16.36 minutes instead of the exact 16 4/11.<br><b>Tip:</b> 5.5 = 11/2, so "÷ 5.5" is "× 2/11". Answers with elevenths are a good sign!',
+  adult: '<b>KSSR link:</b> Enrichment (KBAT): clock-hand angle problems are beyond the KSSR primary content. They combine angles (KSSR Year 4–6 Space) with time and the idea of speed (speed is met in secondary school in Malaysia): the hands are two "runners" on a circular track, and the catch-up rule time = distance gap ÷ speed difference applies exactly as in the catching-up topics met earlier on this site.<br><b>Common mistakes:</b> forgetting that the hour hand moves between the numbers (3:30 is not 90°); dividing by 6 instead of 5.5; writing 16.36 minutes instead of the exact 16 4/11.<br><b>Tip:</b> 5.5 = 11/2, so "÷ 5.5" is "× 2/11". Answers with elevenths are a good sign!',
 };
 
 // ---------- t16 · Work done separately, think together ----------
@@ -140,10 +140,10 @@ const t16 = {
   title: 'Work Done Separately, Think Together',
   intro: 'In a work problem, call the whole job <b>1</b>. A team that takes 10 days does 1/10 of the job each day. When two teams take turns, a clever trick is to <b>pretend part of it was done together</b>, because you know how fast they are together.',
   skills: ['Whole job = 1', 'Rate = 1 ÷ time', 'Turn "one after the other" into "together"'],
-  img: { src: 'img/p6/t16-banner.webp', alt: 'Residents of all ages paint a colourful mural of trees, birds and the city skyline on the wall of an HDB void deck, with paint trays, rollers and a ladder.' },
+  art: () => workBar(Array.from({ length: 12 }, (_, i) => ({ f: 1 / 12, label: String(i + 1), color: i % 2 ? '#cdeffd' : '#ffd3cc' })), { top: 'whole mural = 1: together, 1/12 of it a day for 12 days', label: 'A bar for the whole mural split into 12 equal parts: working together, the two teams paint 1/12 of it each day' }),
   explore: {
-    setup: 'Two teams of volunteers paint a big mural at the void deck. <b>Working together</b>, they would finish in <b>12 days</b>. Instead, Team Blue paints alone for <b>8 days</b>, then Team Red takes over and finishes alone in <b>18 days</b>. How long would Team Red take on its own?',
-    img: { src: 'img/p6/t16-explore.webp', alt: 'Volunteers in blue T-shirts have finished painting the left half of a void-deck mural, while volunteers in red T-shirts are still painting the right half.' },
+    setup: 'For a gotong-royong day, two teams of volunteers paint a big mural on the ground floor of their apartment block. <b>Working together</b>, they would finish in <b>12 days</b>. Instead, Team Blue paints alone for <b>8 days</b>, then Team Red takes over and finishes alone in <b>18 days</b>. How long would Team Red take on its own?',
+    img: { src: 'img/p6/t16-explore.webp', alt: 'Volunteers in blue T-shirts have finished painting the left half of a mural on the ground floor of a block of flats, while volunteers in red T-shirts are still painting the right half.' },
     steps: [
       { who: 'weiming', mood: 'think', text: 'We don\'t know either team\'s speed on its own. Where do we start?' },
       { who: 'leo', mood: 'teach', text: 'Call the whole mural <b>1</b>. Together they do 1/12 of it each day. Now split Red\'s 18 days into 8 + 10, and imagine Blue\'s 8 days and Red\'s first 8 days happened <b>at the same time</b>.',
@@ -166,7 +166,7 @@ const t16 = {
       template: '{0} hours', blanks: [{ answer: 2 }],
       hint: 'Each hour: A fills 1/6 and B fills 1/3 of the tank.',
       solution: ['Together per hour: 1/6 + 1/3 = 1/6 + 2/6 = 3/6 = 1/2', 'Time: 1 ÷ 1/2 = <b>2 hours</b>'] },
-    { id: 'b', level: 1, type: 'blanks', prompt: 'Mr Lee can tile a kitchen in <b>10 days</b>, and Mr Tan in <b>15 days</b>. How long do they take working together?',
+    { id: 'b', level: 1, type: 'blanks', prompt: 'Mr Lee can tile a kitchen in <b>10 days</b>, and Mr Rajan in <b>15 days</b>. How long do they take working together?',
       template: '{0} days', blanks: [{ answer: 6 }],
       hint: 'Add the rates 1/10 and 1/15.',
       solution: ['1/10 + 1/15 = 3/30 + 2/30 = 5/30 = 1/6 per day', 'Together: <b>6 days</b>'] },
@@ -174,7 +174,7 @@ const t16 = {
       template: '{0} hours', blanks: [{ answer: 6 }],
       hint: 'Together rate minus the older printer\'s rate.',
       solution: ['1/4 − 1/12 = 3/12 − 1/12 = 2/12 = 1/6 per hour', 'Newer printer alone: <b>6 hours</b>'] },
-    { id: 'd', level: 2, type: 'blanks', prompt: 'Team X and Team Y together repaint an HDB block in <b>24 days</b>. Instead, Team X works alone for <b>16 days</b>, then Team Y finishes alone in <b>36 days</b>. How long would Team X take on its own?',
+    { id: 'd', level: 2, type: 'blanks', prompt: 'Team X and Team Y together repaint a block of flats in <b>24 days</b>. Instead, Team X works alone for <b>16 days</b>, then Team Y finishes alone in <b>36 days</b>. How long would Team X take on its own?',
       art: workBar([{ f: 0.4, label: 'X 16 days', color: '#cdeffd' }, { f: 0.6, label: 'Y 36 days', color: '#ffd3cc' }]),
       template: '{0} days', blanks: [{ answer: 40 }],
       hint: 'Think of 16 days together, then Y alone for 36 − 16 = 20 days. Find Y\'s rate first.',
@@ -187,7 +187,7 @@ const t16 = {
       template: '{0} minutes', blanks: [{ answer: 60 }],
       hint: 'The drain works <b>against</b> the tap, so subtract its rate.',
       solution: ['Each minute: 1/20 − 1/30 = 3/60 − 2/60 = 1/60', 'Time: <b>60 minutes</b>'] },
-    { id: 'g', level: 2, type: 'blanks', prompt: 'Siti can sew a set of costumes in <b>12 days</b>, and her aunt in <b>18 days</b>. How long would they take together?',
+    { id: 'g', level: 2, type: 'blanks', prompt: 'Siti can sew a set of dance costumes for Malaysia Day in <b>12 days</b>, and her aunt in <b>18 days</b>. How long would they take together?',
       template: '{m:0,1,2} days', blanks: [{ answer: 7, label: 'whole days' }, { answer: 1, label: 'numerator' }, { answer: 5, label: 'denominator' }],
       hint: '1/12 + 1/18. Then turn the rate upside down.',
       solution: ['1/12 + 1/18 = 3/36 + 2/36 = 5/36 per day', 'Time: 1 ÷ 5/36 = 36/5 = <b>7 1/5 days</b>'] },
@@ -195,12 +195,12 @@ const t16 = {
       template: '{0} days', blanks: [{ answer: 24 }],
       hint: 'Think of 6 days together, then B alone for 4 days. The total is 1/2, not 1.',
       solution: ['6 days together: 6 × 1/15 = 2/5', 'B alone for 4 days: 1/2 − 2/5 = 1/10, so B\'s rate = 1/40', 'A\'s rate: 1/15 − 1/40 = 8/120 − 3/120 = 5/120 = 1/24', 'A alone: <b>24 days</b>'] },
-    { id: 'i', level: 3, type: 'blanks', prompt: 'Three cleaning crews work on a hawker centre. Crews A and B together take <b>10 hours</b>; B and C together take <b>12 hours</b>; A and C together take <b>15 hours</b>.',
+    { id: 'i', level: 3, type: 'blanks', prompt: 'Three cleaning crews clean a food court in Ipoh. Crews A and B together take <b>10 hours</b>; B and C together take <b>12 hours</b>; A and C together take <b>15 hours</b>.',
       template: 'All three together: {0} hours &nbsp;&nbsp; A alone: {1} hours', blanks: [{ answer: 8, label: 'all three hours' }, { answer: 24, label: 'A alone hours' }],
       hint: 'Add all three pair-rates. Every crew is counted twice!',
       solution: ['1/10 + 1/12 + 1/15 = 6/60 + 5/60 + 4/60 = 15/60 = 1/4', 'That is A + B + C counted twice, so all three: 1/8 per hour → <b>8 hours</b>', 'A alone: 1/8 − (B + C) = 1/8 − 1/12 = 3/24 − 2/24 = 1/24 → <b>24 hours</b>'] },
   ],
-  adult: '<b>Syllabus link:</b> work-rate problems are <b>enrichment</b>; they use only P5–P6 fraction skills (adding, subtracting and dividing fractions). Calling the whole job "1" is the key modelling step, and the bar diagrams match Singapore model drawing.<br><b>Common mistakes:</b> adding the <i>times</i> (10 days + 15 days) instead of the <i>rates</i>; forgetting to turn a rate back into a time at the end (rate 1/6 → 6 days).<br><b>Tip:</b> if the numbers allow, "give the job a size" instead of 1: for 10 days and 15 days, a job of 30 parts makes the rates 3 and 2 parts per day, with no fractions at all.',
+  adult: '<b>KSSR link:</b> Enrichment (KBAT): work-rate problems are not in KSSR, but they use only Year 5–6 fraction skills (adding, subtracting and dividing fractions). Calling the whole job "1" is the key modelling step, and the bar diagrams are the bar model (model bar) used in KSSR.<br><b>Common mistakes:</b> adding the <i>times</i> (10 days + 15 days) instead of the <i>rates</i>; forgetting to turn a rate back into a time at the end (rate 1/6 → 6 days).<br><b>Tip:</b> if the numbers allow, "give the job a size" instead of 1: for 10 days and 15 days, a job of 30 parts makes the rates 3 and 2 parts per day, with no fractions at all.',
 };
 
 // ---------- t17 · Work done together, think separately ----------
@@ -211,15 +211,15 @@ const t17 = {
   skills: ['Count each worker\'s days', 'Together → separately', 'What is left?'],
   img: { src: 'img/p6/t17-banner.webp', alt: 'Pupils in school uniform water vegetables, plant seedlings and paint a long garden fence green in the school eco garden.' },
   explore: {
-    setup: 'For the school\'s Green Week, Arjun paints a long fence alone for <b>4 days</b>. Then Chloe joins him, and together they finish in <b>6 more days</b>. Chloe alone would need <b>12 days</b> for the whole fence. How long would Arjun need alone?',
-    img: { src: 'img/p6/t17-explore.webp', alt: 'Arjun and Chloe paint a wooden school garden fence green side by side; part of the fence is already green and the rest is bare wood.' },
+    setup: 'For the school\'s Green Week, Arjun paints a long fence alone for <b>4 days</b>. Then Dayang joins him, and together they finish in <b>6 more days</b>. Dayang alone would need <b>12 days</b> for the whole fence. How long would Arjun need alone?',
+    img: { src: 'img/p6/t17-explore.webp', alt: 'Arjun and Dayang paint a wooden school garden fence green side by side; part of the fence is already green and the rest is bare wood.' },
     steps: [
       { who: 'chloe', mood: 'think', text: 'We know my rate (1/12 a day), but the together part mixes us up.' },
-      { who: 'leo', mood: 'teach', text: 'Untangle it. Arjun painted on <b>all</b> the days: 4 + 6 = 10 days. Chloe painted only on the last 6 days.',
-        art: () => workBar([{ f: 0.5, label: 'Arjun 10 days', color: '#cdeffd' }, { f: 0.5, label: 'Chloe 6 days', sub: '6 × 1/12 = 1/2', color: '#ffd3cc' }], { label: 'A bar for the whole fence split into Arjun\'s 10 days of work and Chloe\'s 6 days of work, which is one half' }) },
-      { who: 'aisyah', text: 'Chloe\'s 6 days: 6 × 1/12 = <b>1/2</b> of the fence. So Arjun did the other <b>1/2</b>.' },
+      { who: 'leo', mood: 'teach', text: 'Untangle it. Arjun painted on <b>all</b> the days: 4 + 6 = 10 days. Dayang painted only on the last 6 days.',
+        art: () => workBar([{ f: 0.5, label: 'Arjun 10 days', color: '#cdeffd' }, { f: 0.5, label: 'Dayang 6 days', sub: '6 × 1/12 = 1/2', color: '#ffd3cc' }], { label: 'A bar for the whole fence split into Arjun\'s 10 days of work and Dayang\'s 6 days of work, which is one half' }) },
+      { who: 'aisyah', text: 'Dayang\'s 6 days: 6 × 1/12 = <b>1/2</b> of the fence. So Arjun did the other <b>1/2</b>.' },
       { who: 'leo', mood: 'think', text: 'Arjun did 1/2 in 10 days, so his rate is 1/2 ÷ 10 = 1/20 of the fence a day.' },
-      { who: 'arjun', mood: 'happy', text: 'I would need <b>20 days</b> on my own. Thanks for helping, Chloe!' },
+      { who: 'arjun', mood: 'happy', text: 'I would need <b>20 days</b> on my own. Thanks for helping, Dayang!' },
     ],
   },
   keys: [
@@ -267,7 +267,7 @@ const t17 = {
       hint: 'Count how many days each person really worked: A 12 − 2, B 12 − 3.',
       solution: ['A worked 10 days: 10/15 = 2/3', 'B worked 9 days and did 1/3: rate 1/3 ÷ 9 = 1/27', 'B alone: <b>27 days</b>'] },
   ],
-  adult: '<b>Syllabus link:</b> enrichment, using P6 fraction division. These "joining" and "leaving" problems are a classic test of careful reading: the key question is always "how many days did <i>this</i> person actually work?"<br><b>Common mistakes:</b> giving the early starter only the "alone" days; mixing up "more days" with "total days"; using the together rate for a stage when only one worker was there.<br><b>Tip:</b> draw a simple timeline, one row for each worker, and shade the days each one worked.',
+  adult: '<b>KSSR link:</b> Enrichment (KBAT): work-rate problems are not in KSSR; they use Year 6 multiplication and division of fractions. These "joining" and "leaving" problems are a classic test of careful reading: the key question is always "how many days did <i>this</i> person actually work?"<br><b>Common mistakes:</b> giving the early starter only the "alone" days; mixing up "more days" with "total days"; using the together rate for a stage when only one worker was there.<br><b>Tip:</b> draw a simple timeline, one row for each worker, and shade the days each one worked.',
 };
 
 // ---------- t18 · Work with ratios ----------
@@ -276,7 +276,7 @@ const t18 = {
   title: 'Work Problems with Ratios',
   intro: 'Sometimes we know how much faster one worker is than another: a <b>ratio</b> of their rates. Then we can give each worker a number of <b>units of work per day</b>, and count the whole job in units, often without any fractions.',
   skills: ['Rates as units', 'Total units of work', 'Time ratio is the rate ratio turned round'],
-  img: { src: 'img/p6/t18-banner.webp', alt: 'A Hari Raya table set with pineapple tarts, kuih, jars of cookies, a teapot and gift boxes, with ketupat decorations and oil lamps around the room.' },
+  img: { src: 'img/p6/t18-banner.webp', alt: 'A Hari Raya table set with pineapple tarts, kuih lapis, jars of cookies, a teapot and gift boxes, with ketupat decorations and pelita oil lamps around the room.' },
   explore: {
     setup: 'Aisyah and her older brother Hakim pack kuih tart boxes for Hari Raya orders. Hakim packs at a rate of <b>3 boxes</b> for every <b>2</b> that Aisyah packs. Aisyah packs alone for <b>2 hours</b>, then Hakim joins, and after <b>4 more hours</b> together, <b>half</b> the order is packed. How long would Hakim take to pack the whole order alone?',
     img: { src: 'img/p6/t18-explore.webp', alt: 'Aisyah, in a white tudung, and her older brother Hakim pack pineapple tarts from a big tray into small green boxes, with a stack of finished boxes beside them.' },
@@ -334,19 +334,19 @@ const t18 = {
       hint: 'Job: 20 × (2 + 3) units. After the change, B does 6 units a day.',
       solution: ['Job: 20 × 5 = 100 units', 'First 4 days: 4 × 5 = 20 units. Left: 80 units', 'New rate together: 2 + 6 = 8 units a day; 80 ÷ 8 = 10 days', 'Total: 4 + 10 = <b>14 days</b>'] },
   ],
-  adult: '<b>Syllabus link:</b> uses P6 ratio and the "units" method from Singapore model drawing. Giving rates as units avoids fractions altogether, which makes this a good bridge from P6 ratio questions to enrichment work problems.<br><b>Common mistakes:</b> using the rate ratio as the time ratio (they are inverses); turning "25% faster" into 4 : 5 instead of 5 : 4; forgetting to double the units when only half the job was done.<br><b>Tip:</b> after finding the size of the job in units, every "how long" question is a single division.',
+  adult: '<b>KSSR link:</b> Partly within KSSR Mathematics Year 6 (Ratio and Proportion), using the "units" method of the bar model (model bar); the work-rate setting itself is Enrichment (KBAT). Giving rates as units avoids fractions altogether, which makes this a good bridge from Year 6 ratio questions to enrichment work problems.<br><b>Common mistakes:</b> using the rate ratio as the time ratio (they are inverses); turning "25% faster" into 4 : 5 instead of 5 : 4; forgetting to double the units when only half the job was done.<br><b>Tip:</b> after finding the size of the job in units, every "how long" question is a single division.',
 };
 
 // ---------- S3 · Golden rectangle ----------
 const S3 = {
   id: 'p6S3',
   title: 'The Golden Rectangle Poster',
-  intro: 'Why do some rectangles just look "right"? Chloe is designing a poster for the school art exhibition and finds a special shape, connected to a famous number pattern, that artists and architects have used for centuries.',
+  intro: 'Why do some rectangles just look "right"? Dayang is designing a poster for the school art exhibition and finds a special shape, connected to a famous number pattern, that artists and architects have used for centuries.',
   skills: ['Fibonacci numbers', 'Ratios close to 1.618', 'Cut off a square'],
   img: { src: 'img/p6/s3-banner.webp', alt: 'Pupils and parents look at colourful posters and paintings on display boards at a school art exhibition in the hall.' },
   explore: {
-    setup: 'Chloe has some sheets of card for her art-exhibition poster. Some look too long and thin, some too square. She asks Leo which shape looks best.',
-    img: { src: 'img/p6/s3-explore.webp', alt: 'Chloe sits at an art-room table with a ruler, sheets of coloured card and coloured squares laid out together to make a rectangle.' },
+    setup: 'Dayang has some sheets of card for her art-exhibition poster. Some look too long and thin, some too square. She asks Rimau which shape looks best.',
+    img: { src: 'img/p6/s3-explore.webp', alt: 'Dayang sits at an art-room table with a ruler, sheets of coloured card and coloured squares laid out together to make a rectangle.' },
     steps: [
       { who: 'chloe', mood: 'think', text: 'This card is 13 cm by 8 cm, and it looks really balanced. What\'s special about it?' },
       { who: 'leo', mood: 'teach', text: 'Cut off the biggest square you can: an 8 by 8 square. What is left is 8 by 5. Cut a square again: 5 by 3 is left. Then 3 by 2, then 2 by 1, then 1 by 1.',
@@ -372,7 +372,7 @@ const S3 = {
       template: '{0}', blanks: [{ answer: 1.62 }],
       hint: '21 ÷ 13 = 1.615…',
       solution: ['21 ÷ 13 = 1.6153…', 'Correct to 2 decimal places: <b>1.62</b>, close to the golden ratio 1.618'] },
-    { id: 'c', level: 1, type: 'blanks', prompt: 'Squares with sides 1, 1, 2, 3, 5 and 8 cm fit together exactly to make a rectangle, like Chloe\'s card. What is its size?',
+    { id: 'c', level: 1, type: 'blanks', prompt: 'Squares with sides 1, 1, 2, 3, 5 and 8 cm fit together exactly to make a rectangle, like Dayang\'s card. What is its size?',
       art: fibTiles(6, { s: 22 }),
       template: '{0} cm by {1} cm', blanks: [{ answer: 13, label: 'length' }, { answer: 8, label: 'width' }],
       hint: 'The longest side is made of the two biggest squares side by side.',
@@ -393,16 +393,16 @@ const S3 = {
       options: ['10 cm by 6 cm', '16 cm by 10 cm', '13 cm by 8 cm', '20 cm by 15 cm', '30 cm by 10 cm'], answer: [2],
       hint: 'Work out length ÷ width for each.',
       solution: ['10 ÷ 6 ≈ 1.667; 16 ÷ 10 = 1.6; 13 ÷ 8 = 1.625; 20 ÷ 15 ≈ 1.333; 30 ÷ 10 = 3', '1.625 is closest to 1.618, so the answer is <b>13 cm by 8 cm</b>.'] },
-    { id: 'h', level: 3, type: 'blanks', prompt: 'Chloe has an <b>89 cm by 55 cm</b> sheet. She keeps cutting off the largest square possible from what is left, until the last piece is itself a square. How many squares does she get?',
+    { id: 'h', level: 3, type: 'blanks', prompt: 'Dayang has an <b>89 cm by 55 cm</b> sheet. She keeps cutting off the largest square possible from what is left, until the last piece is itself a square. How many squares does she get?',
       template: '{0} squares', blanks: [{ answer: 10 }],
       hint: '89 and 55 are Fibonacci numbers. Each cut leaves the next smaller Fibonacci rectangle.',
       solution: ['Squares of side 55, 34, 21, 13, 8, 5, 3, 2 and 1 are cut off in turn.', 'The very last piece left is a 1 by 1 square too.', 'That makes 9 + 1 = <b>10 squares</b>.'] },
-    { id: 'i', level: 3, type: 'blanks', prompt: 'A golden-rectangle banner for Sports Day is <b>100 cm</b> long. Use 1.618 to find its width, correct to the nearest cm. Then a square is cut off. Give the size of the piece left, in whole cm.',
+    { id: 'i', level: 3, type: 'blanks', prompt: 'A golden-rectangle banner for Sukan Tahunan (Sports Day) is <b>100 cm</b> long. Use 1.618 to find its width, correct to the nearest cm. Then a square is cut off. Give the size of the piece left, in whole cm.',
       template: 'Width: {0} cm &nbsp;&nbsp; Piece left: {1} cm by {2} cm', blanks: [{ answer: 62, label: 'width' }, { answer: 62, label: 'piece longer side' }, { answer: 38, label: 'piece shorter side' }],
       hint: 'Width = 100 ÷ 1.618. The square cut off has side equal to the width.',
       solution: ['Width = 100 ÷ 1.618 ≈ 61.8 → <b>62 cm</b>', 'Cut off a 62 by 62 square: 100 − 62 = 38', 'Piece left: <b>62 cm by 38 cm</b>. And 62 ÷ 38 ≈ 1.63: golden again!'] },
   ],
-  adult: '<b>Syllabus link:</b> <b>enrichment</b>. Uses P6 ratio, division to decimal places and area. The Fibonacci sequence is named after Leonardo of Pisa (about 1200), and the same numbers were described even earlier by Indian mathematicians; the golden ratio is (1 + √5) ÷ 2 ≈ 1.618, which pupils will meet properly at secondary level.<br><b>A note on claims:</b> the golden ratio does appear in maths and in some designs, but many popular claims (that it is hidden in every famous building or face) are exaggerated. Encourage pupils to measure and check for themselves.<br><b>Tip:</b> draw the Fibonacci squares on grid paper and add a quarter-circle in each square to make the famous spiral.',
+  adult: '<b>KSSR link:</b> Enrichment (KBAT). Uses Year 6 ratio, Year 5–6 rounding of decimals and area. The Fibonacci sequence is named after Leonardo of Pisa (about 1200), and the same numbers were described even earlier by Indian mathematicians; the golden ratio is (1 + √5) ÷ 2 ≈ 1.618, which pupils will meet properly in secondary school (Tingkatan).<br><b>A note on claims:</b> the golden ratio does appear in maths and in some designs, but many popular claims (that it is hidden in every famous building or face) are exaggerated. Encourage pupils to measure and check for themselves.<br><b>Tip:</b> draw the Fibonacci squares on grid paper and add a quarter-circle in each square to make the famous spiral.',
 };
 
 export default { p6t15: t15, p6t16: t16, p6t17: t17, p6t18: t18, p6S3: S3 };

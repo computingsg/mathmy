@@ -1,4 +1,4 @@
-// Unit 3 · Seeing Shapes — original content, Singapore context.
+// Unit 3 · Seeing Shapes — original content, Malaysian context.
 import * as A from '../art.js';
 const { svg, kid, leo } = A;
 const ink = A.ink, S = A.stroke;
@@ -214,8 +214,8 @@ const t07 = {
   img: { src: 'img/p4/t07-banner.webp', alt: 'Children cutting coloured card into pieces at a community centre craft table' },
   art: t07banner,
   explore: {
-    setup: 'At the community centre craft corner, Mdm Rahimah gives Wei Ming, Aisyah, Arjun and Chloe <b>one</b> piece of card made of small squares. They must cut it along the lines into <b>4 identical pieces</b>, one each, to decorate for the centre\'s Christmas party.',
-    img: { src: 'img/p4/t07-explore.webp', alt: 'Wei Ming, Aisyah, Arjun and Chloe around a craft table with a sheet of grid paper, their teacher watching' },
+    setup: 'At the community centre craft corner, Puan Rahimah gives Wei Ming, Aisyah, Arjun and Dayang <b>one</b> piece of card made of small squares. They must cut it along the lines into <b>4 identical pieces</b>, one each, to decorate for the centre\'s Malaysia Day muhibbah party.',
+    img: { src: 'img/p4/t07-explore.webp', alt: 'Wei Ming, Aisyah, Arjun and Dayang around a craft table with a sheet of grid paper, their teacher watching' },
     art: () => {
       const g = grid(STAIR, { u: 26, pad: 0, ox: 118, oy: 46 });
       return svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#fff6e4"/>
@@ -248,7 +248,7 @@ const t07 = {
     { title: 'Cut and move', text: 'Cutting a shape and moving the pieces keeps the area the same. Turn a slanted shape into a rectangle, then use length × breadth.' },
   ],
   practice: [
-    { id: 'a', level: 1, type: 'blanks', prompt: 'Uncle Tan has a tray of kueh shaped like this. He wants to cut it along the lines into <b>5 identical pieces</b>. How many squares are there altogether, and how many squares go in each piece?',
+    { id: 'a', level: 1, type: 'blanks', prompt: 'Uncle Tan has a tray of kuih shaped like this. He wants to cut it along the lines into <b>5 identical pieces</b>. How many squares are there altogether, and how many squares go in each piece?',
       art: gridSvg(['##...', '####.', '#####', '.####'], { u: 32, maxw: 190, label: 'A shape made of 15 squares' }),
       template: 'Altogether: {0} squares<br>Each piece: {1} squares', blanks: [{ answer: 15, size: 'sm' }, { answer: 3, size: 'sm' }],
       hint: 'Count row by row. Then share the squares equally among 5 pieces.',
@@ -261,7 +261,7 @@ const t07 = {
       template: '{0} triangles', blanks: [{ answer: 16 }],
       hint: 'How many triangles does one square give? How many squares are there?',
       solution: ['Both diagonals cut one square into 4 identical triangles.', 'There are 4 squares, so 4 × 4 = <b>16</b> triangles.'] },
-    { id: 'c', level: 1, type: 'blanks', prompt: 'Each small square is 1 cm by 1 cm. Chloe cuts off the shaded triangle along the dotted line and moves it to the other side. What is the <b>area</b> of the slanted shape?',
+    { id: 'c', level: 1, type: 'blanks', prompt: 'Each small square is 1 cm by 1 cm. Dayang cuts off the shaded triangle along the dotted line and moves it to the other side. What is the <b>area</b> of the slanted shape?',
       art: (() => {
         const u = 26, x0 = 8, y0 = 8, g = gp(x0, y0, u);
         const shape = [[0, 4], [2, 0], [8, 0], [6, 4]].map(g);
@@ -315,7 +315,7 @@ const t07 = {
       template: 'Area = {0} cm² &nbsp;&nbsp; Side = {1} cm', blanks: [{ answer: 36 }, { answer: 6, size: 'sm' }],
       hint: 'Cutting and moving does not change the area. Which number times itself gives the area?',
       solution: ['Area of the rectangle = 9 × 4 = <b>36 cm²</b>. The square has the same area.', '6 × 6 = 36, so each side of the square is <b>6 cm</b>.', 'Slide the blue piece up 2 cm and left 3 cm:' + gridSvg(['bbbbbb', 'bbbbbb', 'aaabbb', 'aaabbb', 'aaaaaa', 'aaaaaa'], { u: 22, maxw: 160, label: 'The two pieces fitted together as a 6 by 6 square' })] },
-    { id: 'h', level: 3, type: 'blanks', prompt: 'This L shape is made of 3 squares, each 4 cm by 4 cm. Chloe cuts it into <b>4 identical smaller L shapes</b>, each the same shape as the big L. Each small L is made of 3 small squares. Find the side of a small square and the area of one small L.',
+    { id: 'h', level: 3, type: 'blanks', prompt: 'This L shape is made of 3 squares, each 4 cm by 4 cm. Dayang cuts it into <b>4 identical smaller L shapes</b>, each the same shape as the big L. Each small L is made of 3 small squares. Find the side of a small square and the area of one small L.',
       art: (() => {
         const u = 17, o = 30, g = gp(o, 10, u);
         return svg('0 0 190 170', poly([[0, 0], [4, 0], [4, 4], [8, 4], [8, 8], [0, 8]].map(g), '#c7e6ff', S) +
@@ -332,7 +332,7 @@ const t07 = {
       hint: 'Count in groups: the smallest triangles (pointing up and pointing down), then triangles made of 4 small ones, then the whole big triangle.',
       solution: ['Smallest triangles: 6 pointing up + 3 pointing down = 9.', 'Middle-sized triangles (each made of 4 small ones): 3.', 'The whole big triangle: 1.', 'Total: 9 + 3 + 1 = <b>13</b> triangles.'] },
   ],
-  adult: 'Links to school work: P4 area of squares and rectangles and composite figures made of rectangles. Cutting a shape into <b>identical</b> (congruent) pieces is <b>enrichment</b>: it builds spatial sense and careful checking. Common mistakes: thinking pieces with the same area are identical (question 4), and forgetting that a turned or flipped piece is still the same piece. Tip: let your child draw the shape on squared paper and colour each piece; real scissors help a lot!',
+  adult: 'Within KSSR Mathematics Year 4 (Space: perimeter and area of squares, rectangles and composite shapes). Cutting a shape into <b>identical</b> (congruent) pieces is <b>enrichment</b> (KBAT): it builds spatial sense and careful checking. Common mistakes: thinking pieces with the same area are identical (question 4), and forgetting that a turned or flipped piece is still the same piece. Tip: let your child draw the shape on squared paper and colour each piece; real scissors help a lot!',
 };
 
 /* ===================== Topic 8: Finding Angles Smartly ===================== */
@@ -375,14 +375,14 @@ const t08 = {
   img: { src: 'img/p4/t08-banner.webp', alt: 'Pupils using protractors and rulers at their desks during a maths lesson' },
   art: t08banner,
   explore: {
-    setup: 'During a maths lesson, Leo draws two straight lines crossing on the whiteboard. Chloe measures <b>one</b> of the four angles with her protractor. It is <b>40°</b>.',
-    img: { src: 'img/p4/t08-explore.webp', alt: 'Chloe measuring an angle with a protractor at the classroom whiteboard' },
+    setup: 'During a maths lesson, Rimau draws two straight lines crossing on the whiteboard. Dayang measures <b>one</b> of the four angles with her protractor. It is <b>40°</b>.',
+    img: { src: 'img/p4/t08-explore.webp', alt: 'Dayang measuring an angle with a protractor at the classroom whiteboard' },
     art: () => {
       const O = [170, 95];
       return svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#eafaf0"/>
         <rect x="24" y="16" width="292" height="160" rx="10" fill="#fff" ${S}/><rect x="120" y="176" width="100" height="8" rx="3" fill="#c9cfdc" ${S} stroke-width="2"/>
         ${crossFig(O, 88, 15, 55, ['40°', '?', '?', '?'], { r: 26, labR: 44, size: 17 })}
-        ${kid('chloe', { x: 88, y: 210, s: .66, pose: 'think', mood: 'think' })}${leo({ x: 250, y: 214, s: .6, pose: 'point' })}`, 'Chloe and Leo at a whiteboard with two crossing lines; one angle is 40°');
+        ${kid('chloe', { x: 88, y: 210, s: .66, pose: 'think', mood: 'think' })}${leo({ x: 250, y: 214, s: .6, pose: 'point' })}`, 'Dayang and Rimau at a whiteboard with two crossing lines; one angle is 40°');
     },
     steps: [
       { who: 'chloe', mood: 'think', text: 'I measured one angle: 40°. Do I really have to measure the other three?',
@@ -422,7 +422,7 @@ const t08 = {
       template: '∠<i>p</i> = {0}° &nbsp;&nbsp; ∠<i>q</i> = {1}°', blanks: [{ answer: 47 }, { answer: 133 }],
       hint: '∠<i>p</i> is straight across from the 47°. ∠<i>q</i> shares a straight line with the 47°.',
       solution: ['∠<i>p</i> and 47° are vertically opposite angles, so ∠<i>p</i> = <b>47°</b>.', '∠<i>q</i> and 47° are on a straight line, so ∠<i>q</i> = 180° − 47° = <b>133°</b>.'] },
-    { id: 'c', level: 1, type: 'blanks', prompt: 'A triangular flag for National Day has two angles of 65° and 48°. Find the third angle, ∠<i>c</i>.',
+    { id: 'c', level: 1, type: 'blanks', prompt: 'A triangular bunting flag for Hari Merdeka has two angles of 65° and 48°. Find the third angle, ∠<i>c</i>.',
       art: (() => {
         const T = triAngles(30, 175, 240, 65, 48);
         const [a0, a1] = angAt(T[0], T[1], T[2]), [b0, b1] = angAt(T[1], T[2], T[0]), [c0, c1] = angAt(T[2], T[0], T[1]);
@@ -478,7 +478,7 @@ const t08 = {
       hint: 'First find ∠ACB using the straight line BCD. Then use the angles in triangle ABC.',
       solution: ['B, C and D are on a straight line, so ∠ACB = 180° − 128° = 52°.', 'In triangle ABC: ∠<i>m</i> = 180° − 57° − 52° = <b>71°</b>.', 'Smart shortcut: 57° + 71° = 128°. The outside angle at C equals the two far inside angles added together!'] },
   ],
-  adult: 'Links to school work: P4 measuring and drawing angles. The angle facts here (angles on a straight line, at a point, vertically opposite, and angles in a triangle) are taught in <b>P5</b>, so this topic is <b>enrichment</b> for P4. Common mistakes: reading the bigger angle on a clock, counting an angle twice when there are many rays, and forgetting that folding keeps angles the same size. Tip: tear the corners off a paper triangle together to see why they make 180°.',
+  adult: 'Enrichment (KBAT): beyond the KSSR Year 4 content. It builds on KSSR Mathematics Year 4 (Space: measuring and drawing angles with a protractor). Angles in a triangle come later in primary KSSR (Year 6), while angles on a straight line, angles at a point and vertically opposite angles are taught in Form 1 (Lines and Angles), and clock-hand angles are not in KSSR at all, so this topic is <b>enrichment</b> for Year 4. Common mistakes: reading the bigger angle on a clock, counting an angle twice when there are many rays, and forgetting that folding keeps angles the same size. Tip: tear the corners off a paper triangle together to see why they make 180°.',
 };
 
 /* ===================== Maths in Life: Beautiful Tessellations ===================== */
@@ -502,18 +502,18 @@ function L2banner() {
 const L2 = {
   id: 'L2',
   title: 'Beautiful Tessellations',
-  intro: 'Look down at the floor of a kopitiam, a void deck or an old shophouse. The tiles fit together perfectly, with no gaps! What is the secret? It\'s all about angles.',
+  intro: 'Look down at the floor of a kopitiam, an apartment lobby or an old shophouse. The tiles fit together perfectly, with no gaps! What is the secret? It\'s all about angles.',
   skills: ['Tiling patterns', 'Angles at a point', 'Real life'],
-  img: { src: 'img/p4/l2-banner.webp', alt: 'Colourful Peranakan shophouses with patterned tiles in Joo Chiat' },
+  img: { src: 'img/p4/l2-banner.webp', alt: 'Colourful Peranakan shophouses with patterned tiles in Melaka' },
   art: L2banner,
   explore: {
-    setup: 'Aisyah visits her grandmother\'s shophouse in Joo Chiat, which has beautiful <b>Peranakan tiles</b>. On the way home, she notices that the void deck of her HDB block has <b>hexagon</b> tiles.',
+    setup: 'Aisyah visits her grandmother\'s shophouse in Melaka, which has beautiful <b>Peranakan tiles</b>. On the way home, she notices that the ground-floor lobby of her apartment block has <b>hexagon</b> tiles.',
     img: { src: 'img/p4/l2-explore.webp', alt: 'Aisyah admiring the patterned Peranakan floor tiles in her grandmother\'s shophouse' },
     art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#eef4ff"/>
       <rect x="0" y="0" width="340" height="40" rx="20" fill="#d4dbe8"/><rect x="0" y="28" width="340" height="14" fill="#c2cadb" ${S}/>
       <rect x="22" y="42" width="34" height="168" fill="#f3e3c3" ${S}/><rect x="284" y="42" width="34" height="168" fill="#f3e3c3" ${S}/>
       ${hexPatch(0, 205, 340, 95, 22, ['#86dca0', '#c9f0d4', '#e9f9ee'])}
-      ${kid('aisyah', { x: 115, y: 105, s: .82, pose: 'wave' })}${kid('arjun', { x: 225, y: 108, s: .8, pose: 'think', mood: 'think' })}`, 'Aisyah and Arjun at a void deck with a hexagon-tiled floor'),
+      ${kid('aisyah', { x: 115, y: 105, s: .82, pose: 'wave' })}${kid('arjun', { x: 225, y: 108, s: .8, pose: 'think', mood: 'think' })}`, 'Aisyah and Arjun in an apartment lobby with a hexagon-tiled floor'),
     steps: [
       { who: 'aisyah', text: 'The tiles cover the whole floor. There are no gaps between them and none of them overlap. How do they fit so well?' },
       { who: 'leo', text: 'A pattern of shapes that covers a flat surface with <b>no gaps and no overlaps</b> is called a <b>tessellation</b>. The secret is at the <b>corners</b>. Look at a point where tiles meet: square tiles have 4 corners of 90° meeting there.',
@@ -554,7 +554,7 @@ const L2 = {
       template: 'Triangles: {0}<br>Squares: {1}<br>Hexagons: {2}', blanks: [{ answer: 6, size: 'sm' }, { answer: 4, size: 'sm' }, { answer: 3, size: 'sm' }],
       hint: 'Count the tiles touching the red dot, or use 360° ÷ the size of one corner.',
       solution: ['Triangles: 360° ÷ 60° = <b>6</b>', 'Squares: 360° ÷ 90° = <b>4</b>', 'Hexagons: 360° ÷ 120° = <b>3</b>'] },
-    { id: 'c', level: 1, type: 'blanks', prompt: 'Three identical regular hexagon tiles meet at a point on a void deck floor. Find ∠<i>h</i>, the size of one corner of a hexagon.',
+    { id: 'c', level: 1, type: 'blanks', prompt: 'Three identical regular hexagon tiles meet at a point on an apartment lobby floor. Find ∠<i>h</i>, the size of one corner of a hexagon.',
       art: svg('0 0 220 200', vertexFig([110, 98], 50, [6, 6, 6], 90, { labels: [it('h'), '', ''], labR: 40, size: 18 }).inner, 'Three regular hexagons meeting at a point', 'style="max-width:220px"'),
       template: '∠<i>h</i> = {0}°', blanks: [{ answer: 120 }],
       hint: 'The 3 equal angles at the point make a full turn.',
@@ -574,7 +574,7 @@ const L2 = {
       template: '{0} triangles', blanks: [{ answer: 3, size: 'sm' }],
       hint: 'How many degrees do the 2 squares use? How many 60° corners fit into what is left?',
       solution: ['2 squares use 2 × 90° = 180°.', '360° − 180° = 180° is left.', '180° ÷ 60° = <b>3</b> triangles.'] },
-    { id: 'g', level: 2, type: 'blanks', prompt: 'The floor of a void deck room is a rectangle 6 m long and 4 m wide. It is covered with square tiles of side <b>50 cm</b>. How many tiles are needed?',
+    { id: 'g', level: 2, type: 'blanks', prompt: 'The floor of a room in the community hall is a rectangle 6 m long and 4 m wide. It is covered with square tiles of side <b>50 cm</b>. How many tiles are needed?',
       art: (() => { const u = 22; let g = ''; for (let i = 0; i < 12; i++) for (let j = 0; j < 8; j++) if (i < 3 && j < 2 || (i === 0 && j < 8) || (j === 0)) g += `<rect x="${20 + i * u}" y="${14 + j * u}" width="${u}" height="${u}" fill="${(i + j) % 2 ? '#fff3cf' : '#ffd66b'}" stroke="${ink}" stroke-width="1.4"/>`;
         return svg('0 0 330 220', `<rect x="20" y="14" width="${12 * u}" height="${8 * u}" fill="#fbfdff" ${S}/>` + g + `<rect x="20" y="14" width="${12 * u}" height="${8 * u}" fill="none" ${S}/>` + txt(20 + 6 * u, 14 + 8 * u + 16, '6 m', { size: 15 }) + txt(20 + 12 * u + 8, 14 + 4 * u, '4 m', { size: 15, anchor: 'start' }), 'A 6 m by 4 m floor partly covered with square tiles', 'style="max-width:300px"'); })(),
       template: '{0} tiles', blanks: [{ answer: 96 }],
@@ -595,7 +595,7 @@ const L2 = {
       template: '∠<i>k</i> = {0}°', blanks: [{ answer: 95 }],
       hint: 'The four different corners meet at one point with no gaps. What must they add up to?',
       solution: ['The 4 corners meet at a point, so they add up to 360°.', '70° + 85° + 110° = 265°', '∠<i>k</i> = 360° − 265° = <b>95°</b>', 'This also shows that the angles of <b>any</b> four-sided shape add up to 360°!'] },
-    { id: 'i', level: 3, type: 'blanks', prompt: 'A large hexagon tile at the Botanic Gardens is made of small equilateral triangles. Each side of the large hexagon is as long as <b>2</b> small triangle sides. How many small triangles are there?',
+    { id: 'i', level: 3, type: 'blanks', prompt: 'A large hexagon tile at the Perdana Botanical Garden is made of small equilateral triangles. Each side of the large hexagon is as long as <b>2</b> small triangle sides. How many small triangles are there?',
       art: (() => {
         const O = [110, 100], s = 42, e1 = [s, 0], e2 = [s / 2, -s * Math.sqrt(3) / 2], ap = 2 * s * Math.sqrt(3) / 2 + .01;
         const inside = (x, y) => [30, 90, 150].every(d => Math.abs((x - O[0]) * Math.cos(rad(d)) - (y - O[1]) * Math.sin(rad(d))) <= ap);
@@ -611,7 +611,7 @@ const L2 = {
       hint: 'Lines from the centre to the 6 corners split the hexagon into 6 big triangles. How many small triangles are in each big one?',
       solution: ['Lines from the centre to the 6 corners cut the hexagon into 6 big equilateral triangles.', 'Each big triangle has sides of 2 small sides, so it holds 4 small triangles (3 pointing one way, 1 the other).', '6 × 4 = <b>24</b> small triangles.'] },
   ],
-  adult: 'This "Maths in Life" page connects shapes, angles and art. It uses the fact that angles at a point add up to 360° (formally taught in P5), so it is <b>enrichment</b> that also links to P4 work on angles, squares and rectangles, and area (question 7). Ask your child to spot tessellations around Singapore: HDB void decks, kopitiam floors, Peranakan shophouse tiles in Joo Chiat and Katong, and MRT station walls. A fun project: cut a shape out of one side of a square and stick it on the opposite side, then trace it again and again to make an Escher-style pattern.',
+  adult: 'This "Maths in Life" page connects shapes, angles and art. It uses the fact that angles at a point add up to 360° (taught in Form 1, not in primary KSSR), so it is <b>enrichment</b> (KBAT) that also links to KSSR Year 4 work on angles, squares and rectangles, and area (question 7). Ask your child to spot tessellations around Malaysia: apartment lobbies, kopitiam floors, Peranakan shophouse tiles in Melaka and George Town, and LRT or MRT station walls. A fun project: cut a shape out of one side of a square and stick it on the opposite side, then trace it again and again to make an Escher-style pattern.',
 };
 
 export default { t07, t08, L2 };

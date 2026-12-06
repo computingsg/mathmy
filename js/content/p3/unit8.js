@@ -1,4 +1,4 @@
-// P3 Unit 8 · Work Backwards — original content, Singapore context.
+// P3 Unit 8 · Work Backwards — original content, Malaysian context.
 // Topics: fixing mistakes in × and ÷; Maths Story: the monkeys and the rambutans (work backwards, "borrow and give back").
 import { svg, T, INK } from './draw.js';
 
@@ -39,7 +39,6 @@ const t22 = {
   img: { src: 'img/p3/t22-banner.webp', alt: 'A teacher marks books at her desk while a boy holding his exercise book scratches his head and other pupils queue behind him' },
   explore: {
     setup: 'Arjun\'s homework says "multiply a number by <b>6</b>". By mistake he <b>divided</b> by 6 and got <b>7</b>. He spots his own mistake when he checks his work. What is the correct answer?',
-    img: { src: 'img/p3/t22-explore.webp', alt: 'Arjun clutches his head in dismay over his open exercise book while Leo the lion cub holds up a small whiteboard with a curved arrow going back' },
     art: () => flow([['÷ 6 (mistake)', '× 6']], 7, { label: 'Flow chart: an unknown number divided by 6 gives 7; undo by multiplying 7 by 6' }),
     steps: [
       { who: 'arjun', mood: 'think', text: 'Oops! Do I have to start my homework all over?' },
@@ -56,7 +55,7 @@ const t22 = {
     { title: 'Copied a digit wrongly?', text: 'The difference in answers = the number × the difference in the multipliers.' },
   ],
   practice: [
-    { id: 'a', level: 1, type: 'blanks', prompt: 'Chloe should have <b>divided</b> a number by 4, but she <b>multiplied</b> it by 4 and got 96. What is the correct answer?',
+    { id: 'a', level: 1, type: 'blanks', prompt: 'Dayang should have <b>divided</b> a number by 4, but she <b>multiplied</b> it by 4 and got 96. What is the correct answer?',
       template: '{0}', blanks: [{ answer: 6 }],
       hint: 'Undo × 4 first.', solution: ['The number: 96 ÷ 4 = 24.', 'Correct: 24 ÷ 4 = <b>6</b>'] },
     { id: 'b', level: 1, type: 'blanks', prompt: 'Wei Ming should have <b>multiplied</b> a number by 8, but he <b>added</b> 8 and got 20. What is the correct answer?',
@@ -72,7 +71,7 @@ const t22 = {
     { id: 'e', level: 2, type: 'blanks', prompt: 'Aisyah had to work out a number × 47, but she used 41 instead and got <b>246</b>. What is the correct answer?',
       template: '{0}', blanks: [{ answer: 282 }],
       hint: 'Number × 41 = 246.', solution: ['Number: 246 ÷ 41 = 6.', 'Correct: 6 × 47 = <b>282</b>'] },
-    { id: 'f', level: 2, type: 'blanks', prompt: 'Chloe had to work out a number × 25, but she copied it as × 52. Her answer was <b>81</b> too big. What is the correct answer?',
+    { id: 'f', level: 2, type: 'blanks', prompt: 'Dayang had to work out a number × 25, but she copied it as × 52. Her answer was <b>81</b> too big. What is the correct answer?',
       template: '{0}', blanks: [{ answer: 75 }],
       hint: '52 − 25 = 27. So 27 × the number = 81.', solution: ['The number: 81 ÷ 27 = 3.', 'Correct: 3 × 25 = <b>75</b>'] },
     { id: 'g', level: 3, type: 'blanks', prompt: 'Wei Ming should have taken 15 away from a number and then multiplied by 3. Instead he <b>added</b> 15 and then multiplied by 3, getting <b>99</b>. What is the correct answer?',
@@ -81,23 +80,22 @@ const t22 = {
     { id: 'h', level: 3, type: 'blanks', prompt: 'A number should have been divided by 9. Arjun divided it by 6 instead and got exactly <b>12</b>. What is the correct answer?',
       template: '{0}', blanks: [{ answer: 8 }],
       hint: 'The number is 12 × 6.', solution: ['Number: 12 × 6 = 72.', 'Correct: 72 ÷ 9 = <b>8</b>'] },
-    { id: 'i', level: 3, type: 'blanks', prompt: 'Chloe gives <b>half</b> of her stickers <b>plus 2</b> to Arjun. Then she gives <b>half</b> of the rest to Aisyah. She has <b>6</b> left. How many stickers did she have at first?',
+    { id: 'i', level: 3, type: 'blanks', prompt: 'Dayang gives <b>half</b> of her stickers <b>plus 2</b> to Arjun. Then she gives <b>half</b> of the rest to Aisyah. She has <b>6</b> left. How many stickers did she have at first?',
       template: '{0}', blanks: [{ answer: 28 }],
       hint: 'Before Aisyah she had 2 × 6. Before Arjun: add 2, then double.', solution: ['Before Aisyah: 6 × 2 = 12.', 'Before Arjun: (12 + 2) × 2 = <b>28</b>', 'Check: 28 → gives 16, leaves 12 → gives 6, leaves 6 ✓'] },
   ],
-  adult: '<b>Syllabus link:</b> inverse operations are part of MOE <b>P2–P3</b> work on the four operations; "work backwards" is a named heuristic in the MOE syllabus.<br><b>Common mistakes:</b> undoing in the forward order instead of the reverse order; forgetting to do the correct calculation at the end.<br><b>Tip:</b> draw a flow chart with arrows, then add "undo" arrows going the other way.',
+  adult: '<b>KSSR link:</b> Within KSSR Mathematics <b>Year 3</b> (Whole Numbers and Operations: the four operations within 10 000, using the inverse operation to check). "Work backwards" (bekerja ke belakang) is a problem-solving strategy used across KSSR; questions g and i are Enrichment (KBAT).<br><b>Common mistakes:</b> undoing in the forward order instead of the reverse order; forgetting to do the correct calculation at the end.<br><b>Tip:</b> draw a flow chart with arrows, then add "undo" arrows going the other way.',
 };
 
 // ---------- S3 · Maths Story: the monkeys and the rambutans ----------
 const S3 = {
   id: 'p3S3',
   title: 'The Monkeys and the Rambutans',
-  intro: 'A famous old puzzle about monkeys sharing fruit has puzzled grown-ups for a hundred years. Here is a smaller, Singapore version. Working backwards gets very messy — but a clever trick of <b>borrowing</b> some fruit makes it easy.',
+  intro: 'A famous old puzzle about monkeys sharing fruit has puzzled grown-ups for a hundred years. Here is a smaller, Malaysian version. Working backwards gets very messy — but a clever trick of <b>borrowing</b> some fruit makes it easy.',
   skills: ['Work backwards', 'Borrow and give back', 'Spot the pattern'],
   img: { src: 'img/p3/s3-banner.webp', alt: 'Three macaques sit on the grass under a full moon around a big pile of rambutans on a leaf, with smaller piles nearby' },
   explore: {
-    setup: 'Wei Ming and Leo hide behind a tree at MacRitchie and watch three long-tailed macaques with a pile of rambutans. The <b>first</b> monkey splits the pile into <b>3 equal piles</b> with <b>1 left over</b>. It eats the extra one, hides one pile, and pushes the other two piles back together. Then the <b>second</b> monkey comes along and does exactly the same, and then the <b>third</b>. What is the <b>smallest</b> number of rambutans the pile could have had?',
-    img: { src: 'img/p3/s3-explore.webp', alt: 'A macaque sits beside three small piles of three rambutans and one extra rambutan, while Wei Ming and Leo the lion cub peek out from behind a tree' },
+    setup: 'Wei Ming and Rimau hide behind a tree at the Penang Botanic Gardens and watch three long-tailed macaques with a pile of rambutans. The <b>first</b> monkey splits the pile into <b>3 equal piles</b> with <b>1 left over</b>. It eats the extra one, hides one pile, and pushes the other two piles back together. Then the <b>second</b> monkey comes along and does exactly the same, and then the <b>third</b>. What is the <b>smallest</b> number of rambutans the pile could have had?',
     art: () => piles([8, 8, 8], 1, { hide: 2, label: 'Rambutans in three equal piles of 8, with 1 left over; the third pile is dashed to show it is hidden' }),
     steps: [
       { who: 'weiming', mood: 'think', text: 'Each time it splits into 3 with 1 left over. Let\'s just try numbers… 4? 7? It gets stuck after one monkey.' },
@@ -133,7 +131,7 @@ const S3 = {
     { id: 'f', level: 2, type: 'blanks', prompt: 'In the story with three monkeys, 25 is the smallest pile. What is the <b>next</b> smallest pile that works?',
       template: '{0}', blanks: [{ answer: 52 }],
       hint: 'Pile + 2 must be a multiple of 27.', solution: ['Pile + 2 = 54, so the pile is <b>52</b>.', 'Check: 52 → 34 → 22 → 14 ✓'] },
-    { id: 'g', level: 3, type: 'blanks', prompt: 'A bus leaves the interchange. At the first stop, <b>half</b> of the passengers get off and <b>3</b> get on. At the second stop, <b>half</b> get off and <b>2</b> get on. Now there are <b>9</b> passengers. How many were on the bus at the start?',
+    { id: 'g', level: 3, type: 'blanks', prompt: 'A Rapid KL bus leaves the bus hub. At the first stop, <b>half</b> of the passengers get off and <b>3</b> get on. At the second stop, <b>half</b> get off and <b>2</b> get on. Now there are <b>9</b> passengers. How many were on the bus at the start?',
       art: flow([['half off', '× 2'], ['+ 3', '− 3'], ['half off', '× 2'], ['+ 2', '− 2']], 9, { label: 'Flow chart of the bus trip with undo steps underneath' }),
       template: '{0}', blanks: [{ answer: 22 }],
       hint: 'Undo from the end: − 2, × 2, − 3, × 2.', solution: ['9 − 2 = 7, 7 × 2 = 14, 14 − 3 = 11, 11 × 2 = <b>22</b>', 'Check: 22 → 11 + 3 = 14 → 7 + 2 = 9 ✓'] },
@@ -144,7 +142,7 @@ const S3 = {
       template: '{0}', blanks: [{ answer: 3121 }],
       hint: 'Borrow 4. Pile + 4 must split into 5 exactly, five times.', solution: ['Pile + 4 = 5 × 5 × 5 × 5 × 5 = 3125.', 'The pile is <b>3121</b>.'] },
   ],
-  adult: '<b>Syllabus link:</b> not a syllabus topic. It practises "work backwards" and the idea of an invariant trick (borrowing and giving back).<br><b>Where the idea comes from:</b> versions of this puzzle with sailors and coconuts were popular in the 1920s. The Nobel Prize-winning physicist Tsung-Dao Lee shared the five-monkeys version with gifted students in China in 1979, and showed the "borrow 4" trick.<br><b>Common mistakes:</b> forgetting the eaten fruit; giving back the borrowed fruit too early.<br><b>Tip:</b> act it out with 25 small objects.',
+  adult: '<b>KSSR link:</b> Enrichment (KBAT): not a KSSR topic. It practises "work backwards" and the idea of an invariant trick (borrowing and giving back).<br><b>Where the idea comes from:</b> versions of this puzzle with sailors and coconuts were popular in the 1920s. The Nobel Prize-winning physicist Tsung-Dao Lee shared the five-monkeys version with gifted students in China in 1979, and showed the "borrow 4" trick.<br><b>Common mistakes:</b> forgetting the eaten fruit; giving back the borrowed fruit too early.<br><b>Tip:</b> act it out with 25 small objects.',
 };
 
 export default { p3t22: t22, p3S3: S3 };

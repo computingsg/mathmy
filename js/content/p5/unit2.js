@@ -1,4 +1,4 @@
-// P5 Unit 2 · Calculation Power — original content, Singapore context.
+// P5 Unit 2 · Calculation Power — original content, Malaysian context.
 import * as A from '../../art.js';
 import { frac } from '../../format.js';
 const { svg, kid, leo } = A;
@@ -33,7 +33,6 @@ const t02 = {
   title: 'Factors and Multiples',
   intro: 'When things can be arranged in equal rows with nothing left over, factors are at work. Learn to find <b>every</b> factor of a number, quickly and without missing any.',
   skills: ['Factors', 'Multiples', 'Factor pairs'],
-  img: { src: 'img/p5/t02-banner.webp', alt: 'A grandfather and two children arranging potted plants into equal rows at a rooftop garden with the city skyline behind' },
   art: () => svg('0 0 360 220', `<rect width="360" height="220" rx="20" fill="#dff3ff"/>
     ${A.cloud(250, 18, .6)}${A.hdb(14, 30, 70, 130, '#ffe3b3', 6)}
     <path d="M0 150 h360 v50 a20 20 0 0 1 -20 20 h-320 a20 20 0 0 1 -20 -20z" fill="#bfe8c9"/>
@@ -43,11 +42,11 @@ const t02 = {
     ${T(245, 40, 0, '3 rows of 4 = 12', { size: 18, fill: '#fff', font: 'Baloo 2, sans-serif' })}
     ${kid('arjun', { x: 70, y: 96, s: .8, pose: 'wave' })}`, 'Arjun beside 12 potted plants arranged in 3 rows of 4 at a rooftop garden'),
   explore: {
-    setup: 'It\'s Racial Harmony Day! Mrs Lim needs <b>36 chairs</b> in the school hall for the parents watching the dances. She wants <b>equal rows</b>, with no chair left over.',
+    setup: 'It\'s the school\'s Malaysia Day concert! Cikgu Lim needs <b>36 chairs</b> in the school hall for the parents watching the dances. She wants <b>equal rows</b>, with no chair left over.',
     img: { src: 'img/p5/t02-explore.webp', alt: 'Pupils helping a teacher arrange chairs into equal rows in a school hall, with children in traditional costumes in the background' },
     art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#fff6e4"/>
       ${[0, 1, 2, 3].map(r => [0, 1, 2, 3, 4, 5, 6, 7, 8].map(c => chair(60 + c * 30, 40 + r * 34, ['#ff6b5b', '#4aa8ff', '#ffc94a', '#3dbb6b'][r])).join('')).join('')}
-      ${kid('chloe', { x: 90, y: 190, s: .7, pose: 'think', mood: 'think' })}${leo({ x: 240, y: 196, s: .66, pose: 'point' })}`, 'Chloe and Leo with 36 chairs in 4 rows of 9'),
+      ${kid('chloe', { x: 90, y: 190, s: .7, pose: 'think', mood: 'think' })}${leo({ x: 240, y: 196, s: .66, pose: 'point' })}`, 'Dayang and Rimau with 36 chairs in 4 rows of 9'),
     steps: [
       { who: 'chloe', mood: 'think', text: 'Can we do rows of 4? 36 ÷ 4 = 9 exactly, so yes: <b>4 rows of 9</b>.' },
       { who: 'leo', text: 'Because 36 ÷ 4 = 9 with <b>no remainder</b>, we say <b>4 is a factor of 36</b> and <b>9 is a factor of 36</b>. Turned around, <b>36 is a multiple of 4</b> and of 9. Always say "factor <b>of</b>" or "multiple <b>of</b>": a number is never just "a factor" by itself.' },
@@ -80,11 +79,11 @@ const t02 = {
       options: ['The smallest multiple of a number is the number itself.', 'Every factor of a number is smaller than the number.', '1 is a factor of every whole number.', 'A bigger number always has more factors than a smaller number.'], answer: [0, 2],
       hint: 'Is a number a factor of itself? Compare how many factors 20 and 23 have.',
       solution: ['The multiples of 7 are 7, 14, 21, …, so the smallest is 7 itself ✓.', 'Every number is a factor of itself (7 ÷ 7 = 1), so a factor is not always smaller ✗.', 'Any whole number ÷ 1 has no remainder ✓.', '20 has 6 factors (1, 2, 4, 5, 10, 20), but 23 has only 2 (1, 23) ✗.'] },
-    { id: 'd', level: 2, type: 'blanks', prompt: 'For the Racial Harmony Day dance, the P5 pupils can stand in rows of <b>6</b> or in rows of <b>8</b> with nobody left over. There are more than 30 but fewer than 60 dancers. How many dancers are there?',
+    { id: 'd', level: 2, type: 'blanks', prompt: 'For the Malaysia Day dance, the Year 5 pupils can stand in rows of <b>6</b> or in rows of <b>8</b> with nobody left over. There are more than 30 but fewer than 60 dancers. How many dancers are there?',
       template: '{0} dancers', blanks: [{ answer: 48 }],
       hint: 'The number must be a multiple of 6 <b>and</b> a multiple of 8. List the multiples of 8 between 30 and 60 and test each one.',
       solution: ['Multiples of 8 between 30 and 60: 32, 40, 48, 56.', 'Which of these is also a multiple of 6? 32 ÷ 6, 40 ÷ 6 and 56 ÷ 6 leave remainders, but 48 ÷ 6 = 8.', 'There are <b>48</b> dancers.'] },
-    { id: 'e', level: 2, type: 'blanks', prompt: 'Leo holds up two riddle cards. Find each number.<br>Card A: "I am a factor of 45 and a multiple of 3. I am between 10 and 40."<br>Card B: "I am a factor of 48 and a multiple of 6. I am between 20 and 40."',
+    { id: 'e', level: 2, type: 'blanks', prompt: 'Rimau holds up two riddle cards. Find each number.<br>Card A: "I am a factor of 45 and a multiple of 3. I am between 10 and 40."<br>Card B: "I am a factor of 48 and a multiple of 6. I am between 20 and 40."',
       template: 'A = {0} &nbsp; B = {1}', blanks: [{ answer: 15, label: 'card A' }, { answer: 24, label: 'card B' }],
       hint: 'List the factors of 45 first, then keep only the multiples of 3, then check the range. Do the same for 48.',
       solution: ['Factors of 45: 1, 3, 5, 9, 15, 45. Multiples of 3 among them: 3, 9, 15, 45. Between 10 and 40: <b>15</b>.', 'Factors of 48: 1, 2, 3, 4, 6, 8, 12, 16, 24, 48. Multiples of 6 among them: 6, 12, 24, 48. Between 20 and 40: <b>24</b>.'] },
@@ -92,7 +91,7 @@ const t02 = {
       template: 'Number of factors = {0} &nbsp; Biggest factor smaller than N = {1}', blanks: [{ answer: 8, label: 'number of factors' }, { answer: 35, label: 'biggest factor smaller than N' }],
       hint: '2, 5 and 7 are factors, but so are products of them, like 2 × 5. Don\'t forget 1 and N itself. N = 70.',
       solution: ['N = 2 × 5 × 7 = 70.', 'Factors: 1; 2, 5, 7; 2 × 5 = 10, 2 × 7 = 14, 5 × 7 = 35; 2 × 5 × 7 = 70.', 'That is <b>8</b> factors. The biggest one smaller than 70 is <b>35</b> (70 ÷ 2).'] },
-    { id: 'g', level: 2, type: 'blanks', prompt: 'Mrs Pillai packs <b>60 curry puffs</b> into boxes for a block party at the void deck. Every box must have the same number of curry puffs, with none left over. She wants <b>more than 1 box</b> and <b>more than 1 curry puff in each box</b>. How many different ways can she pack them?',
+    { id: 'g', level: 2, type: 'blanks', prompt: 'Mrs Pillai packs <b>60 curry puffs</b> into boxes for a gotong-royong day in her taman (housing estate). Every box must have the same number of curry puffs, with none left over. She wants <b>more than 1 box</b> and <b>more than 1 curry puff in each box</b>. How many different ways can she pack them?',
       template: '{0} ways', blanks: [{ answer: 10 }],
       hint: 'The number of curry puffs in a box must be a factor of 60. List all the factors of 60, then cross out the ones that break the rules.',
       solution: ['Factor pairs of 60: 1 × 60, 2 × 30, 3 × 20, 4 × 15, 5 × 12, 6 × 10. So 60 has 12 factors.', '1 puff per box (60 boxes) and 60 puffs in 1 box are not allowed.', '12 − 2 = <b>10</b> ways (2, 3, 4, 5, 6, 10, 12, 15, 20 or 30 puffs per box).'] },
@@ -100,12 +99,12 @@ const t02 = {
       template: '{0} numbers', blanks: [{ answer: 7 }],
       hint: 'Factors come in pairs. When can a number have one factor without a partner? Think about 6 × 6 = 36.',
       solution: ['Factors pair up, so the count is odd only when one pair is a number times <b>itself</b> (a square number).', 'Square numbers from 1 to 50: 1, 4, 9, 16, 25, 36, 49.', 'So <b>7</b> numbers have an odd number of factors. (Check: 16 has 1, 2, 4, 8, 16, which is 5 factors.)'] },
-    { id: 'i', level: 3, type: 'blanks', prompt: 'Arjun gives a clue about his HDB block number: "It is a 2-digit <b>odd</b> number greater than 30, and it has <b>exactly 3 factors</b>." What is his block number?',
-      template: 'Blk {0}', blanks: [{ answer: 49 }],
+    { id: 'i', level: 3, type: 'blanks', prompt: 'Arjun gives a clue about his apartment block number: "It is a 2-digit <b>odd</b> number greater than 30, and it has <b>exactly 3 factors</b>." What is his block number?',
+      template: 'Block {0}', blanks: [{ answer: 49 }],
       hint: 'A number with exactly 3 factors must be a square number (why?). Which square numbers have only 3 factors?',
-      solution: ['Exactly 3 factors is an odd number of factors, so the number must be a square.', 'A square like 36 has many factors, but the square of a <b>prime</b> has only three: 25 has 1, 5, 25 and 49 has 1, 7, 49.', 'Odd 2-digit squares of primes: 25 and 49. Greater than 30: Blk <b>49</b>.'] },
+      solution: ['Exactly 3 factors is an odd number of factors, so the number must be a square.', 'A square like 36 has many factors, but the square of a <b>prime</b> has only three: 25 has 1, 5, 25 and 49 has 1, 7, 49.', 'Odd 2-digit squares of primes: 25 and 49. Greater than 30: Block <b>49</b>.'] },
   ],
-  adult: '<b>Syllabus link:</b> factors, multiples and factor pairs are in the MOE <b>P4</b> syllabus (whole numbers), so this topic consolidates them and stretches them for P5. Questions f, h and i (counting factors from a product, and square numbers having an odd number of factors) are <b>enrichment</b>.<br><b>Common mistakes:</b> saying "4 is a factor" without saying of what; missing a factor because the search was not done in order; forgetting 1 and the number itself; thinking bigger numbers have more factors.<br><b>Tip:</b> the "stop when the pairs meet" rule means you only need to test divisors up to about the square root of the number. For 36, test up to 6.',
+  adult: '<b>KSSR link:</b> builds on multiplication and division facts (KSSR Mathematics Year 2–4) and links to prime numbers in <b>Year 5</b> (Whole Numbers and Operations). Factors and multiples as a full topic are taught in <b>Form 1</b> (KSSM: Factors and Multiples), so this topic is partly <b>Enrichment (KBAT)</b>. Questions f, h and i (counting factors from a product, and square numbers having an odd number of factors) are <b>enrichment</b>.<br><b>Common mistakes:</b> saying "4 is a factor" without saying of what; missing a factor because the search was not done in order; forgetting 1 and the number itself; thinking bigger numbers have more factors.<br><b>Tip:</b> the "stop when the pairs meet" rule means you only need to test divisors up to about the square root of the number. For 36, test up to 6.',
 };
 
 
@@ -141,17 +140,16 @@ const t03 = {
   title: 'Common Factors and Common Multiples',
   intro: 'Cutting things into the <b>biggest</b> equal pieces? Waiting for two buses to leave <b>together</b> again? Meet the HCF and the LCM, and a quick "ladder" that finds both at once.',
   skills: ['HCF', 'LCM', 'Ladder method'],
-  img: { src: 'img/p5/t03-banner.webp', alt: 'Commuters and two schoolchildren at a bus interchange with a green bus and a purple bus waiting under a big clock' },
   art: () => svg('0 0 360 220', `<rect width="360" height="220" rx="20" fill="#e6f3ff"/>
     <rect x="18" y="150" width="324" height="48" rx="10" fill="#c9cfdc" stroke="${INK}" stroke-width="2.5"/>
     <rect x="16" y="16" width="328" height="44" rx="10" fill="#23304a"/>
     ${T(180, 35, 0, 'Service 10 · every 12 min', { size: 13, fill: '#ffc94a' })}${T(180, 53, 0, 'Service 63 · every 15 min', { size: 13, fill: '#c9b8ff' })}
     <g transform="translate(40 78)"><rect width="128" height="62" rx="12" fill="#3dbb6b" stroke="${INK}" stroke-width="2.5"/><rect x="10" y="10" width="26" height="20" rx="4" fill="#cfefff"/><rect x="42" y="10" width="26" height="20" rx="4" fill="#cfefff"/><rect x="74" y="10" width="26" height="20" rx="4" fill="#cfefff"/><rect x="104" y="10" width="18" height="34" rx="4" fill="#cfefff"/><circle cx="28" cy="64" r="10" fill="${INK}"/><circle cx="100" cy="64" r="10" fill="${INK}"/>${T(56, 52, 0, '10', { size: 16, fill: '#fff' })}</g>
     <g transform="translate(196 78)"><rect width="128" height="62" rx="12" fill="#7b61ff" stroke="${INK}" stroke-width="2.5"/><rect x="10" y="10" width="26" height="20" rx="4" fill="#cfefff"/><rect x="42" y="10" width="26" height="20" rx="4" fill="#cfefff"/><rect x="74" y="10" width="26" height="20" rx="4" fill="#cfefff"/><rect x="104" y="10" width="18" height="34" rx="4" fill="#cfefff"/><circle cx="28" cy="64" r="10" fill="${INK}"/><circle cx="100" cy="64" r="10" fill="${INK}"/>${T(56, 52, 0, '63', { size: 16, fill: '#fff' })}</g>
-    ${T(180, 188, 0, 'Together again in … minutes?', { size: 16, font: 'Baloo 2, sans-serif' })}`, 'Two buses at an interchange with different departure intervals'),
+    ${T(180, 188, 0, 'Together again in … minutes?', { size: 16, font: 'Baloo 2, sans-serif' })}`, 'Two buses at a bus terminal with different departure intervals'),
   explore: {
-    img: { src: 'img/p5/t03-explore.webp', alt: 'A teacher holding up a batik cloth with a grid of square patterns while two children paint at a community centre class' },
-    setup: 'At the community centre\'s batik class, Aunty Salmah has a piece of cloth <b>42 cm</b> long and <b>30 cm</b> wide. She wants to cut it into <b>squares that are as big as possible</b>, all the same size, with no cloth wasted.',
+    img: { src: 'img/p5/t03-explore.webp', alt: 'A teacher holding up a batik cloth with a grid of square patterns while two children paint at a community hall class' },
+    setup: 'At the community hall\'s batik class, Aunty Salmah has a piece of cloth <b>42 cm</b> long and <b>30 cm</b> wide. She wants to cut it into <b>squares that are as big as possible</b>, all the same size, with no cloth wasted.',
     art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#fff0f5"/>
       <g transform="translate(44 44)">${(() => { let g = ''; const k = 6; g += `<rect width="${42 * k}" height="${30 * k}" fill="#ffc94a" stroke="${INK}" stroke-width="3"/>`; for (let i = 0; i < 7; i++) for (let j = 0; j < 5; j++) if ((i + j) % 2 === 0) g += `<rect x="${i * 36}" y="${j * 36}" width="36" height="36" fill="#ff8a7a" opacity=".55"/>`; for (let i = 0; i < 7; i++) for (let j = 0; j < 5; j++) g += `<circle cx="${i * 36 + 18}" cy="${j * 36 + 18}" r="7" fill="none" stroke="#7b61ff" stroke-width="2"/>`; return g; })()}</g>
       ${T(170, 32, 0, '42 cm × 30 cm batik cloth', { size: 16, font: 'Baloo 2, sans-serif' })}
@@ -176,7 +174,7 @@ const t03 = {
       template: 'HCF = {0} &nbsp; LCM = {1}', blanks: [{ answer: 6, label: 'HCF' }, { answer: 36, label: 'LCM' }],
       hint: 'Use the ladder: 12 and 18 can both be divided by 2, then by 3.',
       solution: ['2 | 12, 18 → 6, 9', '3 | 6, 9 → 2, 3 (nothing else goes into both)', 'HCF = 2 × 3 = <b>6</b>. LCM = 2 × 3 × 2 × 3 = <b>36</b>.', 'Check: 6 × 36 = 216 = 12 × 18 ✓'] },
-    { id: 'b', level: 1, type: 'blanks', prompt: 'For Teachers\' Day, Mr Ong cuts two ribbons, <b>45 cm</b> and <b>75 cm</b> long, into pieces that are all the same length and <b>as long as possible</b>, with nothing wasted. How long is each piece, and how many pieces are there altogether?',
+    { id: 'b', level: 1, type: 'blanks', prompt: 'For Teachers\' Day, Cikgu Jalong cuts two ribbons, <b>45 cm</b> and <b>75 cm</b> long, into pieces that are all the same length and <b>as long as possible</b>, with nothing wasted. How long is each piece, and how many pieces are there altogether?',
       template: 'Each piece is {0} cm long. There are {1} pieces.', blanks: [{ answer: 15, label: 'length of a piece' }, { answer: 8, label: 'number of pieces' }],
       hint: '"As long as possible" and "nothing wasted" means the HCF of 45 and 75.',
       solution: ['Factors of 45: 1, 3, 5, 9, 15, 45. Factors of 75: 1, 3, 5, 15, 25, 75.', 'HCF = <b>15</b>, so each piece is 15 cm long.', '45 ÷ 15 = 3 and 75 ÷ 15 = 5, so there are 3 + 5 = <b>8</b> pieces.'] },
@@ -184,11 +182,11 @@ const t03 = {
       options: ['Two lights blink every 4 s and every 6 s. When do they next blink together?', 'Share 24 apples and 36 oranges equally among as many baskets as possible.', 'Find the smallest number of sweets that can be packed in 5s or in 8s with none left over.', 'Cut a 20 cm by 28 cm card into the biggest squares possible.'], answer: [0, 2],
       hint: '"Together again" and "smallest number that fits both" point to the LCM. "Biggest pieces" and "as many groups as possible" point to the HCF.',
       solution: ['A: blinking together again happens at common multiples of 4 and 6, so this is the LCM (12 s) ✓.', 'B: as many baskets as possible is the HCF of 24 and 36 (12 baskets) ✗.', 'C: the smallest number that 5 and 8 both divide into is the LCM (40) ✓.', 'D: the biggest square is the HCF of 20 and 28 (4 cm) ✗.'] },
-    { id: 'd', level: 2, type: 'blanks', prompt: 'At a bus interchange, Service 10 leaves every <b>12 minutes</b> and Service 63 leaves every <b>15 minutes</b>. Both buses leave together at <b>6.30 a.m.</b> When do they next leave together?',
+    { id: 'd', level: 2, type: 'blanks', prompt: 'At a bus terminal, Service 10 leaves every <b>12 minutes</b> and Service 63 leaves every <b>15 minutes</b>. Both buses leave together at <b>6.30 a.m.</b> When do they next leave together?',
       template: 'At {0}.{1} a.m.', blanks: [{ answer: 7, size: 'sm', label: 'hour' }, { answer: 30, size: 'sm', label: 'minutes' }],
       hint: 'Find the LCM of 12 and 15. That many minutes after 6.30 a.m., both buses leave together.',
       solution: ['Multiples of 15: 15, 30, 45, <b>60</b>. 60 ÷ 12 = 5, so the LCM of 12 and 15 is 60.', 'They leave together every 60 minutes.', '60 minutes after 6.30 a.m. is <b>7.30 a.m.</b>'] },
-    { id: 'e', level: 2, type: 'blanks', prompt: 'For Children\'s Day, Mdm Tan shares <b>62 erasers</b> and <b>45 pencils</b> equally among the prefects. Afterwards <b>2 erasers are left over</b>, but she needs <b>3 more pencils</b> to give everyone the same number. What is the greatest possible number of prefects?',
+    { id: 'e', level: 2, type: 'blanks', prompt: 'For Children\'s Day, Puan Tan shares <b>62 erasers</b> and <b>45 pencils</b> equally among the prefects. Afterwards <b>2 erasers are left over</b>, but she needs <b>3 more pencils</b> to give everyone the same number. What is the greatest possible number of prefects?',
       template: '{0} prefects', blanks: [{ answer: 12 }],
       hint: 'First fix the numbers so that they share exactly: remove the 2 leftover erasers, and add the 3 missing pencils. Then find the HCF.',
       solution: ['Erasers shared exactly: 62 − 2 = 60. Pencils shared exactly: 45 + 3 = 48.', 'The number of prefects is a common factor of 60 and 48. HCF of 60 and 48 = <b>12</b>.', 'Check: 12 prefects get 5 erasers each (60) with 2 left ✓, and 4 pencils each would need 48, which is 3 more than 45 ✓.'] },
@@ -204,12 +202,12 @@ const t03 = {
       template: 'Smaller = {0} &nbsp; Larger = {1}', blanks: [{ answer: 24, label: 'smaller number' }, { answer: 56, label: 'larger number' }],
       hint: 'Both numbers are multiples of 8: write them as 8 × a and 8 × b, where a and b have no common factor except 1. What must a × b be?',
       solution: ['Write the numbers as 8a and 8b, where a and b share no common factor (otherwise the HCF would be bigger than 8).', 'LCM = 8 × a × b = 168, so a × b = 21.', 'Sum: 8a + 8b = 80, so a + b = 10.', 'a × b = 21 and a + b = 10 gives a = 3, b = 7.', 'The numbers are 8 × 3 = <b>24</b> and 8 × 7 = <b>56</b>. (Check: HCF 8, LCM 168, sum 80 ✓)'] },
-    { id: 'i', level: 3, type: 'blanks', prompt: 'In a light show at Gardens by the Bay, three lights flash every <b>6 s</b>, <b>8 s</b> and <b>10 s</b>. All three flash together at exactly <b>8.00 p.m.</b> How many times do all three flash together from 8.00 p.m. to 8.10 p.m., counting both 8.00 p.m. and 8.10 p.m.?',
+    { id: 'i', level: 3, type: 'blanks', prompt: 'In a light show at Putrajaya, three lights flash every <b>6 s</b>, <b>8 s</b> and <b>10 s</b>. All three flash together at exactly <b>8.00 p.m.</b> How many times do all three flash together from 8.00 p.m. to 8.10 p.m., counting both 8.00 p.m. and 8.10 p.m.?',
       template: '{0} times', blanks: [{ answer: 6 }],
       hint: 'Find the LCM of 6, 8 and 10 in seconds. How many seconds are there in 10 minutes?',
       solution: ['LCM of 6, 8 and 10: 2 | 6, 8, 10 → 3, 4, 5, which share no more factors, so LCM = 2 × 3 × 4 × 5 = 120 s.', 'They flash together every 120 s (2 minutes): at 8.00, 8.02, 8.04, 8.06, 8.08 and 8.10 p.m.', 'That is <b>6</b> times.'] },
   ],
-  adult: '<b>Syllabus link:</b> common factors and common multiples of two numbers are in the MOE <b>P4</b> syllabus. The terms HCF and LCM, three numbers at once, and the HCF × LCM fact are usually formalised in <b>Secondary 1</b>, so they are enrichment here. The ladder (short division) method is widely used in Singapore classrooms and tuition.<br><b>Common mistakes:</b> mixing up the two ("biggest pieces" needs the HCF even though the word "biggest" sounds like a multiple); forgetting to adjust for leftovers or shortfalls before finding the HCF/LCM; stopping the ladder too early.<br><b>Tip:</b> ask "Is my answer bigger or smaller than the numbers I started with?" The HCF is never bigger than the smaller number; the LCM is never smaller than the bigger number.',
+  adult: '<b>KSSR link:</b> common factors and common multiples are not a separate topic in KSSR Mathematics; HCF and LCM (including three numbers at once and the HCF × LCM fact) are formally taught in <b>Form 1</b> (KSSM: Factors and Multiples), so this topic is <b>Enrichment (KBAT)</b> beyond the KSSR Year 5 content. The ladder (short division) method is widely used in Malaysian classrooms and tuition.<br><b>Common mistakes:</b> mixing up the two ("biggest pieces" needs the HCF even though the word "biggest" sounds like a multiple); forgetting to adjust for leftovers or shortfalls before finding the HCF/LCM; stopping the ladder too early.<br><b>Tip:</b> ask "Is my answer bigger or smaller than the numbers I started with?" The HCF is never bigger than the smaller number; the LCM is never smaller than the bigger number.',
 };
 
 const isPrime = n => { if (n < 2) return false; for (let d = 2; d * d <= n; d++) if (n % d === 0) return false; return true; };
@@ -225,7 +223,7 @@ function sieve(n = 50) {
   }
   return svg(`0 0 ${cols * c + 8} ${rows * c + 8}`, g, `Sieve of numbers 1 to ${n} with the primes highlighted`, 'style="max-width:380px"');
 }
-// kueh arranged as an a × b rectangle
+// kuih arranged as an a × b rectangle
 function kuehArray(a, b, label, col = '#3dbb6b') {
   const r = 9, gap = 22;
   let g = '';
@@ -243,20 +241,20 @@ const t04 = {
   art: () => svg('0 0 360 220', `<rect width="360" height="220" rx="20" fill="#fff6e4"/>
     <g transform="translate(22 30)">${kuehArray(3, 4, '12 = 3 × 4 ✓ rectangle', '#ff8fb1')}</g>
     <g transform="translate(22 140)">${kuehArray(1, 7, '7: only 1 row!', '#3dbb6b')}</g>
-    ${leo({ x: 286, y: 92, s: .72, pose: 'point', mood: 'happy' })}`, 'Twelve kueh in a 3 by 4 rectangle and seven kueh that only fit in one row'),
+    ${leo({ x: 286, y: 92, s: .72, pose: 'point', mood: 'happy' })}`, 'Twelve kuih in a 3 by 4 rectangle and seven kuih that only fit in one row'),
   explore: {
-    img: { src: 'img/p5/t04-explore.webp', alt: 'A grandmother and her granddaughter at a pasar malam kueh stall with trays of kueh arranged in rectangles' },
-    setup: 'Chloe is helping at her grandma\'s kueh stall at the pasar malam. Grandma likes every tray to be a <b>rectangle with at least 2 rows</b>, and every row the same length.',
+    img: { src: 'img/p5/t04-explore.webp', alt: 'A grandmother and her granddaughter at a pasar malam kuih stall with trays of kuih arranged in rectangles' },
+    setup: 'Dayang is helping at her grandma\'s kuih stall at the pasar malam. Grandma likes every tray to be a <b>rectangle with at least 2 rows</b>, and every row the same length.',
     art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#eef8ff"/>
       <rect x="20" y="22" width="300" height="118" rx="12" fill="#fff" stroke="${INK}" stroke-width="2.5"/>
       <g transform="translate(34 34)">${kuehArray(2, 6, '2 × 6', '#ff8fb1')}</g><g transform="translate(200 34)">${kuehArray(3, 4, '3 × 4', '#ffc94a')}</g>
-      ${T(170, 160, 0, '12 kueh: many rectangles', { size: 15 })}
+      ${T(170, 160, 0, '12 kuih: many rectangles', { size: 15 })}
       <rect x="20" y="176" width="300" height="56" rx="12" fill="#fff" stroke="${INK}" stroke-width="2.5"/>
       <g transform="translate(26 186)">${kuehArray(1, 13, '', '#3dbb6b')}</g>
-      ${T(170, 258, 0, '13 kueh: only one long row!', { size: 15, fill: '#d6453a' })}
-      ${kid('chloe', { x: 300, y: 254, s: .3, pose: 'think', mood: 'think' })}`, '12 kueh arranged as 2 by 6 and 3 by 4, and 13 kueh in a single row'),
+      ${T(170, 258, 0, '13 kuih: only one long row!', { size: 15, fill: '#d6453a' })}
+      ${kid('chloe', { x: 300, y: 254, s: .3, pose: 'think', mood: 'think' })}`, '12 kuih arranged as 2 by 6 and 3 by 4, and 13 kuih in a single row'),
     steps: [
-      { who: 'chloe', text: '12 kueh are easy: 2 rows of 6, or 3 rows of 4. But 13 kueh? 13 ÷ 2, 13 ÷ 3, 13 ÷ 4 … nothing works. They only fit in <b>one long row</b>!' },
+      { who: 'chloe', text: '12 kuih are easy: 2 rows of 6, or 3 rows of 4. But 13 kuih? 13 ÷ 2, 13 ÷ 3, 13 ÷ 4 … nothing works. They only fit in <b>one long row</b>!' },
       { who: 'leo', text: 'That\'s because 13 has <b>exactly two factors</b>: 1 and 13. A number like that is a <b>prime number</b>. A number with <b>more</b> than two factors, like 12, is a <b>composite number</b>.' },
       { who: 'arjun', mood: 'think', text: 'What about 1? Its only factor is 1, just <b>one</b> factor. So 1 is <b>neither</b> prime nor composite.' },
       { who: 'leo', text: 'Here\'s a smart way to find all the primes up to 50, called a <b>sieve</b>. Cross out 1. Keep 2 but cross out the other multiples of 2. Keep 3 but cross out the other multiples of 3. Do the same for 5 and 7. Whatever is left is prime!', art: () => sieve(50) },
@@ -286,19 +284,19 @@ const t04 = {
       blanks: [{ answer: 2, size: 'sm' }, { answer: 13, size: 'sm' }, { answer: 5, size: 'sm' }, { answer: 13, size: 'sm' }, { answer: 7, size: 'sm' }, { answer: 13, size: 'sm' }],
       hint: 'Try dividing by the small primes 2, 3, 5, 7 in turn.',
       solution: ['26 ÷ 2 = 13, so 26 = <b>2 × 13</b>.', '65 ends in 5: 65 ÷ 5 = 13, so 65 = <b>5 × 13</b>.', '91 ÷ 7 = 13, so 91 = <b>7 × 13</b>.'] },
-    { id: 'd', level: 2, type: 'blanks', prompt: 'Chloe takes two different buses to school. Both service numbers are <b>prime numbers</b>, and they add up to <b>45</b>. What are the two service numbers?',
+    { id: 'd', level: 2, type: 'blanks', prompt: 'Dayang takes two different buses to school. Both service numbers are <b>prime numbers</b>, and they add up to <b>45</b>. What are the two service numbers?',
       template: 'Service {0} and Service {1} (smaller first)', blanks: [{ answer: 2, size: 'sm', label: 'smaller service number' }, { answer: 43, size: 'sm', label: 'larger service number' }],
       hint: '45 is odd. Odd + odd = even, so the two primes cannot both be odd.',
-      solution: ['Two odd numbers always add up to an even number, but 45 is odd.', 'So one of the primes must be the only even prime, <b>2</b>.', 'The other is 45 − 2 = <b>43</b>, which is prime ✓. (Both are real bus services in Singapore!)'] },
-    { id: 'e', level: 2, type: 'blanks', prompt: 'Volunteers pack <b>125 NDP funpacks</b> into cartons. The number of cartons is a <b>prime</b> number, and each carton holds the same <b>composite</b> number of funpacks. How many cartons are there, and how many funpacks are in each?',
-      template: '{0} cartons, {1} funpacks in each', blanks: [{ answer: 5, label: 'cartons' }, { answer: 25, label: 'funpacks in each' }],
+      solution: ['Two odd numbers always add up to an even number, but 45 is odd.', 'So one of the primes must be the only even prime, <b>2</b>.', 'The other is 45 − 2 = <b>43</b>, which is prime ✓.'] },
+    { id: 'e', level: 2, type: 'blanks', prompt: 'Volunteers pack <b>125 Hari Merdeka goodie bags</b> into cartons. The number of cartons is a <b>prime</b> number, and each carton holds the same <b>composite</b> number of goodie bags. How many cartons are there, and how many goodie bags are in each?',
+      template: '{0} cartons, {1} goodie bags in each', blanks: [{ answer: 5, label: 'cartons' }, { answer: 25, label: 'goodie bags in each' }],
       hint: 'Write 125 as a product of two numbers in every possible way. Which way uses a prime and a composite?',
-      solution: ['125 = 1 × 125 = 5 × 25. (125 ÷ 2, 3, 4, 6, 7, … do not work.)', '1 is not prime, so 1 carton of 125 is not allowed. 25 cartons of 5 is not allowed either, because 25 is not prime.', 'So there are <b>5</b> cartons (prime) with <b>25</b> funpacks in each (composite).'] },
+      solution: ['125 = 1 × 125 = 5 × 25. (125 ÷ 2, 3, 4, 6, 7, … do not work.)', '1 is not prime, so 1 carton of 125 is not allowed. 25 cartons of 5 is not allowed either, because 25 is not prime.', 'So there are <b>5</b> cartons (prime) with <b>25</b> goodie bags in each (composite).'] },
     { id: 'f', level: 2, type: 'blanks', prompt: 'Three friends\' locker numbers are prime numbers a, b and c, with a &lt; b &lt; c. Also a + b = 16 and b + c = 24. What is a + b + c?',
       template: 'a + b + c = {0}', blanks: [{ answer: 29 }],
       hint: 'List the pairs of primes that add up to 16, and the pairs that add up to 24. The number b must appear in both lists.',
       solution: ['Pairs of primes adding to 16: 3 + 13, 5 + 11.', 'Pairs of primes adding to 24: 5 + 19, 7 + 17, 11 + 13.', 'b must be the bigger number in the first pair and the smaller number in the second pair. Only <b>11</b> works: a = 5, b = 11, c = 13.', 'a + b + c = 5 + 11 + 13 = <b>29</b>'] },
-    { id: 'g', level: 2, type: 'blanks', prompt: 'Leo is delivering flyers to HDB blocks numbered <b>60 to 80</b>. He only visits blocks whose numbers are prime. How many blocks does he visit?',
+    { id: 'g', level: 2, type: 'blanks', prompt: 'Rimau is delivering flyers to apartment blocks numbered <b>60 to 80</b>. He only visits blocks whose numbers are prime. How many blocks does he visit?',
       template: '{0} blocks', blanks: [{ answer: 5 }],
       hint: 'Skip the even numbers and the numbers ending in 5. Then test the rest by dividing by 3 and 7.',
       solution: ['Odd numbers from 60 to 80 not ending in 5: 61, 63, 67, 69, 71, 73, 77, 79.', 'Cross out multiples of 3 (63, 69) and of 7 (77).', 'Primes left: 61, 67, 71, 73, 79, which is <b>5</b> blocks.'] },
@@ -311,7 +309,7 @@ const t04 = {
       hint: 'To make the largest one small, the 8 primes should be as close to each other as possible. 200 ÷ 8 = 25. Could the largest prime be 23? Try the next prime up.',
       solution: ['200 ÷ 8 = 25, so the largest prime must be at least 25. The first prime that is 25 or more is 29 (23 is too small: 8 × 23 = 184 &lt; 200).', 'Can 29 work? Try 29 × 6 = 174, then 200 − 174 = 26 = 23 + 3.', '29 + 29 + 29 + 29 + 29 + 29 + 23 + 3 = 200 uses 8 primes ✓.', 'So the smallest possible largest prime is <b>29</b>.'] },
   ],
-  adult: '<b>Syllabus link:</b> prime and composite numbers are <b>not</b> in the current MOE primary syllabus. They appear in <b>Secondary 1</b> (primes, prime factorisation), so this whole topic is <b>enrichment</b>, building on P4 factors and multiples. It is a favourite area for maths olympiad questions.<br><b>Common mistakes:</b> thinking 1 is prime; thinking all odd numbers are prime (9, 21, 51, 57, 91 are traps); forgetting that 2 is prime.<br><b>Tip:</b> the parity idea (odd + odd = even, so an odd sum of two primes must include 2) unlocks many puzzle questions. Encourage children to ask "odd or even?" early.',
+  adult: '<b>KSSR link:</b> within KSSR Mathematics <b>Year 5</b> (Whole Numbers and Operations: prime numbers). The word "composite", the sieve and the parity puzzles (questions d, f, h and i) go further and are <b>Enrichment (KBAT)</b>; prime factorisation follows in <b>Form 1</b>. It is a favourite area for maths olympiad questions.<br><b>Common mistakes:</b> thinking 1 is prime; thinking all odd numbers are prime (9, 21, 51, 57, 91 are traps); forgetting that 2 is prime.<br><b>Tip:</b> the parity idea (odd + odd = even, so an odd sum of two primes must include 2) unlocks many puzzle questions. Encourage children to ask "odd or even?" early.',
 };
 
 // factor tree: node = number or [number, left, right]. Leaves get their own columns, so nothing overlaps.
@@ -342,8 +340,8 @@ const t05 = {
   skills: ['Factor trees', 'Prime factors', 'Counting factors'],
   img: { src: 'img/p5/t05-banner.webp', alt: 'Pupils building a large paper factor tree in a school makerspace with their teacher' },
   explore: {
-    img: { src: 'img/p5/t05-explore.webp', alt: 'Three cousins of different ages at a birthday party at an HDB void deck' },
-    setup: 'At a family party at the void deck, Cousin Farah says: "Our three ages multiplied together make <b>1001</b>. We are all older than 1." How old are the cousins?',
+    img: { src: 'img/p5/t05-explore.webp', alt: 'Three cousins of different ages at a birthday party on the ground floor of an apartment block' },
+    setup: 'At a family party on the ground floor of their apartment block, Cousin Farah says: "Our three ages multiplied together make <b>1001</b>. We are all older than 1." How old are the cousins?',
     steps: [
       { who: 'arjun', mood: 'think', text: '1001 is big… where do I even start? Guessing will take forever.' },
       { who: 'leo', text: 'Break it into <b>prime factors</b>. Try the small primes one by one: 1001 is odd (not ÷ 2), its digits add to 2 (not ÷ 3), it does not end in 0 or 5 (not ÷ 5). Try 7: 1001 ÷ 7 = <b>143</b>. Then 143 ÷ 11 = <b>13</b>.', art: () => factorTree([1001, 7, [143, 11, 13]]) },
@@ -376,7 +374,7 @@ const t05 = {
       template: '{0} factors', blanks: [{ answer: 12 }],
       hint: '72 = 2 × 2 × 2 × 3 × 3. How many choices are there for the number of 2s, and for the number of 3s?',
       solution: ['72 = 2<sup>3</sup> × 3<sup>2</sup>.', 'A factor can use 0, 1, 2 or 3 twos (4 choices) and 0, 1 or 2 threes (3 choices).', '4 × 3 = <b>12</b> factors: 1, 2, 3, 4, 6, 8, 9, 12, 18, 24, 36, 72 ✓'] },
-    { id: 'e', level: 2, type: 'blanks', prompt: 'Jun Jie\'s HDB unit number and the next unit number are two <b>consecutive</b> whole numbers whose product is <b>702</b>. What are the two numbers?',
+    { id: 'e', level: 2, type: 'blanks', prompt: 'Jun Jie\'s apartment unit number and the next unit number are two <b>consecutive</b> whole numbers whose product is <b>702</b>. What are the two numbers?',
       template: '{0} and {1}', blanks: [{ answer: 26, label: 'smaller number' }, { answer: 27, label: 'larger number' }],
       hint: 'Factorise 702, then regroup the primes into two numbers that are 1 apart. They must be close to each other. What is 25 × 25?',
       solution: ['702 = 2 × 3 × 3 × 3 × 13.', 'The two numbers are close together, near 26 (since 26 × 26 = 676).', 'Group as 2 × 13 = 26 and 3 × 3 × 3 = 27.', 'The numbers are <b>26</b> and <b>27</b>.'] },
@@ -397,7 +395,7 @@ const t05 = {
       hint: 'Each end zero comes from a 10 = 2 × 5. There are plenty of 2s, so count how many 5s appear in the prime factors.',
       solution: ['Each zero at the end needs a factor 10 = 2 × 5.', 'Factors of 5 come from 5, 10, 15 and 20: four 5s. (No number up to 20 contains 5 × 5.)', 'There are many more 2s than 5s, so there are <b>4</b> zeros.', '(Check: 1 × 2 × … × 20 = 2 432 902 008 176 640 000.)'] },
   ],
-  adult: '<b>Syllabus link:</b> prime factorisation and index notation are <b>Secondary 1</b> topics, so this is <b>enrichment</b> that builds directly on P4 factors and on the primes in Topic 4. The "add 1 to each power and multiply" rule for counting factors is an olympiad favourite.<br><b>Common mistakes:</b> stopping a factor tree at a composite number (e.g. leaving a 9); forgetting the 1 + 1 for a prime that appears once; counting 2s instead of 5s for end zeros.<br><b>Tip:</b> let children start factor trees in different ways and compare. Discovering that they always reach the same primes is a powerful moment.',
+  adult: '<b>KSSR link:</b> prime factorisation is taught in <b>Form 1</b> (KSSM: Factors and Multiples) and index notation in <b>Form 2</b> (Indices), so this is <b>Enrichment (KBAT)</b> beyond the KSSR Year 5 content. It builds directly on the Year 5 prime numbers in Topic 4. The "add 1 to each power and multiply" rule for counting factors is an olympiad favourite.<br><b>Common mistakes:</b> stopping a factor tree at a composite number (e.g. leaving a 9); forgetting the 1 + 1 for a prime that appears once; counting 2s instead of 5s for end zeros.<br><b>Tip:</b> let children start factor trees in different ways and compare. Discovering that they always reach the same primes is a powerful moment.',
 };
 
 /* ===================== Topic 6: Divisibility Detective ===================== */
@@ -406,16 +404,19 @@ const t06 = {
   title: 'Divisibility Detective',
   intro: 'Can you tell whether a big number divides exactly by 3, 4, 8, 9 or 11 <b>without</b> doing the division? Learn the detective rules, then use them to recover smudged digits!',
   skills: ['Divisibility rules', 'Digit sums', 'Missing digits'],
-  img: { src: 'img/p5/t06-banner.webp', alt: 'Pupils in paper detective hats examining number cards with magnifying glasses, with a lion plush on the desk' },
+  art: () => svg('0 0 360 220', `<rect width="360" height="220" rx="20" fill="#eef8ff"/>
+    ${[['3672', '#ffc94a'], ['7392', '#ff8fb1'], ['4851', '#cdeee0']].map(([n, c], i) => `<rect x="${22 + i * 82}" y="36" width="70" height="44" rx="10" fill="${c}" stroke="${INK}" stroke-width="2.5"/>${T(57 + i * 82, 66, 0, n, { size: 18 })}`).join('')}
+    <circle cx="110" cy="150" r="34" fill="#dff3ff" stroke="${INK}" stroke-width="5"/><path d="M134 174 l30 30" stroke="${INK}" stroke-width="9" stroke-linecap="round"/>${T(110, 158, 0, '÷ 9 ?', { size: 18, fill: '#d6453a' })}
+    ${leo({ x: 290, y: 120, s: .72, pose: 'point', mood: 'think' })}`, 'Number cards and a magnifying glass, with Rimau the tiger cub'),
   explore: {
-    img: { src: 'img/p5/t06-explore.webp', alt: 'Two children examining a smudged receipt at a neighbourhood provision shop' },
-    setup: 'Mr Kumar\'s provision shop sold <b>72 identical packets</b> of kaya to a school canteen. The receipt got wet: the total shows <b>$□67.9□</b>, with the first and last digits smudged. Mr Kumar wants to charge the canteen exactly the right amount, not a cent more. Every packet costs the same. What was the total?',
+    img: { src: 'img/p5/t06-explore.webp', alt: 'Two children examining a smudged receipt at a neighbourhood kedai runcit (provision shop)' },
+    setup: 'Mr Kumar\'s kedai runcit sold <b>72 identical packets</b> of kaya to a school canteen. The receipt got wet: the total shows <b>RM□67.9□</b>, with the first and last digits smudged. Mr Kumar wants to charge the canteen exactly the right amount, not a sen more. Every packet costs the same. What was the total?',
     steps: [
-      { who: 'weiming', mood: 'think', text: 'In cents, the total is a 5-digit number □679□. It must be a multiple of 72, because 72 packets cost the same. But I can\'t divide by 72 without knowing the digits!' },
+      { who: 'weiming', mood: 'think', text: 'In sen, the total is a 5-digit number □679□. It must be a multiple of 72, because 72 packets cost the same. But I can\'t divide by 72 without knowing the digits!' },
       { who: 'leo', text: 'Split 72 into <b>8 × 9</b> (they share no common factor). The total must divide by 8 <b>and</b> by 9. Each has a quick test that only needs some of the digits.' },
       { who: 'chloe', text: '<b>Test for 8:</b> the number made by the <b>last three digits</b> must divide by 8. So 79□ must divide by 8. Only <b>792</b> works (792 = 8 × 99). The last digit is <b>2</b>!' },
       { who: 'arjun', text: '<b>Test for 9:</b> the <b>digit sum</b> must divide by 9. □ + 6 + 7 + 9 + 2 = □ + 24. The next multiple of 9 is 27, so the first digit is <b>3</b>.' },
-      { who: 'leo', text: 'The total was <b>$367.92</b>. Check: 36 792 ÷ 72 = 511, so each packet cost <b>$5.11</b>. Case closed! 🔍',
+      { who: 'leo', text: 'The total was <b>RM367.92</b>. Check: 36 792 ÷ 72 = 511, so each packet cost <b>RM5.11</b>. Case closed! 🔍',
         art: () => `<table class="tbl"><thead><tr><th>Divides by</th><th>Detective test</th></tr></thead><tbody>
           <tr><td>2, 5, 10</td><td>look at the last digit</td></tr><tr><td>4</td><td>last <b>two</b> digits divide by 4</td></tr><tr><td>8</td><td>last <b>three</b> digits divide by 8</td></tr>
           <tr><td>3, 9</td><td><b>digit sum</b> divides by 3 (or 9)</td></tr><tr><td>11</td><td>(sum of digits in odd places) − (sum in even places) is 0 or divides by 11</td></tr>
@@ -466,7 +467,7 @@ const t06 = {
       hint: 'List the 2-digit multiples of 13. For each one, which last digit makes the digit sum a multiple of 9? Sometimes there are two choices!',
       solution: ['2-digit multiples of 13: 13, 26, 39, 52, 65, 78, 91.', 'For each, choose a last digit so the digit sum is a multiple of 9: 13 → 135; 26 → 261; 39 → 396; 52 → 522; 65 → 657; 78 → 783; 91 → 918.', 'Could any have two choices (last digit 0 and 9)? Only if the first two digits already add to a multiple of 9, but none of them do.', 'So there are <b>7</b> numbers.'] },
   ],
-  adult: '<b>Syllabus link:</b> divisibility tests are not formally in the MOE primary syllabus; the tests for 2, 5 and 10 are often met in P3–P4, and the rest are <b>enrichment</b>. Missing-digit problems combining two tests are common in olympiad and GEP-style papers.<br><b>Common mistakes:</b> using 12 = 2 × 6 (which share a factor) instead of 3 × 4; for 8, checking only two digits; mixing up the odd and even places in the 11 test.<br><b>Tip:</b> ask children to explain why the digit-sum test works (10 = 9 + 1, 100 = 99 + 1, …). It is a beautiful early piece of reasoning.',
+  adult: '<b>KSSR link:</b> divisibility tests are not formally in KSSR Mathematics; odd and even numbers (Year 4) and the tests for 2, 5 and 10 are often met in Years 3–4, and the rest are <b>Enrichment (KBAT)</b>. Missing-digit problems combining two tests are common in olympiad and KBAT-style papers.<br><b>Common mistakes:</b> using 12 = 2 × 6 (which share a factor) instead of 3 × 4; for 8, checking only two digits; mixing up the odd and even places in the 11 test.<br><b>Tip:</b> ask children to explain why the digit-sum test works (10 = 9 + 1, 100 = 99 + 1, …). It is a beautiful early piece of reasoning.',
 };
 
 /* ===================== Topic 7: Decimal Shortcuts ===================== */
@@ -478,10 +479,10 @@ const t07 = {
   img: { src: 'img/p5/t07-banner.webp', alt: 'A boy racing a calculator in mental sums at a school maths fair while classmates cheer' },
   explore: {
     img: { src: 'img/p5/t07-explore.webp', alt: 'Two pupils buying chicken rice at a busy hawker centre' },
-    setup: 'At the hawker centre, Aunty Rosnah buys <b>8</b> packets of chicken rice at <b>$4.25</b> each for her family, and Uncle Jun buys <b>2</b> more at the same price for his. Chloe and Aisyah try to find the total in their heads.',
+    setup: 'At the hawker centre, Aunty Rosnah buys <b>8</b> packets of chicken rice at <b>RM4.25</b> each for her family, and Uncle Jun buys <b>2</b> more at the same price for his. Dayang and Aisyah try to find the total in their heads.',
     steps: [
       { who: 'chloe', mood: 'think', text: '8 × 4.25 = … and then 2 × 4.25 = … and then add them. That\'s a lot of steps!' },
-      { who: 'leo', text: 'Both use <b>$4.25</b>. Take it out as a <b>common factor</b>: 8 × 4.25 + 2 × 4.25 = (8 + 2) × 4.25 = 10 × 4.25 = <b>$42.50</b>. One easy step!' },
+      { who: 'leo', text: 'Both use <b>RM4.25</b>. Take it out as a <b>common factor</b>: 8 × 4.25 + 2 × 4.25 = (8 + 2) × 4.25 = 10 × 4.25 = <b>RM42.50</b>. One easy step!' },
       { who: 'aisyah', text: 'I know some <b>friendly pairs</b> that make 1 or 10: 0.25 × 4 = 1, 0.125 × 8 = 1, 1.25 × 8 = 10, 2.5 × 4 = 10, 0.5 × 2 = 1.',
         art: () => `<table class="tbl"><thead><tr><th>Friendly pair</th><th>Makes</th></tr></thead><tbody><tr><td>0.5 × 2</td><td>1</td></tr><tr><td>0.25 × 4</td><td>1</td></tr><tr><td>0.125 × 8</td><td>1</td></tr><tr><td>2.5 × 4</td><td>10</td></tr><tr><td>1.25 × 8</td><td>10</td></tr><tr><td>12.5 × 8</td><td>100</td></tr></tbody></table>` },
       { who: 'arjun', text: 'So 0.125 × 72 = 0.125 × 8 × 9 = 1 × 9 = <b>9</b>. I split 72 into 8 × 9 to make a friendly pair!' },
@@ -500,10 +501,10 @@ const t07 = {
       template: '0.25 × 3.7 × 4 = {0}<br>1.25 × 2.3 × 8 = {1}', blanks: [{ answer: 3.7 }, { answer: 23 }],
       hint: 'Multiply the friendly pair first.',
       solution: ['0.25 × 4 = 1, so the answer is 1 × 3.7 = <b>3.7</b>.', '1.25 × 8 = 10, so the answer is 10 × 2.3 = <b>23</b>.'] },
-    { id: 'b', level: 1, type: 'blanks', prompt: 'Mr Ravi buys <b>4.6 kg</b> of prawns at $7.30 per kg and another 4.6 kg of fish at $2.70 per kg at the wet market. What does he pay altogether?',
-      template: '${0}', blanks: [{ answer: 46 }],
+    { id: 'b', level: 1, type: 'blanks', prompt: 'Mr Ravi buys <b>4.6 kg</b> of tomatoes at RM7.30 per kg and another 4.6 kg of potatoes at RM2.70 per kg at the pasar tani (farmers\' market). What does he pay altogether?',
+      template: 'RM{0}', blanks: [{ answer: 46 }],
       hint: 'Both parts use 4.6 kg. 4.6 × 7.30 + 4.6 × 2.70 = 4.6 × (… + …).',
-      solution: ['4.6 × 7.30 + 4.6 × 2.70 = 4.6 × (7.30 + 2.70)', '= 4.6 × 10 = <b>$46.00</b>'] },
+      solution: ['4.6 × 7.30 + 4.6 × 2.70 = 4.6 × (7.30 + 2.70)', '= 4.6 × 10 = <b>RM46.00</b>'] },
     { id: 'c', level: 1, type: 'blanks', prompt: 'Work out 0.125 × 72 using a friendly pair.',
       template: '{0}', blanks: [{ answer: 9 }],
       hint: '72 = 8 × 9.',
@@ -516,10 +517,10 @@ const t07 = {
       template: '{0}', blanks: [{ answer: 74 }],
       hint: '0.74 = 0.1 × 7.4. Now look for a common factor.',
       solution: ['0.74 = 0.1 × 7.4.', '9.9 × 7.4 + 0.1 × 7.4 = (9.9 + 0.1) × 7.4 = 10 × 7.4 = <b>74</b>'] },
-    { id: 'f', level: 2, type: 'blanks', prompt: 'A kopitiam sells kaya toast sets at <b>$3.99</b> each. A tour group buys <b>25</b> sets. Find the total quickly.',
-      template: '${0}', blanks: [{ answer: 99.75 }],
-      hint: '$3.99 = $4 − $0.01. Work out 25 × $4, then take away 25 × $0.01.',
-      solution: ['25 × 3.99 = 25 × (4 − 0.01) = 100 − 0.25', '= <b>$99.75</b>'] },
+    { id: 'f', level: 2, type: 'blanks', prompt: 'A kopitiam sells kaya toast sets at <b>RM3.99</b> each. A tour group buys <b>25</b> sets. Find the total quickly.',
+      template: 'RM{0}', blanks: [{ answer: 99.75 }],
+      hint: 'RM3.99 = RM4 − RM0.01. Work out 25 × RM4, then take away 25 × RM0.01.',
+      solution: ['25 × 3.99 = 25 × (4 − 0.01) = 100 − 0.25', '= <b>RM99.75</b>'] },
     { id: 'g', level: 2, type: 'blanks', prompt: 'Work out 6.25 × 4.37 + 62.5 × 0.563.',
       template: '{0}', blanks: [{ answer: 62.5 }],
       hint: 'Rewrite 62.5 × 0.563 so that it has a factor 6.25 too.',
@@ -533,7 +534,7 @@ const t07 = {
       hint: 'Make every part have the factor 4.8: 0.48 × 37.5 = 4.8 × 3.75, and 2.4 × 2 = 4.8 × 1.',
       solution: ['0.48 × 37.5 = 4.8 × 3.75 (point moved). And 2.4 × 2 = 4.8 × 1 (double one, halve the other).', '4.8 × (7.25 + 3.75 − 1) = 4.8 × 10', '= <b>48</b>'] },
   ],
-  adult: '<b>Syllabus link:</b> P5 decimals (multiplying and dividing decimals by whole numbers and by 10, 100, 1000) and P4–P5 mental-calculation strategies. Using the distributive law with decimals and "moving the decimal point" between factors is <b>enrichment</b> that strengthens number sense.<br><b>Common mistakes:</b> moving the decimal point in the same direction in both factors; forgetting the adjustment step in "round and adjust"; using a common factor that only appears in some of the terms.<br><b>Tip:</b> have children estimate first (about how big should the answer be?) so they can spot a misplaced decimal point.',
+  adult: '<b>KSSR link:</b> within KSSR Mathematics Year 4–5 decimals (multiplying and dividing decimals by whole numbers and by 10, 100, 1000) and mental-calculation strategies. Using the distributive law with decimals and "moving the decimal point" between factors is <b>enrichment</b> that strengthens number sense.<br><b>Common mistakes:</b> moving the decimal point in the same direction in both factors; forgetting the adjustment step in "round and adjust"; using a common factor that only appears in some of the terms.<br><b>Tip:</b> have children estimate first (about how big should the answer be?) so they can spot a misplaced decimal point.',
 };
 
 const OP = (c, sym) => `<span style="color:${c};font-weight:900">${sym}</span>`;
@@ -556,8 +557,8 @@ const t08 = {
   skills: ['Following rules', 'Order of operations', 'Working backwards'],
   img: { src: 'img/p5/t08-banner.webp', alt: 'Four pupils inventing their own symbols on a whiteboard' },
   explore: {
-    img: { src: 'img/p5/t08-explore.webp', alt: 'Children pressing buttons on a colourful code machine exhibit at the Science Centre' },
-    setup: 'At the Science Centre, a "code machine" takes in two numbers a and b and follows a secret rule: <b>a ' + STAR + ' b = 2 × a − b + 5</b>.',
+    img: { src: 'img/p5/t08-explore.webp', alt: 'Children pressing buttons on a colourful code machine exhibit at Petrosains' },
+    setup: 'At Petrosains, a "code machine" takes in two numbers a and b and follows a secret rule: <b>a ' + STAR + ' b = 2 × a − b + 5</b>.',
     steps: [
       { who: 'aisyah', text: 'Let me try 6 ' + STAR + ' 4. Put a = 6 and b = 4 into the rule: 2 × 6 − 4 + 5 = <b>13</b>.', art: () => machine(6, 4, '2a − b + 5', 13) },
       { who: 'weiming', mood: 'think', text: 'Is 4 ' + STAR + ' 6 the same? 2 × 4 − 6 + 5 = <b>7</b>. Different! The <b>order matters</b> for this rule: the first number is always a.' },
@@ -597,7 +598,7 @@ const t08 = {
       template: '10 ' + TRI + ' 4 = {0}<br>If x ' + TRI + ' 4 = 50, then x = {1}', blanks: [{ answer: 46 }, { answer: 11, label: 'x' }],
       hint: 'x ' + TRI + ' 4 = x + (x + 1) + (x + 2) + (x + 3) = 4 × x + 6.',
       solution: ['10 ' + TRI + ' 4 = 10 + 11 + 12 + 13 = <b>46</b>', 'x ' + TRI + ' 4 = 4 × x + 6 = 50, so 4 × x = 44 and x = <b>11</b>.'] },
-    { id: 'g', level: 2, type: 'blanks', prompt: 'In a game at the void deck, a ' + HASH + ' b means "the <b>larger</b> of a and b" and a ' + DIA + ' b means "the <b>smaller</b> of a and b". Work out (2.5 ' + HASH + ' 1.9) ' + DIA + ' (3 ' + DIA + ' 2.2).',
+    { id: 'g', level: 2, type: 'blanks', prompt: 'In a game at the playground, a ' + HASH + ' b means "the <b>larger</b> of a and b" and a ' + DIA + ' b means "the <b>smaller</b> of a and b". Work out (2.5 ' + HASH + ' 1.9) ' + DIA + ' (3 ' + DIA + ' 2.2).',
       template: '{0}', blanks: [{ answer: 2.2 }],
       hint: 'Work out each bracket first.',
       solution: ['2.5 ' + HASH + ' 1.9 = 2.5 (the larger)', '3 ' + DIA + ' 2.2 = 2.2 (the smaller)', '2.5 ' + DIA + ' 2.2 = <b>2.2</b> (the smaller)'] },
@@ -605,15 +606,15 @@ const t08 = {
       template: '1 ' + HASH + ' 2 ' + HASH + ' 3 = {0} &nbsp; x = {1}', blanks: [{ answer: 23 }, { answer: 5, label: 'x' }],
       hint: 'x ' + HASH + ' x = x × x + x + x. Try small whole numbers for x.',
       solution: ['1 ' + HASH + ' 2 = 2 + 1 + 2 = 5, then 5 ' + HASH + ' 3 = 15 + 5 + 3 = <b>23</b>.', 'x × x + 2 × x = 35. Try x = 5: 25 + 10 = 35 ✓. So x = <b>5</b>.'] },
-    { id: 'i', level: 3, type: 'blanks', prompt: 'a ' + STAR + ' b = (a + b) ÷ 2, the number halfway between a and b. Leo works out 1 ' + STAR + ' (2 ' + STAR + ' (3 ' + STAR + ' 5)). What does he get?',
+    { id: 'i', level: 3, type: 'blanks', prompt: 'a ' + STAR + ' b = (a + b) ÷ 2, the number halfway between a and b. Rimau works out 1 ' + STAR + ' (2 ' + STAR + ' (3 ' + STAR + ' 5)). What does he get?',
       template: '{0}', blanks: [{ answer: 2 }],
       hint: 'Start with the innermost bracket: 3 ' + STAR + ' 5.',
       solution: ['3 ' + STAR + ' 5 = (3 + 5) ÷ 2 = 4', '2 ' + STAR + ' 4 = (2 + 4) ÷ 2 = 3', '1 ' + STAR + ' 3 = (1 + 3) ÷ 2 = <b>2</b>'] },
   ],
-  adult: '<b>Syllabus link:</b> "defined operations" are not in the MOE syllabus, but they practise the <b>order of operations</b> (P4–P5) and prepare children for <b>algebra</b> (P6), where letters stand for numbers. This topic is <b>enrichment</b>, common in olympiad papers.<br><b>Common mistakes:</b> swapping a and b; ignoring brackets; forgetting the normal order of operations inside the rule.<br><b>Tip:</b> let children invent their own operation and test a friend. Checking whether a ' + STAR + ' b = b ' + STAR + ' a is a lovely early look at "commutative" rules.',
+  adult: '<b>KSSR link:</b> "defined operations" are not in KSSR Mathematics, but they practise <b>mixed operations</b> and finding unknowns (KSSR Year 4–5) and prepare children for <b>algebra</b> (Form 1), where letters stand for numbers. This topic is <b>Enrichment (KBAT)</b>, common in olympiad papers.<br><b>Common mistakes:</b> swapping a and b; ignoring brackets; forgetting the normal order of operations inside the rule.<br><b>Tip:</b> let children invent their own operation and test a friend. Checking whether a ' + STAR + ' b = b ' + STAR + ' a is a lovely early look at "commutative" rules.',
 };
 
-/* ===================== Story 1: Climbing the Void Deck Stairs ===================== */
+/* ===================== Story 1: Climbing the Block Stairs ===================== */
 const stairs = n => { const f = [1, 1]; for (let i = 2; i <= n; i++) f[i] = f[i - 1] + f[i - 2]; return f[n]; };
 function _unusedStairsPic(paths) {
   // up to 4 steps, each path drawn as hops
@@ -629,20 +630,20 @@ function _unusedStairsPic(paths) {
 }
 const S1 = {
   id: 'p5S1',
-  title: 'Maths Story: Climbing the Void Deck Stairs',
-  intro: 'Wei Ming climbs the stairs up from the void deck every day, taking one or two steps at a time. How many different ways can he do it? The answer hides one of the most famous number patterns in the world!',
+  title: 'Maths Story: Climbing the Block Stairs',
+  intro: 'Wei Ming climbs the stairs up from the ground floor of his apartment block every day, taking one or two steps at a time. How many different ways can he do it? The answer hides one of the most famous number patterns in the world!',
   skills: ['Patterns', 'Counting ways', 'Fibonacci numbers'],
-  img: { src: 'img/p5/s1-banner.webp', alt: 'Pupils admiring the spiral pattern of a giant sunflower in the Flower Dome at Gardens by the Bay' },
+  img: { src: 'img/p5/s1-banner.webp', alt: 'Pupils and their teacher admiring the spiral pattern of a giant sunflower and pine cones in a glass-house garden' },
   explore: {
-    img: { src: 'img/p5/s1-explore.webp', alt: 'A boy climbing the stairs of an HDB block one or two steps at a time while a friend counts from the landing' },
-    setup: 'The lift at Blk 128 is under repair, so Wei Ming walks up. Each time, he climbs either <b>1 step</b> or <b>2 steps</b>. Aisyah wonders: "How many different ways can you climb a flight of <b>10 steps</b>?"',
+    img: { src: 'img/p5/s1-explore.webp', alt: 'A boy climbing the stairs of an apartment block one or two steps at a time while a friend counts from the landing' },
+    setup: 'The lift at Block 128 is under repair, so Wei Ming walks up. Each time, he climbs either <b>1 step</b> or <b>2 steps</b>. Aisyah wonders: "How many different ways can you climb a flight of <b>10 steps</b>?"',
     steps: [
       { who: 'weiming', mood: 'think', text: 'Ten steps is too many to list. Let me start small. 1 step: only (1). 2 steps: (1,1) or (2), which is 2 ways. 3 steps: (1,1,1), (1,2), (2,1): 3 ways.' },
       { who: 'aisyah', text: '4 steps: 1+1+1+1, 1+1+2, 1+2+1, 2+1+1, 2+2. That makes <b>5 ways</b>. So far it goes 1, 2, 3, 5…' },
       { who: 'leo', mood: 'think', text: 'Think about your <b>last move</b> onto step 4. You either came from step 3 (one step) or from step 2 (two steps). So ways(4) = ways(3) + ways(2) = 3 + 2 = 5. Each number is the <b>sum of the two before it</b>!' },
       { who: 'arjun', text: 'So: 1, 2, 3, 5, 8, 13, 21, 34, 55, <b>89</b>. There are <b>89 ways</b> to climb 10 steps!',
         art: () => [[1, 2, 3, 4, 5], [6, 7, 8, 9, 10]].map(r => `<table class="tbl" style="margin-bottom:6px"><tbody><tr><th>Steps</th>${r.map(n => `<th>${n}</th>`).join('')}</tr><tr><th>Ways</th>${r.map(n => `<td class="${n === 10 ? 'hl' : ''}">${stairs(n)}</td>`).join('')}</tr></tbody></table>`).join('') },
-      { who: 'chloe', text: 'These are the <b>Fibonacci numbers</b>: 1, 1, 2, 3, 5, 8, 13, … At the Flower Dome, the seeds in a sunflower curl in spirals, and the numbers of spirals are usually two Fibonacci neighbours, such as 34 and 55!' },
+      { who: 'chloe', text: 'These are the <b>Fibonacci numbers</b>: 1, 1, 2, 3, 5, 8, 13, … In a big sunflower, the seeds curl in spirals, and the numbers of spirals are usually two Fibonacci neighbours, such as 34 and 55!' },
       { who: 'leo', text: 'The same pattern counts lots of things: ways to tile a long path with 2-by-1 tiles, family trees of bees, and the spirals on pineapples and pine cones. A simple rule, "add the last two", makes something beautiful.' },
     ],
   },
@@ -665,11 +666,11 @@ const S1 = {
       options: ['21', '40', '89', '100', '144'], answer: [0, 2, 4],
       hint: 'List the Fibonacci numbers up to 150.',
       solution: '1, 1, 2, 3, 5, 8, 13, <b>21</b>, 34, 55, <b>89</b>, <b>144</b>. 40 and 100 are not in the list.' },
-    { id: 'd', level: 2, type: 'blanks', prompt: 'The staircase to the rooftop garden has <b>12</b> steps. How many ways can Chloe climb it, taking 1 or 2 steps at a time?',
+    { id: 'd', level: 2, type: 'blanks', prompt: 'The staircase to the rooftop garden has <b>12</b> steps. How many ways can Dayang climb it, taking 1 or 2 steps at a time?',
       template: '{0} ways', blanks: [{ answer: 233 }],
       hint: '10 steps: 89 ways. 9 steps: 55 ways. Keep going.',
       solution: ['11 steps: 89 + 55 = 144', '12 steps: 144 + 89 = <b>233</b>'] },
-    { id: 'e', level: 2, type: 'blanks', prompt: 'A path at East Coast Park is 2 m wide and <b>8 m</b> long. It is paved with tiles 1 m by 2 m, which can lie across or along the path. In how many different ways can it be paved?',
+    { id: 'e', level: 2, type: 'blanks', prompt: 'A path at Port Dickson beach is 2 m wide and <b>8 m</b> long. It is paved with tiles 1 m by 2 m, which can lie across or along the path. In how many different ways can it be paved?',
       template: '{0} ways', blanks: [{ answer: 34 }],
       hint: 'Look at the end of the path. Either one tile lies across it (leaving 7 m), or two tiles lie along it side by side (leaving 6 m).',
       solution: ['ways(n) = ways(n − 1) + ways(n − 2), with ways(1) = 1 and ways(2) = 2.', '1, 2, 3, 5, 8, 13, 21, <b>34</b>'] },
@@ -681,7 +682,7 @@ const S1 = {
       template: '{0} ways', blanks: [{ answer: 24 }],
       hint: 'Now the last move can come from 1, 2 or 3 steps below. ways(1) = 1, ways(2) = 2, ways(3) = 4.',
       solution: ['ways(n) = ways(n − 1) + ways(n − 2) + ways(n − 3).', 'ways(1) = 1, ways(2) = 2, ways(3) = 4 (1+1+1, 1+2, 2+1, 3).', 'ways(4) = 4 + 2 + 1 = 7, ways(5) = 7 + 4 + 2 = 13, ways(6) = 13 + 7 + 4 = <b>24</b>'] },
-    { id: 'h', level: 3, type: 'blanks', prompt: 'The stairs at Blk 128 are broken at <b>step 5</b>: nobody may stand on it. Taking 1 or 2 steps at a time, how many ways can Wei Ming climb <b>10 steps</b>?',
+    { id: 'h', level: 3, type: 'blanks', prompt: 'The stairs at Block 128 are broken at <b>step 5</b>: nobody may stand on it. Taking 1 or 2 steps at a time, how many ways can Wei Ming climb <b>10 steps</b>?',
       template: '{0} ways', blanks: [{ answer: 25 }],
       hint: 'He must jump from step 4 straight to step 6. Count the ways to reach step 4, then the ways from step 6 to step 10.',
       solution: ['To avoid step 5, he must step on 4 and then take a 2-step to 6.', 'Ways to reach step 4: 5. Ways from step 6 to step 10 (4 more steps): 5.', 'Total: 5 × 5 = <b>25</b>'] },
@@ -690,7 +691,7 @@ const S1 = {
       hint: 'The 11th Fibonacci number is 89.',
       solution: ['1 + 1 + 2 + 3 + 5 + 8 + 13 + 21 + 34 + 55 = <b>143</b>.', 'The 11th is 34 + 55 = 89, and the 12th is 55 + 89 = <b>144</b>.', 'The sum of the first n Fibonacci numbers is always 1 less than the (n + 2)th one!'] },
   ],
-  adult: '<b>About this story:</b> the Fibonacci sequence is usually introduced with a famous puzzle about rabbits from 13th-century Italy. Here children discover the same numbers on the stairs of an HDB block, through the key idea of thinking about the <b>last move</b> (a first taste of recursion). <b>Syllabus link:</b> number patterns (P4–P5); recursive counting is <b>enrichment</b>.<br><b>Discussion:</b> ask children to find Fibonacci numbers in nature at the Gardens by the Bay domes or the Botanic Gardens: count the spirals on a pine cone or pineapple.',
+  adult: '<b>About this story:</b> the Fibonacci sequence is usually introduced with a famous puzzle about rabbits from 13th-century Italy. Here children discover the same numbers on the stairs of an apartment block, through the key idea of thinking about the <b>last move</b> (a first taste of recursion). <b>KSSR link:</b> number patterns (KSSR Year 4–5); recursive counting is <b>Enrichment (KBAT)</b>.<br><b>Discussion:</b> ask children to find Fibonacci numbers in nature at the Perdana Botanical Garden in Kuala Lumpur or a park near home: count the spirals on a pine cone or pineapple.',
 };
 
 export default { p5t02: t02, p5t03: t03, p5t04: t04, p5t05: t05, p5t06: t06, p5t07: t07, p5t08: t08, p5S1: S1 };

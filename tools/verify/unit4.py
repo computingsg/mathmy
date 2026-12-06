@@ -5,7 +5,7 @@ import json, subprocess, heapq
 from itertools import permutations, product
 
 js = "import u from './js/content/unit4.js'; const o={}; for (const [k,t] of Object.entries(u)) o[k]=Object.fromEntries(t.practice.map(q=>[q.id, q.type==='blanks'? q.blanks.map(b=>[].concat(b.answer)[0]) : q.type==='mcq' ? q.answer : q.pairs.map(p=>p[2])])); console.log(JSON.stringify(o));"
-stored = json.loads(subprocess.check_output(['node', '--input-type=module', '-e', js], cwd='/home/claude/sgctmath'))
+stored = json.loads(subprocess.check_output(['node', '--input-type=module', '-e', js], cwd=__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..', '..')))
 bad = 0
 def check(tid, qid, computed, note=''):
     global bad

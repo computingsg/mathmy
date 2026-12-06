@@ -1,4 +1,4 @@
-// P2 Unit 3 · Symbol Sense — original content, Singapore context.
+// P2 Unit 3 · Symbol Sense — original content, Malaysian context.
 // Topics: what × and ÷ mean (groups, arrays, sharing, grouping); brackets and order of operations.
 import { svg, T, INK } from './draw.js';
 
@@ -32,7 +32,7 @@ const t04 = {
   skills: ['Equal groups', 'Rows and columns', 'Sharing and grouping'],
   img: { src: 'img/p2/t04-banner.webp', alt: 'An auntie in her kitchen uses tongs to pack curry puffs from a big basket into paper boxes.' },
   explore: {
-    setup: 'Chloe\'s aunt packs curry puffs into boxes for her Christmas party with the neighbours. There are <b>4</b> boxes and each box holds <b>3</b> curry puffs. How many curry puffs are there? Then the <b>12</b> puffs are shared equally by <b>4</b> children. How many does each child get?',
+    setup: 'Dayang\'s aunt in Kuching packs curry puffs (karipap) into boxes for her Christmas open house with the neighbours. There are <b>4</b> boxes and each box holds <b>3</b> curry puffs. How many curry puffs are there? Then the <b>12</b> puffs are shared equally by <b>4</b> children. How many does each child get?',
     img: { src: 'img/p2/t04-explore.webp', alt: 'In a flat decorated for Christmas, an auntie shares curry puffs onto plates while four excited children from the neighbourhood wait round the dining table.' },
     art: () => dots(4, 3, { label: '4 rows of 3 dots standing for 4 boxes of 3 curry puffs' }),
     steps: [
@@ -60,7 +60,7 @@ const t04 = {
     { id: 'c', level: 1, type: 'blanks', prompt: 'For Hari Raya, Aisyah\'s mum shares <b>12</b> pineapple tarts equally on <b>3</b> plates for visitors. How many tarts are on each plate?',
       art: plates(3, 4, { label: '12 tarts shared equally onto 3 plates' }),
       template: '12 ÷ 3 = {0}', blanks: [{ answer: 4 }],
-      hint: 'Deal the sweets out one at a time to each plate.', solution: ['12 shared equally into 3 groups: <b>4</b> on each plate.'] },
+      hint: 'Deal the tarts out one at a time to each plate.', solution: ['12 shared equally into 3 groups: <b>4</b> on each plate.'] },
     { id: 'd', level: 2, type: 'blanks', prompt: 'Wei Ming takes 5 away again and again: 20 − 5 − 5 − 5 − 5 = 0. Write this as a division.',
       template: '20 ÷ 5 = {0}', blanks: [{ answer: 4 }],
       hint: 'How many times did he take away 5?', solution: ['He took away 5 four times, so there are four 5s in 20: 20 ÷ 5 = <b>4</b>.'] },
@@ -82,7 +82,7 @@ const t04 = {
       template: '{0} chairs', blanks: [{ answer: 18 }],
       hint: 'First find the number of rows: 30 ÷ 6.', solution: ['30 ÷ 6 = 5 rows.', '5 − 2 = 3 rows are left: 3 × 6 = <b>18</b> chairs.'] },
   ],
-  adult: '<b>Syllabus link:</b> MOE <b>P2</b> Multiplication and Division: the meaning of × as equal groups and repeated addition, and ÷ as sharing and grouping; multiplication tables of 2, 3, 4, 5 and 10.<br><b>Common mistakes:</b> thinking ÷ only means sharing; mixing up "4 groups of 3" and "4 + 3".<br><b>Tip:</b> act out both meanings of ÷ with real objects: deal them out one by one (sharing), or scoop them up in equal handfuls (grouping).',
+  adult: '<b>Syllabus link:</b> Within KSSR Mathematics <b>Year 2</b> (Whole Numbers and Basic Operations: multiplication as equal groups and repeated addition, division as sharing and grouping, and the multiplication tables). This builds on repeated addition and subtraction in Year 1.<br><b>Common mistakes:</b> thinking ÷ only means sharing; mixing up "4 groups of 3" and "4 + 3".<br><b>Tip:</b> act out both meanings of ÷ with real objects: deal them out one by one (sharing), or scoop them up in equal handfuls (grouping).',
 };
 
 // ---------- t05 · Brackets go first ----------
@@ -93,11 +93,11 @@ const t05 = {
   skills: ['Brackets first', '× and ÷ before + and −', 'Left to right'],
   img: { src: 'img/p2/t05-banner.webp', alt: 'A girl points at a blank whiteboard while a puzzled boy scratches his head and classmates watch from their desks.' },
   explore: {
-    setup: 'Arjun and Chloe both work out <b>20 − 4 × 3</b>. Arjun gets <b>48</b>. Chloe gets <b>8</b>. Who is right?',
-    img: { src: 'img/p2/t05-explore.webp', alt: 'Arjun scratches his head over his workbook while Chloe smiles and points at her own working on the next desk.' },
+    setup: 'Arjun and Dayang both work out <b>20 − 4 × 3</b>. Arjun gets <b>48</b>. Dayang gets <b>8</b>. Who is right?',
+    img: { src: 'img/p2/t05-explore.webp', alt: 'Arjun scratches his head over his workbook while Dayang smiles and points at her own working on the next desk.' },
     steps: [
       { who: 'arjun', mood: 'think', text: 'I went from left to right: 20 − 4 = 16, then 16 × 3 = 48.' },
-      { who: 'leo', mood: 'teach', text: 'There\'s a rule: <b>× and ÷ go before + and −</b>. So first 4 × 3 = 12, then 20 − 12 = <b>8</b>. Chloe is right.' },
+      { who: 'leo', mood: 'teach', text: 'There\'s a rule: <b>× and ÷ go before + and −</b>. So first 4 × 3 = 12, then 20 − 12 = <b>8</b>. Dayang is right.' },
       { who: 'arjun', text: 'But what if I really want to subtract first?' },
       { who: 'leo', mood: 'teach', text: 'Then use <b>brackets</b>. Brackets say "do me first!": (20 − 4) × 3 = 16 × 3 = <b>48</b>.' },
       { who: 'chloe', mood: 'happy', text: 'And square brackets go around round ones: 60 ÷ [2 × (1 + 2)] = 60 ÷ [2 × 3] = 60 ÷ 6 = <b>10</b>.' },
@@ -132,15 +132,15 @@ const t05 = {
     { id: 'g', level: 3, type: 'blanks', prompt: 'Work it out step by step.',
       template: '[30 − (4 + 6)] ÷ 5 = {0}', blanks: [{ answer: 4 }],
       hint: '(4 + 6) first, then the square brackets, then ÷ 5.', solution: ['4 + 6 = 10.', '30 − 10 = 20.', '20 ÷ 5 = <b>4</b>'] },
-    { id: 'h', level: 3, type: 'mcq', prompt: 'Aisyah buys <b>3</b> packets of <b>5</b> kueh. She eats <b>2</b> kueh. Which number sentence tells how many kueh are left?',
+    { id: 'h', level: 3, type: 'mcq', prompt: 'Aisyah buys <b>3</b> packets of <b>5</b> kuih at the pasar malam. She eats <b>2</b> kuih. Which number sentence tells how many kuih are left?',
       options: ['3 × 5 − 2', '3 × (5 − 2)', '(3 + 5) − 2', '3 + 5 × 2'], answer: 0,
-      hint: 'First find how many kueh she bought. Then take away the 2 she ate.',
-      solution: ['She bought 3 × 5 = 15 kueh, then ate 2: 3 × 5 − 2 = 13.', '3 × (5 − 2) would mean she ate 2 from <b>every</b> packet.'] },
+      hint: 'First find how many kuih she bought. Then take away the 2 she ate.',
+      solution: ['She bought 3 × 5 = 15 kuih, then ate 2: 3 × 5 − 2 = 13.', '3 × (5 − 2) would mean she ate 2 from <b>every</b> packet.'] },
     { id: 'i', level: 3, type: 'mcq', prompt: 'Wei Ming can put brackets anywhere in <b>2 + 3 × 4 − 1</b>. Which gives the <b>biggest</b> answer?',
       options: ['2 + 3 × 4 − 1', '(2 + 3) × 4 − 1', '2 + 3 × (4 − 1)', '(2 + 3) × (4 − 1)'], answer: 1,
       hint: 'Work out all four.', solution: ['2 + 12 − 1 = 13', '5 × 4 − 1 = <b>19</b>', '2 + 3 × 3 = 11', '5 × 3 = 15', 'The biggest is (2 + 3) × 4 − 1 = 19.'] },
   ],
-  adult: '<b>Syllabus link:</b> the order of operations and brackets are MOE <b>P4</b> topics (Whole Numbers: order of operations). This page is enrichment for P2 and uses only small numbers.<br><b>Common mistakes:</b> always working from left to right; doing the square brackets before the round brackets inside them.<br><b>Tip:</b> underline the part to work out first, rewrite the sentence with that part replaced by its answer, and repeat.',
+  adult: '<b>Syllabus link:</b> Enrichment (KBAT): beyond the KSSR Year 2 content. Mixed operations (operasi bergabung) with brackets come in KSSR Years 4 to 6, and square brackets [ ] are not used in primary KSSR (they appear in Form 1). This page uses only small numbers.<br><b>Common mistakes:</b> always working from left to right; doing the square brackets before the round brackets inside them.<br><b>Tip:</b> underline the part to work out first, rewrite the sentence with that part replaced by its answer, and repeat.',
 };
 
 export default { p2t04: t04, p2t05: t05 };
