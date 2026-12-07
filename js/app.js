@@ -143,18 +143,20 @@ function renderIndex() {
   main.querySelector('#picker').addEventListener('submit', e => { e.preventDefault(); if (tp.value) location.hash = '#/t/' + tp.value; });
 }
 
-// Level home heroes. img: an AI scene (P1 and P2 scenes showed the old lion mascot, so they use the SVG scene instead).
+// Level home heroes. img: an AI scene of the four friends in a Malaysian place (the SVG mascot is floated on top).
 const HEROES = {
-  p1: { h: ["Hello, I'm ", 'Rimau!'], p: 'Year 1 is here! Rimau the tiger cub brings tens and ones, balances and races, shapes and patterns, counting puzzles and more, all set around Malaysia.' },
-  p2: { h: ["Let's think with ", 'Rimau!'], p: 'Year 2 is here! Rimau the tiger cub brings odd and even numbers, magic squares, cube puzzles, tree-planting problems, bar models and more, all set around Malaysia.' },
+  p1: { h: ["Hello, I'm ", 'Rimau!'], p: 'Year 1 is here! Rimau the tiger cub brings tens and ones, balances and races, shapes and patterns, counting puzzles and more, all set around Malaysia.',
+    img: { src: 'img/p1/hero.webp', h: 675, alt: 'Aisyah, Wei Ming, Arjun and Dayang playing congkak on a mat in the shady yard of a wooden kampung house' } },
+  p2: { h: ["Let's think with ", 'Rimau!'], p: 'Year 2 is here! Rimau the tiger cub brings odd and even numbers, magic squares, cube puzzles, tree-planting problems, bar models and more, all set around Malaysia.',
+    img: { src: 'img/p2/hero.webp', h: 675, alt: 'Aisyah, Wei Ming, Arjun and Dayang arranging colourful kuih into a pattern on a tray at a pasar malam stall' } },
   p3: { h: ['Puzzle time with ', 'Rimau!'], p: 'Year 3 is here! Rimau the tiger cub brings clever ways to add and multiply, magic number shapes, catch-up races, counting tricks and more, all set around Malaysia.',
-    img: { src: 'img/p3/hero.webp', h: 676, alt: 'Four pupils in school uniform playing hopscotch on a grid of coloured shapes in a park beside blocks of flats' } },
+    img: { src: 'img/p3/hero.webp', h: 675, alt: 'Aisyah, Wei Ming, Arjun and Dayang measuring the riverside promenade with a measuring tape at the Kuching Waterfront' } },
   p4: { h: ['Think like a ', 'maths detective!'], p: 'Join Rimau the tiger cub and friends for Year 4 puzzles set around Malaysia: the mamak stall, the LRT, the pasar malam and more.',
-    img: { src: 'img/p4/hero.webp', h: 675, alt: 'Wei Ming, Aisyah, Arjun and Dayang solving maths puzzles together at a picnic table under a tree near blocks of flats' } },
+    img: { src: 'img/p4/hero.webp', h: 675, alt: 'Aisyah, Wei Ming, Arjun and Dayang solving a shape puzzle on a picnic mat in KLCC Park, with the Petronas Twin Towers behind' } },
   p5: { h: ['Level up your ', 'maths thinking!'], p: 'Year 5 is here! Rimau the tiger cub is back with new puzzles about factors, areas, journeys, clever counting and more, all set around Malaysia.',
-    img: { src: 'img/p5/hero.webp', h: 676, alt: 'Four pupils in school uniform solving number puzzles at a round stone table on the ground floor of a block of flats' } },
+    img: { src: 'img/p5/hero.webp', h: 675, alt: 'Aisyah, Wei Ming, Arjun and Dayang planning a route on a grid map in the red Dutch Square in Melaka, with decorated trishaws nearby' } },
   p6: { h: ['Ready for the ', 'big leagues?'], p: 'Year 6 is here! Rimau the tiger cub brings numbers below zero, clever circle shortcuts, arrangements, clock hands, teamwork problems and more, all set around Malaysia.',
-    img: { src: 'img/p6/hero.webp', h: 676, alt: 'Four pupils in school uniform solving shape puzzles at a round table in a sunny rooftop garden among blocks of flats' } },
+    img: { src: 'img/p6/hero.webp', h: 675, alt: 'Aisyah, Wei Ming, Arjun and Dayang measuring the angle up to Mount Kinabalu with a big protractor on a hillside in Kundasang' } },
 };
 function renderHome() {
   const L = current, H = HEROES[L.key];

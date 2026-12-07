@@ -156,14 +156,18 @@ export const MS = {
     'Tahun 5 sudah tiba! Rimau si anak harimau kembali dengan teka-teki baharu tentang faktor, luas, perjalanan, cara membilang yang bijak dan banyak lagi, semuanya berlatarkan kehidupan di Malaysia.',
   'Year 6 is here! Rimau the tiger cub brings numbers below zero, clever circle shortcuts, arrangements, clock hands, teamwork problems and more, all set around Malaysia.':
     'Tahun 6 sudah tiba! Rimau si anak harimau membawa nombor di bawah sifar, jalan pintas bulatan yang bijak, susunan, jarum jam, masalah kerja berpasukan dan banyak lagi, semuanya berlatarkan kehidupan di Malaysia.',
-  'Four pupils in school uniform playing hopscotch on a grid of coloured shapes in a park beside blocks of flats':
-    'Empat orang murid berpakaian seragam sekolah bermain ting-ting di atas petak bentuk berwarna di taman berhampiran blok rumah pangsa',
-  'Wei Ming, Aisyah, Arjun and Dayang solving maths puzzles together at a picnic table under a tree near blocks of flats':
-    'Wei Ming, Aisyah, Arjun dan Dayang menyelesaikan teka-teki matematik bersama-sama di meja kayu di bawah pokok berhampiran blok rumah pangsa',
-  'Four pupils in school uniform solving number puzzles at a round stone table on the ground floor of a block of flats':
-    'Empat orang murid berpakaian seragam sekolah menyelesaikan teka-teki nombor di meja batu bulat di tingkat bawah sebuah blok rumah pangsa',
-  'Four pupils in school uniform solving shape puzzles at a round table in a sunny rooftop garden among blocks of flats':
-    'Empat orang murid berpakaian seragam sekolah menyelesaikan teka-teki bentuk di meja bulat di taman atas bumbung yang cerah, dikelilingi blok rumah pangsa',
+  'Aisyah, Wei Ming, Arjun and Dayang playing congkak on a mat in the shady yard of a wooden kampung house':
+    'Aisyah, Wei Ming, Arjun dan Dayang bermain congkak di atas tikar di halaman rumah kampung kayu yang redup',
+  'Aisyah, Wei Ming, Arjun and Dayang arranging colourful kuih into a pattern on a tray at a pasar malam stall':
+    'Aisyah, Wei Ming, Arjun dan Dayang menyusun kuih berwarna-warni mengikut pola di atas dulang di gerai pasar malam',
+  'Aisyah, Wei Ming, Arjun and Dayang measuring the riverside promenade with a measuring tape at the Kuching Waterfront':
+    'Aisyah, Wei Ming, Arjun dan Dayang mengukur laluan pejalan kaki di tepi sungai dengan pita pengukur di Kuching Waterfront',
+  'Aisyah, Wei Ming, Arjun and Dayang solving a shape puzzle on a picnic mat in KLCC Park, with the Petronas Twin Towers behind':
+    'Aisyah, Wei Ming, Arjun dan Dayang menyelesaikan teka-teki bentuk di atas tikar perkelahan di Taman KLCC, dengan Menara Berkembar Petronas di belakang',
+  'Aisyah, Wei Ming, Arjun and Dayang planning a route on a grid map in the red Dutch Square in Melaka, with decorated trishaws nearby':
+    'Aisyah, Wei Ming, Arjun dan Dayang merancang laluan pada peta grid di Dataran Merah Melaka, dengan beca berhias berdekatan',
+  'Aisyah, Wei Ming, Arjun and Dayang measuring the angle up to Mount Kinabalu with a big protractor on a hillside in Kundasang':
+    'Aisyah, Wei Ming, Arjun dan Dayang mengukur sudut ke puncak Gunung Kinabalu dengan protraktor besar di lereng bukit di Kundasang',
   // topic page
   "That page isn't ready yet": 'Halaman itu belum siap',
   'Back to all years': 'Kembali ke semua tahun',

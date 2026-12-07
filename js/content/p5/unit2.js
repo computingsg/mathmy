@@ -478,7 +478,7 @@ const t07 = {
   skills: ['Friendly pairs', 'Distributive law', 'Rounding and adjusting'],
   img: { src: 'img/p5/t07-banner.webp', alt: 'A boy racing a calculator in mental sums at a school maths fair while classmates cheer' },
   explore: {
-    img: { src: 'img/p5/t07-explore.webp', alt: 'Two pupils buying chicken rice at a busy hawker centre' },
+    img: { src: 'img/p5/t07-explore.webp', alt: 'Dayang and Aisyah buying chicken rice from a Malay stallholder at a busy hawker centre' },
     setup: 'At the hawker centre, Aunty Rosnah buys <b>8</b> packets of chicken rice at <b>RM4.25</b> each for her family, and Uncle Jun buys <b>2</b> more at the same price for his. Dayang and Aisyah try to find the total in their heads.',
     steps: [
       { who: 'chloe', mood: 'think', text: '8 × 4.25 = … and then 2 × 4.25 = … and then add them. That\'s a lot of steps!' },
@@ -633,7 +633,7 @@ const S1 = {
   title: 'Maths Story: Climbing the Block Stairs',
   intro: 'Wei Ming climbs the stairs up from the ground floor of his apartment block every day, taking one or two steps at a time. How many different ways can he do it? The answer hides one of the most famous number patterns in the world!',
   skills: ['Patterns', 'Counting ways', 'Fibonacci numbers'],
-  img: { src: 'img/p5/s1-banner.webp', alt: 'Pupils and their teacher admiring the spiral pattern of a giant sunflower and pine cones in a glass-house garden' },
+  img: { src: 'img/p5/s1-banner.webp', alt: 'Pupils and their teacher admiring the spiral patterns of a giant sunflower, a pineapple and pine cones in an open-air botanical garden' },
   explore: {
     img: { src: 'img/p5/s1-explore.webp', alt: 'A boy climbing the stairs of an apartment block one or two steps at a time while a friend counts from the landing' },
     setup: 'The lift at Block 128 is under repair, so Wei Ming walks up. Each time, he climbs either <b>1 step</b> or <b>2 steps</b>. Aisyah wonders: "How many different ways can you climb a flight of <b>10 steps</b>?"',
