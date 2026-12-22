@@ -1,6 +1,11 @@
 // Progress kept on this device (localStorage, falls back to memory).
-const KEY = 'sgctmath:v1';
+// This site's own key. The other country sites share this web address and the same topic ids, so a shared key mixes their stars.
+const KEY = 'mymaththinkers:v1';
+const OLD_KEY = 'sgctmath:v1'; // shared with the other sites until Dec 2026; copied over once and left as it was
 let mem = {};
+try {
+  if (localStorage.getItem(KEY) === null) { const old = localStorage.getItem(OLD_KEY); if (old) localStorage.setItem(KEY, old); }
+} catch { /* private mode etc. */ }
 function load() {
   try { const s = localStorage.getItem(KEY); return s ? JSON.parse(s) : {}; } catch { return mem; }
 }
@@ -8,7 +13,7 @@ function save(d) {
   mem = d;
   try { localStorage.setItem(KEY, JSON.stringify(d)); } catch { /* private mode etc. */ }
 }
-// record: { status: 'first'|'later'|'shown', tries }
+// record: { status: 'first'|'later'|'redone'|'shown', tries }   ('redone' = right, but only after seeing the solution: no points)
 export function getQ(topicId, qid) { return (load()[topicId] || {})[qid]; }
 export function setQ(topicId, qid, rec) {
   const d = load(); d[topicId] = d[topicId] || {}; d[topicId][qid] = rec; save(d);
@@ -26,7 +31,7 @@ export function topicScore(topic) {
     pts += r.status === 'first' ? 1 : r.status === 'later' ? 0.6 : 0;
   }
   const pct = qs.length ? pts / qs.length : 0;
-  const stars = !done ? 0 : pct >= 0.9 ? 3 : pct >= 0.6 ? 2 : 1;
+  const stars = !done ? 0 : pct >= 0.9 - 1e-9 ? 3 : pct >= 0.6 - 1e-9 ? 2 : 1;
   return { pts, done, total: qs.length, pct, stars };
 }
 export function resetTopic(topicId) { const d = load(); delete d[topicId]; save(d); }

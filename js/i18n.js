@@ -106,6 +106,9 @@ export const MS = {
   'Loading…': 'Sedang dimuatkan…',
   // lists
   'Coming soon': 'Akan datang',
+  'Extra challenge': 'Cabaran tambahan',
+  '<b>New in 2027:</b> pages marked {0} practise the new Year 1 curriculum. Pages marked {1} go further, for pupils who want more.':
+    '<b>Baharu pada 2027:</b> halaman bertanda {0} melatih kurikulum baharu Tahun 1. Halaman bertanda {1} pergi lebih jauh, untuk murid yang mahukan lebih cabaran.',
   '{0} of 3 stars': '{0} daripada 3 bintang',
   'Unit {0}': 'Unit {0}',
   'Part {0}': 'Bahagian {0}',

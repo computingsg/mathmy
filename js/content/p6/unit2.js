@@ -70,7 +70,7 @@ const t02 = {
       hint: 'Let A = ' + F(1, 3) + ' + ' + F(1, 4) + ' + ' + F(1, 5) + ' and B = A + ' + F(1, 6) + '. The calculation becomes (2 + A) × B − (2 + B) × A. Expand it.',
       solution: ['Let A = ' + F(1, 3) + ' + ' + F(1, 4) + ' + ' + F(1, 5) + ' and B = ' + F(1, 3) + ' + ' + F(1, 4) + ' + ' + F(1, 5) + ' + ' + F(1, 6) + '.', '(2 + A) × B − (2 + B) × A = 2B + AB − 2A − AB = 2 × (B − A)', 'B − A = ' + F(1, 6), '2 × ' + F(1, 6) + ' = <b>' + F(1, 3) + '</b>'] },
     { id: 'i', level: 3, type: 'blanks', prompt: 'Each top number is the <b>sum</b> of the two numbers below it. Calculate<br>' + F(3, '1 × 2') + ' − ' + F(5, '2 × 3') + ' + ' + F(7, '3 × 4') + ' − ' + F(9, '4 × 5') + ' + ' + F(11, '5 × 6'),
-      template: 'Answer: {0}', blanks: [{ answer: '7/6', label: 'answer (fraction or mixed number)' }],
+      template: 'Answer: {f:0,1}', blanks: [{ answer: 7, label: 'numerator' }, { answer: 6, label: 'denominator' }],
       hint: 'Try ' + F(3, '1 × 2') + ' = ' + F(1, 1) + ' + ' + F(1, 2) + ' and ' + F(5, '2 × 3') + ' = ' + F(1, 2) + ' + ' + F(1, 3) + '. Split every fraction into an <b>addition</b>, then watch the signs.',
       solution: [F('a + b', 'a × b') + ' = ' + F(1, 'b') + ' + ' + F(1, 'a') + ', so each fraction splits into a sum:', '(1 + ' + F(1, 2) + ') − (' + F(1, 2) + ' + ' + F(1, 3) + ') + (' + F(1, 3) + ' + ' + F(1, 4) + ') − (' + F(1, 4) + ' + ' + F(1, 5) + ') + (' + F(1, 5) + ' + ' + F(1, 6) + ')', 'Because the signs alternate, the middle terms cancel in pairs.', 'Left: 1 + ' + F(1, 6) + ' = <b>' + F(7, 6) + '</b> (or [[m:1 1/6]])'] },
   ],

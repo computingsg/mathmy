@@ -1,4 +1,4 @@
-import { fmt, parseNum, sameNum, norm, parseSet, sameSet, parsePair, parseIneq, sameIneq, showIneq, parseExpr, sameExpr } from './format.js';
+import { fmt, parseNum, moneyInUnit, sameNum, norm, parseSet, sameSet, parsePair, parseIneq, sameIneq, showIneq, parseExpr, sameExpr } from './format.js';
 import { getQ, setQ } from './store.js';
 import { leoFace } from './art.js';
 import { t, artLabel, PRAISE, TRY } from './i18n.js';
@@ -65,7 +65,7 @@ export function checkQuestion(q, resp) {
     return [...resp].sort().join(',') === ans;
   }
   if (q.type === 'compare') return q.pairs.every((p, i) => resp[i] === p[2]);
-  if (q.type === 'blanks') return q.blanks.every((b, i) => checkBlank(b, resp[i]));
+  if (q.type === 'blanks') return q.blanks.every((b, i) => checkBlank(b, moneyInUnit(resp[i], q.template, i)));
   if (q.type === 'proof') return true;
   return false;
 }
@@ -113,7 +113,10 @@ export function renderQuestion(q, n, topicId, onChange) {
     const multi = Array.isArray(q.answer);
     resp = new Set();
     if (multi) body.append(h('p', { class: 'q-sub' }, '<small>' + t('<b>Choose all</b> that are correct.') + '</small>'));
-    const box = h('div', { class: 'opts' });
+    // long options get a full row each on a phone, so words are not broken in the middle
+    const plain = q.options.map(o => fmt(o).replace(/<[^>]*>/g, ' '));
+    const long = plain.some(s => s.length > 28 || s.split(/\s+/).some(w => w.length > 8));
+    const box = h('div', { class: 'opts' + (long ? ' long' : '') });
     q.options.forEach((o, i) => {
       const b = h('button', { class: 'opt' + (multi ? ' multi' : ''), type: 'button', 'aria-pressed': 'false' },
         `<span class="mark">${LETTERS[i]}</span><span>${fmt(o)}</span>`);
@@ -207,14 +210,14 @@ export function renderQuestion(q, n, topicId, onChange) {
   function markWrong(r) {
     if (q.type === 'mcq') body.querySelectorAll('.opt').forEach((x, j) => x.classList.toggle('wrong', r.includes(j) && ![].concat(q.answer).includes(j)));
     if (q.type === 'compare') body.querySelectorAll('.cmp-row').forEach((row, i) => row.querySelectorAll('.cmp-btn').forEach(b => b.classList.toggle('wrong', b.dataset.sym === r[i] && r[i] !== q.pairs[i][2])));
-    if (q.type === 'blanks') body.querySelectorAll('.blank').forEach(i => { const ok = checkBlank(q.blanks[i.dataset.i], i.value); i.classList.toggle('bad', !ok); i.classList.toggle('ok', ok); });
+    if (q.type === 'blanks') body.querySelectorAll('.blank').forEach(i => { const ok = checkBlank(q.blanks[i.dataset.i], moneyInUnit(i.value, q.template, i.dataset.i)); i.classList.toggle('bad', !ok); i.classList.toggle('ok', ok); });
   }
   function showAnswers() {
     if (q.type === 'mcq') body.querySelectorAll('.opt').forEach((x, j) => { x.disabled = true; x.classList.toggle('right', [].concat(q.answer).includes(j)); });
     if (q.type === 'compare') body.querySelectorAll('.cmp-row').forEach((row, i) => row.querySelectorAll('.cmp-btn').forEach(b => { b.disabled = true; if (b.dataset.sym === q.pairs[i][2]) { b.classList.add('right'); b.classList.remove('wrong'); } }));
     if (q.type === 'blanks') body.querySelectorAll('.blank').forEach(i => {
       const b = q.blanks[i.dataset.i];
-      if (!checkBlank(b, i.value)) { i.value = String(answerText(b)).replace(/<=/g, '≤').replace(/>=/g, '≥'); i.classList.remove('bad'); i.classList.add('ok'); i.style.fontStyle = 'italic'; }
+      if (!checkBlank(b, moneyInUnit(i.value, q.template, i.dataset.i))) { i.value = String(answerText(b)).replace(/<=/g, '≤').replace(/>=/g, '≥'); i.classList.remove('bad'); i.classList.add('ok'); i.style.fontStyle = 'italic'; }
       else i.classList.add('ok');
       i.readOnly = true;
     });
@@ -222,8 +225,10 @@ export function renderQuestion(q, n, topicId, onChange) {
   function finish(status, afterTwo = false) {
     locked = true;
     const prev = getQ(topicId, q.id);
+    // right only after the solution was shown: solved, but it earns no points
+    if (status !== 'shown' && prev && (prev.status === 'shown' || prev.status === 'redone')) status = 'redone';
     // never downgrade a better earlier result
-    const rank = { first: 3, later: 2, shown: 1 };
+    const rank = { first: 4, later: 3, redone: 2, shown: 1 };
     const keep = prev && rank[prev.status] > rank[status] ? prev.status : status;
     setQ(topicId, q.id, { status: keep, tries });
     showAnswers();
@@ -277,7 +282,7 @@ export function renderQuestion(q, n, topicId, onChange) {
     if (!r) { t.className = 'q-tag'; t.textContent = tr(q.type === 'proof' ? 'Self-check' : 'Not tried'); return; }
     if (r.status === 'proof') { t.className = 'q-tag done'; t.textContent = tr('✓ Self-checked'); return; }
     t.className = 'q-tag ' + (r.status === 'shown' ? 'seen' : 'done');
-    t.textContent = tr(r.status === 'first' ? '✓ First try!' : r.status === 'later' ? '✓ Solved' : 'Solution seen');
+    t.textContent = tr(r.status === 'first' ? '✓ First try!' : r.status === 'later' || r.status === 'redone' ? '✓ Solved' : 'Solution seen');
   }
   tag();
   return el;

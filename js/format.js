@@ -22,11 +22,26 @@ export function fmt(str) {
     .replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>');
 }
 
-// Parse what a child types: "0.625", ".5", "7/4", "1 3/4", "1,200", "$12", "12 cm"
+// Unit words a child may type after a number, in English and BM. Place-value words (tens, puluh, tenths, thousand…) are
+// left out on purpose, because they change the value.
+const UNITS = new Set(('km/h|km/j|m/s|m/min|cm²|m²|cm2|m2|dm²|km²|cm³|m³|cm3|m3|mm|cm|m|km|kg|g|l|ml|litres?|liters?|liter|°|°c|degrees?|darjah|%|' +
+  'hours?|hrs?|h|jam|minutes?|mins?|minit|seconds?|secs?|s|saat|days?|hari|weeks?|minggu|months?|bulan|years?|tahun|sen|cents?|¢|ringgit|' +
+  'pages?|halaman|muka surat|people|persons?|orang|pupils?|murid|children|kanak-kanak|boys?|girls?|players?|pemain|biji|buah|batang|keping|helai|ekor|unit|units|' +
+  'ways?|cara|routes?|laluan|times?|kali|numbers?|nombor|digits?|digit|squares?|petak|segi empat sama|segi empat|rectangles?|triangles?|segi tiga|cubes?|kubus|sides?|sisi|corners?|bucu|' +
+  'edges?|tepi|faces?|permukaan|segments?|tembereng|legs?|kaki|wheels?|roda|marks?|markah|points?|mata|games?|perlawanan|pieces?|sticks?|stickers?|pelekat|marbles?|guli|' +
+  'sweets?|gula-gula|cards?|kad|books?|buku|apples?|epal|oranges?|oren|coupons?|kupon|trees?|pokok|pots?|pasu|bags?|beg|bottles?|botol|packets?|paket|tickets?|tiket|chairs?|kerusi|' +
+  'dots?|titik|cuts?|potongan|folds?|lipatan|layers?|lapisan|holes?|lubang|steps?|langkah|rows?|baris|columns?|lajur|kinds?|jenis|rabbits?|arnab|chickens?|ayam|bicycles?|basikal|' +
+  'tricycles?|cars?|kereta|flags?|bendera|lamps?|lampu|weighings?|timbangan|arrangements?|susunan|handshakes?|factors?|faktor|left|more|lagi|altogether')
+  .split('|').flatMap(u => (/s\?$/.test(u) ? [u.slice(0, -2), u.slice(0, -1)] : [u])));
+const stripUnit = s => { const m = s.match(/^(.*\d)\s*([^\d\s.,/][^\d]*|[a-z]+[23])$/); return m && UNITS.has(m[2].trim()) ? m[1] : s; };
+
+// Parse what a child types: "0.625", ".5", "7/4", "1 3/4", "1,200", "RM12", "12 cm", "5 hari".
+// A comma only counts as a thousands separator ("1,200"), so "2,5" is not read as 25.
 export function parseNum(raw) {
   if (raw == null) return NaN;
-  let s = String(raw).trim().toLowerCase()
-    .replace(/^rm\s*/, '').replace(/[$,]/g, '').replace(/(\d) (?=\d{3}\b)/g, '$1').replace(/\s*(km\/h|km\/j|m\/s|cm²|m²|cm2|m2|hours?|hrs?|jam|seconds?|secs?|saat|pages?|halaman|muka surat|cents?|sen|¢|cm|m|km|kg|g|l|ml|years?|tahun|min|mins|minutes|minit|s|h|°|degrees?|darjah)$/, '')
+  const s = stripUnit(String(raw).trim().toLowerCase().replace(/^rm\s*/, '').replace(/\$/g, '')
+    .replace(/(^|[^\d.,])([1-9]\d{0,2}(?:,\d{3})+)(?![\d,])/g, (_, p, n) => p + n.replace(/,/g, ''))
+    .replace(/(\d) (?=\d{3}\b)/g, '$1'))
     .replace(/[−–]/g, '-').replace(/÷/g, '/').trim();
   if (s === '') return NaN;
   let m = s.match(/^(-?\d+)\s+(\d+)\s*\/\s*(\d+)$/);
@@ -39,6 +54,14 @@ export function parseNum(raw) {
 export function sameNum(a, b) {
   if (!isFinite(a) || !isFinite(b)) return false;
   return Math.abs(a - b) <= 1e-9 * Math.max(1, Math.abs(a), Math.abs(b));
+}
+// Money typed in the other unit: "50 sen" in an RM box is 0.50, and "RM0.50" in a sen box is 50.
+export function moneyInUnit(raw, template, i) {
+  const s = String(raw ?? '').trim();
+  const box = `\\{${i}\\}`, gap = '(?:\\s|&nbsp;|<[^>]*>)*';
+  if (/\d\s*(sen|cents?|¢)$/i.test(s) && !/^rm/i.test(s) && new RegExp('RM' + gap + box).test(template)) return String(+(parseNum(s) / 100).toFixed(4));
+  if (/^rm/i.test(s) && new RegExp(box + gap + 'sen\\b').test(template)) return String(+(parseNum(s) * 100).toFixed(4));
+  return raw;
 }
 export const norm = s => String(s ?? '').trim().toLowerCase().replace(/\s+/g, '').replace(/[×x*]/g, '×');
 

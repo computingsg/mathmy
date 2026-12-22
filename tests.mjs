@@ -53,6 +53,11 @@ pc.push([{ kind: 'set', answer: [3, 5] }, '5 or 3', true], [{ kind: 'set', answe
   [{ kind: 'pair', answer: [2, -1] }, '(2, −1)', true], [{ kind: 'pair', answer: [2, -1] }, '(-1, 2)', false],
   [{ kind: 'ineq', answer: 'm<2' }, '2>m', true], [{ kind: 'ineq', answer: 'm<2' }, 'm<=2', false], [{ kind: 'ineq', answer: '-1<=x<3' }, '-1 ≤ x < 3', true],
   [{ kind: 'expr', answer: '3x-4' }, '-(4-3x)', true], [{ kind: 'expr', answer: '3x-4', simplified: true }, '-(4-3x)', false], [{ kind: 'expr', answer: '3x-4' }, '3x+4', false]);
+pc.push([{ answer: 25 }, '2,5', false], [{ answer: 1200 }, '1,200', true], [{ answer: 1234567 }, '1,234,567', true], [{ answer: 12 }, '1,2', false], [{ answer: 5 }, '5 hari', true], [{ answer: 5 }, '5 days', true], [{ answer: 3 }, '3 orang', true],
+  [{ answer: 6 }, '6 biji', true], [{ answer: 5 }, '5 cm³', true], [{ answer: 5 }, '5 cm2', true], [{ answer: 0.5 }, '1/2 jam', true], [{ answer: 5 }, '5 tens', false], [{ answer: 5 }, '5 puluh', false], [{ answer: 12 }, '12 km/h', true]);
+const mq = (template, answer) => ({ type: 'blanks', template, blanks: [{ answer }] });
+for (const [q, v, exp] of [[mq('RM{0}', 0.5), '50 sen', true], [mq('RM{0}', 0.5), '0.50', true], [mq('RM{0}', 50), '50 sen', false], [mq('{0} sen', 50), 'RM0.50', true], [mq('{0} sen', 50), '50 sen', true], [mq('RM{0}', 2.35), '235 sen', true]])
+  if (checkQuestion(q, [v]) !== exp) { bad++; console.log('MONEY FAIL', q.template, v); }
 for (const [b, v, exp] of pc) if (checkBlank(b, v) !== exp) { bad++; console.log('PARSER FAIL', b, v); }
 console.log(`${n} questions checked, ${bad} problems`);
 process.exit(bad ? 1 : 0);

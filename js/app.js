@@ -97,13 +97,15 @@ window.addEventListener('hashchange', route);
 
 const FEAT = { Life: '🌏', Story: '📜', Method: '🔧', Explore: '🔭', Challenge: '★' };
 const FEAT_LABEL = { Life: tr('Maths in Life'), Story: tr('Maths Story'), Method: tr('Method'), Explore: tr('Investigation'), Challenge: tr('Challenge') };
+// Year 1 pages say whether they are in the 2027 curriculum (kp in js/content/p1/catalog.js).
+const kpTag = t => (t.kp ? ` <span class="kp ${t.kp}">${t.kp === 'core' ? 'KP2027' : tr('Extra challenge')}</span>` : '');
 const unitKicker = u => u.kicker || tr('Unit {0}', u.id);
 function topicLink(t) {
   const ready = !!TOPICS[t.id];
   const num = `<span class="num ${t.feature ? 'feat' : ''}" style="${t.feature ? `background:${t.unit.color}22;color:${t.unit.color}` : ''}">${t.feature ? (FEAT[t.n] || '★') : t.n}</span>`;
   if (!ready) return `<li><span class="soon">${num}<span>${t.title}</span><em>${tr('Coming soon')}</em></span></li>`;
   const sc = topicScore(TOPICS[t.id]);
-  return `<li><a href="#/t/${t.id}">${num}<span>${t.title}</span><span class="stars" aria-label="${tr('{0} of 3 stars', sc.stars)}">${starStr(sc.stars)}</span></a></li>`;
+  return `<li><a href="#/t/${t.id}">${num}<span>${t.title}${kpTag(t)}</span><span class="stars" aria-label="${tr('{0} of 3 stars', sc.stars)}">${starStr(sc.stars)}</span></a></li>`;
 }
 
 // A feature page shows its kind in the kicker, so the heading drops a repeated "Maths Story:" prefix (English or BM).
@@ -176,7 +178,8 @@ function renderHome() {
     </div>
     ${art}
   </section>`;
-  main.innerHTML = `${levelSwitch()}${hero}
+  const kpNote = L.key === 'p1' ? `<p class="kp-note">${tr('<b>New in 2027:</b> pages marked {0} practise the new Year 1 curriculum. Pages marked {1} go further, for pupils who want more.', kpTag({ kp: 'core' }), kpTag({ kp: 'extra' }))}</p>` : '';
+  main.innerHTML = `${levelSwitch()}${hero}${kpNote}
   ${L.parts.map(p => `
     <div class="part-head"><span class="tag" style="background:${p.color}">${p.tag || tr('Part {0}', p.id)}</span><div><h2>${p.title}</h2><p>${p.blurb}</p></div></div>
     <div class="units">${L.units.filter(u => u.part === p.id).map(u => `
@@ -207,7 +210,7 @@ function renderTopic(id) {
   <div class="crumbs"><a href="${LEVELS[meta.level].home}">${LEVELS[meta.level].label}</a> › ${unitKicker(u)}: ${u.title}</div>
   <section class="topic-hero" style="background:linear-gradient(135deg, ${u.color}, ${shade(u.color)})">
     <div>
-      <div class="kicker">${label}</div>
+      <div class="kicker">${label}${kpTag(meta)}</div>
       <h1>${bareTitle(t.title || meta.title)}</h1>
       <p>${fmt(t.intro)}</p>
       <div class="chips">${(t.skills || []).map(s => `<span class="chip">${s}</span>`).join('')}</div>
@@ -317,10 +320,10 @@ const ABOUT_EN = `
     <li><b>Let's Explore</b>: a short worked example, revealed one step at a time, so children think before they see the next step.</li>
     <li><b>Remember</b>: the key ideas in a few sentences.</li>
     <li><b>Practise</b>: questions rated ★ to ★★★. A wrong first try gives a <i>hint</i>; a second wrong try shows the <i>worked solution</i>, and the child can try again. Children can also press "Show me how" at any time.</li>
-    <li><b>Stars</b>: earned per topic (★★★ for 90% or more, with first-try answers counting most). Progress is stored only in this browser, so nothing is sent anywhere.</li>
+    <li><b>Stars</b>: earned per topic (★★★ for 90% or more, with first-try answers counting most). An answer that is right only after the solution has been shown is marked as solved but adds nothing to the stars. Progress is stored only in this browser, so nothing is sent anywhere.</li>
   </ul>
   <h3>KSSR alignment</h3>
-  <p>The topics are built on <b>KSSR Mathematics</b> (Kurikulum Standard Sekolah Rendah, Semakan 2017) for Years 1 to 6: whole numbers and operations; fractions, decimals and percentages; money; time; measurement; space; coordinates, ratio and proportion; and data handling. From 2027, Year 1 follows the new <b>Kurikulum Persekolahan 2027 (KP2027)</b> (numbers to 100, adding and subtracting within 30, money, shapes, time and pictographs), while Years 2 to 6 keep KSSR.</p>
+  <p>The topics are built on <b>KSSR Mathematics</b> (Kurikulum Standard Sekolah Rendah, Semakan 2017) for Years 1 to 6: whole numbers and operations; fractions, decimals and percentages; money; time; measurement; space; coordinates, ratio and proportion; and data handling. From 2027, Year 1 follows the new <b>Kurikulum Persekolahan 2027 (KP2027)</b> (numbers to 100, adding and subtracting within 30, money, shapes, time and pictographs), while Years 2 to 6 keep KSSR. Each Year 1 page is marked <b>KP2027</b> or <b>Extra challenge</b> to show which ones fit.</p>
   <p>Many pages are <b>enrichment (KBAT)</b>: they use the year's content in non-routine problems. Some go <b>beyond primary KSSR</b> on purpose for curious pupils, for example recurring decimals, negative numbers (Form 1), the volume of cylinders and cones, arrangements, the pigeonhole principle and clock-hand problems. Each topic has a "Notes for parents &amp; teachers" box saying where it fits in KSSR, common mistakes and a tip. The full topic-by-topic map is in <a href="${KSSR_DOC}" rel="noopener">docs/KSSR-ALIGNMENT.md</a>.</p>
   <h3>Typing answers</h3>
   <p>Answer boxes accept whole numbers, decimals (<code>0.625</code>), fractions (<code>7/4</code>), mixed numbers (<code>1 3/4</code>) and negative numbers (<code>-5</code>). Fractions must be in their <b>simplest form</b>: an equal but unsimplified fraction such as <code>10/24</code> gets a gentle "simplify it" nudge. Units such as <code>cm</code>, <code>RM</code>, <code>sen</code> or <code>jam</code> are ignored, so answers work the same in English and in BM.</p>
@@ -337,10 +340,10 @@ const ABOUT_MS = `
     <li><b>Jom Teroka</b>: satu contoh lengkap yang dibuka selangkah demi selangkah, supaya murid berfikir dahulu sebelum melihat langkah seterusnya.</li>
     <li><b>Ingat</b>: idea-idea utama dalam beberapa ayat.</li>
     <li><b>Latihan</b>: soalan bertaraf ★ hingga ★★★. Jawapan salah kali pertama memberi <i>petunjuk</i>; jawapan salah kali kedua menunjukkan <i>penyelesaian</i>, dan murid boleh mencuba lagi. Murid juga boleh menekan "Tunjukkan caranya" pada bila-bila masa.</li>
-    <li><b>Bintang</b>: diperoleh bagi setiap topik (★★★ untuk 90% atau lebih, dan jawapan betul pada cubaan pertama paling banyak markahnya). Kemajuan disimpan dalam pelayar ini sahaja, jadi tiada apa-apa yang dihantar ke mana-mana.</li>
+    <li><b>Bintang</b>: diperoleh bagi setiap topik (★★★ untuk 90% atau lebih, dan jawapan betul pada cubaan pertama paling banyak markahnya). Jawapan yang betul hanya selepas penyelesaian ditunjukkan ditanda selesai tetapi tidak menambah bintang. Kemajuan disimpan dalam pelayar ini sahaja, jadi tiada apa-apa yang dihantar ke mana-mana.</li>
   </ul>
   <h3>Penjajaran dengan KSSR</h3>
-  <p>Topik-topik dibina berasaskan <b>KSSR Matematik</b> (Kurikulum Standard Sekolah Rendah, Semakan 2017) bagi Tahun 1 hingga 6: nombor bulat dan operasi; pecahan, perpuluhan dan peratus; wang; masa dan waktu; ukuran; ruang; koordinat, nisbah dan kadaran; serta pengurusan data. Mulai 2027, Tahun 1 mengikut <b>Kurikulum Persekolahan 2027 (KP2027)</b> yang baharu (nombor hingga 100, tambah dan tolak dalam lingkungan 30, wang, bentuk, masa dan piktograf), manakala Tahun 2 hingga 6 kekal dengan KSSR.</p>
+  <p>Topik-topik dibina berasaskan <b>KSSR Matematik</b> (Kurikulum Standard Sekolah Rendah, Semakan 2017) bagi Tahun 1 hingga 6: nombor bulat dan operasi; pecahan, perpuluhan dan peratus; wang; masa dan waktu; ukuran; ruang; koordinat, nisbah dan kadaran; serta pengurusan data. Mulai 2027, Tahun 1 mengikut <b>Kurikulum Persekolahan 2027 (KP2027)</b> yang baharu (nombor hingga 100, tambah dan tolak dalam lingkungan 30, wang, bentuk, masa dan piktograf), manakala Tahun 2 hingga 6 kekal dengan KSSR. Setiap halaman Tahun 1 ditanda <b>KP2027</b> atau <b>Cabaran tambahan</b> untuk menunjukkan halaman yang sesuai.</p>
   <p>Banyak halaman ialah <b>pengayaan (KBAT)</b>: kandungan tahun itu digunakan dalam masalah bukan rutin. Ada juga yang sengaja pergi <b>melangkaui KSSR sekolah rendah</b> untuk murid yang ingin tahu, contohnya perpuluhan berulang, nombor negatif (Tingkatan 1), isi padu silinder dan kon, susunan, prinsip sarang merpati dan masalah jarum jam. Setiap topik mempunyai kotak "Nota untuk ibu bapa &amp; guru" yang menyatakan kedudukannya dalam KSSR, kesilapan lazim dan satu tip. Peta lengkap bagi setiap topik terdapat dalam <a href="${KSSR_DOC}" rel="noopener">docs/KSSR-ALIGNMENT.md</a>.</p>
   <h3>Menaip jawapan</h3>
   <p>Kotak jawapan menerima nombor bulat, perpuluhan (<code>0.625</code>), pecahan (<code>7/4</code>), nombor bercampur (<code>1 3/4</code>) dan nombor negatif (<code>-5</code>). Pecahan mesti dalam <b>bentuk termudah</b>: pecahan yang sama nilai tetapi belum dipermudahkan, seperti <code>10/24</code>, akan mendapat peringatan lembut untuk mempermudahkannya. Unit seperti <code>cm</code>, <code>RM</code>, <code>sen</code> atau <code>jam</code> diabaikan, jadi jawapan disemak dengan cara yang sama dalam bahasa Inggeris dan BM.</p>

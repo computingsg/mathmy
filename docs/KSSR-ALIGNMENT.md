@@ -45,6 +45,45 @@ The site came from a Singapore maths-thinking course, so it is a **problem-solvi
 
 Sources: DSKP KSSR Semakan 2017 Mathematics Year 4 and Year 6; Dokumen Penjajaran KSSR Matematik Tahap I (English, 3rd edition); KSSR Matematik Tahun 5 dijajarkan; KP2027 Dokumen Kurikulum Matematik Tahun 1 (Nov 2026).
 
+## Year 1 labels for KP2027
+
+The Year 1 list marks each page **KP2027** (most of the page is in the new Year 1 curriculum) or **Extra challenge**. These labels are our reading of the published topic list, not an official mapping, so a Year 1 teacher should check them. The curriculum also has time, dates and pictographs, which no Year 1 page covers yet.
+
+| topic id | label | why |
+|---|---|---|
+| p1t01 | KP2027 | Place value to 100; question g goes past 100. |
+| p1t02 | KP2027 | Writing numbers to 100; questions d and f go past 100. |
+| p1t03 | Extra challenge | Most questions use numbers past 100. |
+| p1t04 | KP2027 | Length. |
+| p1t05 | Extra challenge | Mass has left Year 1. |
+| p1t06 | Extra challenge | Speed is not in Year 1. |
+| p1S1 | Extra challenge | Mass has left Year 1. |
+| p1S2 | Extra challenge | Planning puzzle, not in the curriculum. |
+| p1t07 | KP2027 | Adding and subtracting within 30. |
+| p1t08 | Extra challenge | Inequality puzzles. |
+| p1t09 | Extra challenge | Most sums go past 30. |
+| p1t10 | KP2027 | Number bonds; questions e, g and h go past 30. |
+| p1L1 | KP2027 | Money: ringgit notes and amounts. |
+| p1t11 | Extra challenge | Solids have left Year 1. |
+| p1t12 | Extra challenge | Solids have left Year 1. |
+| p1t13 | Extra challenge | Solids have left Year 1. |
+| p1t14 | KP2027 | 2D shapes; question g uses a box. |
+| p1t15 | KP2027 | 2D shapes; quarter circles are a stretch. |
+| p1L2 | Extra challenge | Reasoning about circles. |
+| p1L3 | Extra challenge | Reasoning about frames. |
+| p1t16 | Extra challenge | Number patterns are not listed. |
+| p1t17 | Extra challenge | Shape patterns are not listed. |
+| p1t18 | Extra challenge | Digit puzzles past 30. |
+| p1t19 | Extra challenge | Counting puzzle. |
+| p1t20 | Extra challenge | Counting puzzle. |
+| p1t21 | Extra challenge | Three-digit numbers and listing. |
+| p1L4 | Extra challenge | Counting puzzle. |
+| p1t22 | Extra challenge | Position in a queue is not listed. |
+| p1t23 | Extra challenge | Equal-sharing puzzle. |
+| p1t24 | Extra challenge | Sum-and-difference puzzle. |
+| p1t25 | KP2027 | Unknown numbers within 30. |
+| p1CZ | Extra challenge | Mixed puzzles. |
+
 ## Year 1 (Tahun 1)
 
 | topic id | English title | KSSR year and topic | fit | note |

@@ -336,7 +336,7 @@
  "p5t06|skills.1": "Hasil tambah digit",
  "p5t06|skills.2": "Digit yang hilang",
  "p5t06|explore.img.alt": "Dua orang kanak-kanak meneliti resit yang kabur di sebuah kedai runcit kejiranan",
- "p5t06|explore.setup": "Kedai runcit Mr Kumar menjual <b>72 paket kaya yang serupa</b> kepada kantin sekolah. Resitnya basah: jumlahnya menunjukkan <b>RM□67.9□</b>, dengan digit pertama dan terakhir kabur. Mr Kumar mahu mengenakan bayaran yang tepat kepada kantin, tidak lebih walau satu sen. Setiap paket sama harganya. Berapakah jumlahnya?",
+ "p5t06|explore.setup": "Kedai runcit Mr Kumar menjual <b>72 paket kaya yang serupa</b> kepada kantin sekolah. Resitnya basah: jumlahnya menunjukkan <b>RM□67.9□</b>, dengan digit pertama dan terakhir kabur. Kantin membayar melalui pindahan dalam talian, jadi jumlahnya tidak perlu dibundarkan kepada 5 sen yang terdekat. Mr Kumar mahu mengenakan bayaran yang tepat. Setiap paket sama harganya. Berapakah jumlahnya?",
  "p5t06|explore.steps.0.text": "Dalam sen, jumlahnya ialah nombor 5 digit □679□. Ia mestilah gandaan bagi 72, kerana 72 paket itu sama harganya. Tetapi saya tidak boleh membahagi dengan 72 tanpa mengetahui digit-digitnya!",
  "p5t06|explore.steps.1.text": "Pecahkan 72 kepada <b>8 × 9</b> (kedua-duanya tiada faktor sepunya). Jumlah itu mesti boleh dibahagi dengan 8 <b>dan</b> dengan 9. Setiap satu ada ujian pantas yang hanya memerlukan sebahagian digit.",
  "p5t06|explore.steps.2.text": "<b>Ujian untuk 8:</b> nombor yang dibentuk oleh <b>tiga digit terakhir</b> mesti boleh dibahagi dengan 8. Jadi, 79□ mesti boleh dibahagi dengan 8. Hanya <b>792</b> yang sesuai (792 = 8 × 99). Digit terakhir ialah <b>2</b>!",
