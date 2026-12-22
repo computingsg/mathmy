@@ -6,6 +6,7 @@
 export const PARTS = [
   { id: 'A', title: 'Maths Abilities', blurb: 'Build your number sense, sense of size, symbol sense, calculation power, shape sense, logical thinking and modelling skills.', color: '#0f9d94' },
   { id: 'B', title: 'Maths Methods', blurb: 'Learn two powerful methods: draw a diagram and work backwards.', color: '#ff6b5b' },
+  { id: 'C', title: 'Everyday Maths', blurb: 'Eight pages written for the new 2027 curriculum: places in a line, comparing numbers, money, time, the calendar, measuring and pictographs.', color: '#7b61ff' },
 ];
 export const UNITS = [
   { id: 1, part: 'A', title: 'Number Sense', icon: 'number', color: '#0f9d94',
@@ -46,7 +47,7 @@ export const UNITS = [
   { id: 6, part: 'A', title: 'Logical Thinking', icon: 'logic', color: '#7b61ff',
     topics: [
       { id: 'p1t16', n: 16, title: 'Number Patterns', kp: 'extra' },
-      { id: 'p1t17', n: 17, title: 'Shape Patterns', kp: 'extra' },
+      { id: 'p1t17', n: 17, title: 'Shape Patterns', kp: 'core' },
       { id: 'p1t18', n: 18, title: 'Missing Digits in + and −', kp: 'extra' },
     ] },
   { id: 7, part: 'A', title: 'Maths Modelling', icon: 'model', color: '#3dbb6b',
@@ -68,4 +69,19 @@ export const UNITS = [
     ] },
   { id: 10, part: 'B', title: 'Challenge Zone', icon: 'star', color: '#3dbb6b',
     topics: [{ id: 'p1CZ', n: '★', title: 'Mixed Challenge Problems', feature: true, kp: 'extra' }] },
+  { id: 11, part: 'C', title: 'Numbers in Order', icon: 'number', color: '#0f9d94',
+    topics: [
+      { id: 'p1t26', n: 26, title: 'First to Tenth', kp: 'core' },
+      { id: 'p1t27', n: 27, title: 'More, Less and in Order', kp: 'core' },
+      { id: 'p1t28', n: 28, title: 'Add and Take Away up to 30', kp: 'core' },
+    ] },
+  { id: 12, part: 'C', title: 'Money, Time and Measuring', icon: 'model', color: '#ff6b5b',
+    topics: [
+      { id: 'p1t29', n: 29, title: 'Coins and Notes', kp: 'core' },
+      { id: 'p1t30', n: 30, title: 'What Time Is It?', kp: 'core' },
+      { id: 'p1t31', n: 31, title: 'Days, Months and the Calendar', kp: 'core' },
+      { id: 'p1t32', n: 32, title: 'Hand Spans and Rulers', kp: 'core' },
+    ] },
+  { id: 13, part: 'C', title: 'Pictures That Count', icon: 'bar', color: '#4aa8ff',
+    topics: [{ id: 'p1t33', n: 33, title: 'Tally Marks and Pictographs', kp: 'core' }] },
 ];

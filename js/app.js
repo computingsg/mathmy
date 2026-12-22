@@ -178,7 +178,7 @@ function renderHome() {
     </div>
     ${art}
   </section>`;
-  const kpNote = L.key === 'p1' ? `<p class="kp-note">${tr('<b>New in 2027:</b> pages marked {0} practise the new Year 1 curriculum. Pages marked {1} go further, for pupils who want more.', kpTag({ kp: 'core' }), kpTag({ kp: 'extra' }))}</p>` : '';
+  const kpNote = L.key === 'p1' ? `<p class="kp-note">${tr('<b>New in 2027:</b> pages marked {0} practise the new Year 1 curriculum. Pages marked {1} go further, for pupils who want more. The eight <b>Everyday Maths</b> pages at the end were written for it.', kpTag({ kp: 'core' }), kpTag({ kp: 'extra' }))}</p>` : '';
   main.innerHTML = `${levelSwitch()}${hero}${kpNote}
   ${L.parts.map(p => `
     <div class="part-head"><span class="tag" style="background:${p.color}">${p.tag || tr('Part {0}', p.id)}</span><div><h2>${p.title}</h2><p>${p.blurb}</p></div></div>

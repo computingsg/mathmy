@@ -1,4 +1,4 @@
-# Independent check of every P1 answer by recomputation and brute force (Units 1-10).
+# Independent check of every P1 answer by recomputation and brute force (Units 1-13).
 from itertools import permutations, product, combinations
 ok = True
 def chk(name, got, want):
@@ -222,4 +222,41 @@ chk('t25 a-h', [find([4], 11), find([-6], 9), find([-5], 8), find([3, -2], 9), f
 chk('CZ explore', [((c - w) // 2) for w in range(17) for c in range(17) if c + w == 16 and c - w == 4], [2])
 chk('CZ a-h', [max(make([3, 8], 2)), 4 + 7 + 6 + 3, 11 + 3, queue_total(5, 4), 2 * 4, len(make([1, 5, 7], 2)), find([-7, 4], 12)[0], tri(5)],
     [83, 20, 14, 8, 8, 6, 15, 15])
+# ---- Units 11-13 (KP2027 pages)
+line = ['tiger', 'elephant', 'monkey', 'turtle', 'goat', 'duck']
+chk('t26 a,b,d', (line[3 - 1], line.index('goat') + 1, line[:3]), ('monkey', 5, ['tiger', 'elephant', 'monkey']))
+chk('t26 e,f,g,h', (3 - 1, 4 - 1, 10, 4 + 2), (2, 3, 10, 6))
+chk('t27 explore', sorted([47, 52, 45]), [45, 47, 52])
+chk('t27 a', ['<' if a < b else '>' if a > b else '=' for a, b in [(36, 63), (70, 58), (45, 45)]], ['<', '>', '='])
+chk('t27 b,c,d,e', (max(29, 92, 90), min(54, 45, 50), sorted([81, 18, 48]), sorted([67, 76, 70])[::-1]), (92, 45, [18, 48, 81], [76, 70, 67]))
+chk('t27 f,g', (min({'A': 38, 'B': 41, 'C': 35}.items(), key=lambda kv: kv[1])[0], 80 - 1, 80 + 1), ('C', 79, 81))
+chk('t27 h', [n for n in range(51, 60) if n % 10 == n // 10 + 1], [56])
+two = [10 * a + b for a, b in permutations([3, 8, 5], 2)]
+chk('t27 i', (max(two), min(two)), (85, 35))
+chk('t28 explore', (18 + 7, 25 - 8), (25, 17))
+chk('t28 a-h', [7 + 8, 16 - 9, 12 + 6, 30 - 12, 17 - 9, 17 - 8, 20 - 13, 24 - 8, 23 - 7], [15, 7, 18, 18, 8, 9, 7, 16, 16])
+chk('t28 i', [(a, c) for a, b, c in permutations([9, 14, 23]) if b == 9 and a - b == c], [(23, 14)])
+COINS = [5, 10, 20, 50]
+def fewest(total):
+    best = [0] + [None] * total
+    for t in range(1, total + 1):
+        opts = [best[t - c] for c in COINS if c <= t and best[t - c] is not None]
+        best[t] = min(opts) + 1 if opts else None
+    return best[total]
+chk('t29 explore', (20 + 20 + 10, 5 * 10, 2 * 50), (50, 50, 100))
+chk('t29 a,b,c,g', (20 + 20 + 10 + 5, 5 + 3, 5 // 1, 5 - 2), (55, 8, 5, 3))
+chk('t29 d', ['<' if a < b else '>' if a > b else '=' for a, b in [(40, 40), (50, 40), (6, 10)]], ['=', '>', '<'])
+chk('t29 e', min([('eraser', 60), ('ruler', 90), ('pencil', 80)], key=lambda x: x[1])[0], 'eraser')
+chk('t29 h', fewest(85), 4)
+chk('t29 i', sorted({tuple(sorted(c, reverse=True)) for c in product(COINS, repeat=3) if sum(c) == 80}), [(50, 20, 10)])
+chk('t30 e,h,i', (11 - 1, 11 + 1, [h for h in range(1, 13) if h == 12], 8 + 3), (10, 12, [12], 11))
+from datetime import date, timedelta
+wd = lambda y, m, d: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'][date(y, m, d).weekday()]
+chk('t31 calendar', (wd(2027, 1, 1), wd(2027, 1, 16), wd(2027, 1, 20), wd(2027, 1, 14), wd(2027, 1, 31), wd(2027, 2, 1)), ('Fri', 'Sat', 'Wed', 'Thu', 'Sun', 'Mon'))
+chk('t31 e,g', ([d for d in range(1, 32) if wd(2027, 1, d) == 'Sun'], (date(2027, 1, 14) + timedelta(7)).day), ([3, 10, 17, 24, 31], 21))
+chk('t31 f (3 days after a Tuesday)', wd(2027, 1, 5 + 3), 'Fri')
+chk('t32', [10 - 2, 7 - 0, 9 - 3, max(9, 12, 7), 8 - 5, 9 - 1, 8 + 6], [8, 7, 6, 12, 3, 8, 14])
+fruit = {'mango': 5, 'banana': 3, 'pineapple': 6, 'watermelon': 2}; way = {'bus': 5, 'car': 3, 'walk': 2}
+chk('t33', [5 + 2, fruit['banana'], min(fruit, key=fruit.get), 2 * 5 + 3, way['walk'] * 10, way['bus'] * 10, 40 // 10, way['car'] * 10, fruit['pineapple'] - fruit['banana'], max(fruit, key=fruit.get)],
+    [7, 3, 'watermelon', 13, 20, 50, 4, 30, 3, 'pineapple'])
 print('ALL OK' if ok else 'SOME BAD')

@@ -115,7 +115,7 @@ export function renderQuestion(q, n, topicId, onChange) {
     if (multi) body.append(h('p', { class: 'q-sub' }, '<small>' + t('<b>Choose all</b> that are correct.') + '</small>'));
     // long options get a full row each on a phone, so words are not broken in the middle
     const plain = q.options.map(o => fmt(o).replace(/<[^>]*>/g, ' '));
-    const long = plain.some(s => s.length > 28 || s.split(/\s+/).some(w => w.length > 8));
+    const long = plain.some(s => s.length > 28 || s.split(/\s+/).some(w => w.length > 6));
     const box = h('div', { class: 'opts' + (long ? ' long' : '') });
     q.options.forEach((o, i) => {
       const b = h('button', { class: 'opt' + (multi ? ' multi' : ''), type: 'button', 'aria-pressed': 'false' },

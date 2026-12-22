@@ -15,7 +15,7 @@ The site came from a Singapore maths-thinking course, so it is a **problem-solvi
 
 | Year | Pages | Core | Partly | Enrichment | Beyond primary |
 |---|---|---|---|---|---|
-| Year 1 | 32 | 9 | 13 | 10 | 0 |
+| Year 1 | 40 | 17 | 13 | 10 | 0 |
 | Year 2 | 33 | 7 | 10 | 16 | 0 |
 | Year 3 | 34 | 2 | 14 | 18 | 0 |
 | Year 4 | 32 | 2 | 11 | 17 | 2 |
@@ -36,18 +36,18 @@ The site came from a Singapore maths-thinking course, so it is a **problem-solvi
 
 **KSSR content this site does not cover (use the textbook for these):**
 
-- Money as a topic: financial management, saving and spending, foreign currency, payment instruments, credit and debt, investment, profit and loss, discount and interest. RM appears in many word problems, but these financial-literacy standards are not practised directly.
-- Data handling: pictographs, bar charts, pie charts, mode, median, mean and range (only a little "average" work in Year 4).
+- Money as a topic: financial management, saving and spending, foreign currency, payment instruments, credit and debt, investment, profit and loss, discount and interest. Year 1 has one page (p1t29); for Years 2 to 6, RM appears in many word problems, but these financial-literacy standards are not practised directly.
+- Data handling after Year 1 (p1t33 covers tally marks and pictographs): pictographs, bar charts, pie charts, mode, median, mean and range (only a little "average" work in Year 4).
 - Likelihood (Year 6), coordinates as a topic (touched in Year 4 Maths Story S3), ratio and proportion as a topic, time zones.
 - Measurement conversions as routine practice (length, mass, volume of liquid) beyond what the puzzles need.
 
-**Kurikulum Persekolahan 2027 (Year 1 from January 2027):** Year 1 narrows to numbers to 100 with number bonds, addition and subtraction within 30, money (RM1/RM5/RM10 notes and 5 to 50 sen coins, with saving), 2D shapes only, time and calendar, length (non-standard units and cm) and pictographs. Repeated addition, 3D shapes, mass and volume of liquid leave Year 1. Our Year 1 pages go beyond that: sums past 30, three-digit numbers, 3D solids, mass. Treat those Year 1 pages as enrichment for pupils on KP2027. Years 2 to 6 stay on KSSR in 2027.
+**Kurikulum Persekolahan 2027 (Year 1 from January 2027):** Year 1 narrows to numbers to 100 with number bonds, addition and subtraction within 30, money (RM1/RM5/RM10 notes and 5 to 50 sen coins, with saving), 2D shapes only, time in whole hours and the calendar, length (non-standard units and cm) and pictographs. Repeated addition, 3D shapes, mass and volume of liquid leave Year 1. Pages p1t26 to p1t33 follow it closely. Many of our other Year 1 pages go beyond that: sums past 30, three-digit numbers, 3D solids, mass. Treat those pages as enrichment for pupils on KP2027. Years 2 to 6 stay on KSSR in 2027.
 
 Sources: DSKP KSSR Semakan 2017 Mathematics Year 4 and Year 6; Dokumen Penjajaran KSSR Matematik Tahap I (English, 3rd edition); KSSR Matematik Tahun 5 dijajarkan; KP2027 Dokumen Kurikulum Matematik Tahun 1 (Nov 2026).
 
 ## Year 1 labels for KP2027
 
-The Year 1 list marks each page **KP2027** (most of the page is in the new Year 1 curriculum) or **Extra challenge**. These labels are our reading of the published topic list, not an official mapping, so a Year 1 teacher should check them. The curriculum also has time, dates and pictographs, which no Year 1 page covers yet.
+The Year 1 list marks each page **KP2027** (most of the page is in the new Year 1 curriculum) or **Extra challenge**. These labels are our reading of the ministry's curriculum document (Dokumen Kurikulum Matematik Tahun 1, KP2027), not an official mapping, so a Year 1 teacher should check them. Pages p1t26 to p1t33 (Part C, Everyday Maths) were written for this curriculum and name the standards they practise.
 
 | topic id | label | why |
 |---|---|---|
@@ -72,17 +72,25 @@ The Year 1 list marks each page **KP2027** (most of the page is in the new Year 
 | p1L2 | Extra challenge | Reasoning about circles. |
 | p1L3 | Extra challenge | Reasoning about frames. |
 | p1t16 | Extra challenge | Number patterns are not listed. |
-| p1t17 | Extra challenge | Shape patterns are not listed. |
+| p1t17 | KP2027 | Standard 4.1.2: completing shape patterns; growing patterns and the 20th item are a stretch. |
 | p1t18 | Extra challenge | Digit puzzles past 30. |
 | p1t19 | Extra challenge | Counting puzzle. |
 | p1t20 | Extra challenge | Counting puzzle. |
 | p1t21 | Extra challenge | Three-digit numbers and listing. |
 | p1L4 | Extra challenge | Counting puzzle. |
-| p1t22 | Extra challenge | Position in a queue is not listed. |
+| p1t22 | Extra challenge | Positions are in Year 1 (see p1t26), but these puzzles count from both ends. |
 | p1t23 | Extra challenge | Equal-sharing puzzle. |
 | p1t24 | Extra challenge | Sum-and-difference puzzle. |
 | p1t25 | KP2027 | Unknown numbers within 30. |
 | p1CZ | Extra challenge | Mixed puzzles. |
+| p1t26 | KP2027 | Standard 1.1.4: positions from first to tenth. |
+| p1t27 | KP2027 | Standards 1.1.2 and 1.1.3: comparing and ordering numbers to 100. |
+| p1t28 | KP2027 | Standards 1.2.1, 2.1 and 2.2: number bonds to 18, adding and subtracting within 30. |
+| p1t29 | KP2027 | Standards 3.1 and 3.2: notes, coins, exchanging, comparing; needs, wants and saving. |
+| p1t30 | KP2027 | Standards 5.1.1 and 5.1.2: time in hours, order of the day. |
+| p1t31 | KP2027 | Standard 5.2.1: reading a calendar. |
+| p1t32 | KP2027 | Standards 6.1 and 6.2: non-standard units, centimetres. |
+| p1t33 | KP2027 | Standards 7.1.1 to 7.1.4: tally marks and pictographs. |
 
 ## Year 1 (Tahun 1)
 
@@ -120,6 +128,14 @@ The Year 1 list marks each page **KP2027** (most of the page is in the new Year 
 | p1t24 | Sum and Difference | Year 1: Addition and Subtraction (problem solving) | Enrichment | Sum-and-difference with bar models is KBAT enrichment; bar models are used more formally in Years 2 to 4. |
 | p1t25 | Undoing Number Sentences | Year 1: Addition and Subtraction within 100 (unknowns; inverse operations) | Partly | One-step missing numbers fit Year 1; multi-step working backwards (bekerja ke belakang) is KBAT enrichment. |
 | p1CZ | Mixed Challenge Problems | Year 1 review: Whole Numbers to 100, Addition and Subtraction, 2D shapes; Enrichment (KBAT) | Partly | Mixed KBAT problem solving using Year 1 content (place value, making tens, patterns, ordinal positions, balances, working backwards, counting rectangles). |
+| p1t26 | First to Tenth | KP2027 Year 1, 1.1.4 (positions) | Core | Written for KP2027. Question h is KBAT. |
+| p1t27 | More, Less and in Order | KP2027 Year 1, 1.1.2 and 1.1.3 (compare and order numbers to 100) | Core | Written for KP2027. The signs < and > are extra; h and i are KBAT. |
+| p1t28 | Add and Take Away up to 30 | KP2027 Year 1, 1.2.1, 2.1, 2.2 | Core | Written for KP2027. h and i are KBAT. |
+| p1t29 | Coins and Notes | KP2027 Year 1, 3.1 and 3.2 (money) | Core | Written for KP2027. h and i are KBAT. |
+| p1t30 | What Time Is It? | KP2027 Year 1, 5.1 (time in hours) | Core | Written for KP2027. h and i are KBAT. |
+| p1t31 | Days, Months and the Calendar | KP2027 Year 1, 5.2 (calendar) | Core | Written for KP2027. h is KBAT. |
+| p1t32 | Hand Spans and Rulers | KP2027 Year 1, 6.1 and 6.2 (length) | Core | Written for KP2027. h and i are KBAT. |
+| p1t33 | Tally Marks and Pictographs | KP2027 Year 1, 7.1 (data) | Core | Written for KP2027. Question i compares two rows, which goes past "read the pictograph". |
 
 ## Year 2 (Tahun 2)
 
