@@ -10,6 +10,7 @@ import { renderQuestion } from './engine.js';
 import { topicScore, resetTopic, resetAll } from './store.js';
 import { t as tr, isMs, setLang, artLabel, translateCatalogs, translateTopic, isTranslated } from './i18n.js';
 import * as A from './art.js';
+import { wau, bunga, canting } from './batik.js';
 
 const main = document.getElementById('main');
 const SITE = 'MY Maths Thinkers';
@@ -64,7 +65,7 @@ function setLevel(L) {
   document.body.dataset.level = L ? L.key : 'all';
 }
 const levelSwitch = () => `<nav class="level-switch" aria-label="${tr('Choose a year')}">${Object.values(LEVELS).map(L =>
-  `<a href="${L.home}" class="${L === current ? 'on' : ''}" ${L === current ? 'aria-current="page"' : ''}>${L.label}</a>`).join('')}<a href="#/">${tr('All years')}</a></nav>`;
+  `<a href="${L.home}" data-level="${L.key}" class="${L === current ? 'on' : ''}" ${L === current ? 'aria-current="page"' : ''}>${L.label}</a>`).join('')}<a href="#/">${tr('All years')}</a></nav>`;
 const starStr = n => `${'★'.repeat(n)}<span class="off">${'★'.repeat(3 - n)}</span>`;
 
 let routeNo = 0;
@@ -113,33 +114,32 @@ const bareTitle = s => String(s).replace(/^(Maths Story|Maths in Life|Method|Inv
 const topicLabel = t => (t.feature ? (FEAT_LABEL[t.n] || t.n) + ': ' : tr('Topic {0}', t.n) + ': ') + bareTitle(t.title);
 const btnAdults = (style = '') => `<a class="btn alt" href="#/about"${style ? ` style="${style}"` : ''}>${tr('For parents & teachers')}</a>`;
 
-// The all-levels index: pick any level and any topic to start from.
+// The home page: a batik painting of the friends flying a wau bulan, then six batik cloths on a line, one for each year.
 function renderIndex() {
   document.title = tr('MY Maths Thinkers · Year 1 to Year 6');
   const ready = Object.values(LEVELS).map(L => ({ L, topics: allTopics.filter(t => t.level === L.key && TOPICS[t.id]) }));
   const opts = L => ready.find(r => r.L === L).topics.map(t => `<option value="${t.id}">${unitKicker(t.unit) + ' · ' + topicLabel(t)}</option>`).join('');
   main.innerHTML = `
-  <section class="hero hero-index">
-    <div>
-      <h1>${tr('Choose where to ')}<span>${tr('start.')}</span></h1>
+  <section class="sky">
+    <img class="sky-pic" src="img/batik/home.webp" width="1600" height="800" alt="${tr('Aisyah, Wei Ming, Arjun and Dayang flying a big wau bulan kite over a padi field in Kelantan')}">
+    <div class="sky-text">
+      <h1>${tr('Let your thinking fly')}</h1>
       <p>${tr('Maths-thinking practice from <b>Year 1</b> to <b>Year 6</b>, set around Malaysia and built on KSSR. Pick any year, then jump straight to any topic: you do not have to begin at Topic 1.')}</p>
       <form class="picker" id="picker">
         <label>${tr('Year')} <select id="pkLevel">${Object.values(LEVELS).map(L => `<option value="${L.key}">${L.label}</option>`).join('')}</select></label>
         <label>${tr('Topic')} <select id="pkTopic">${opts(LEVELS.p1)}</select></label>
-        <button class="btn coral" type="submit">${tr('Start here →')}</button>
+        <button class="btn" type="submit">${tr('Start here →')}</button>
       </form>
-      ${btnAdults()}
     </div>
-    <div class="hero-art">${artLabel(A.heroScene())}</div>
   </section>
-  <div class="level-grid">${ready.map(({ L, topics }) => {
-    const stars = topics.reduce((s, t) => s + topicScore(TOPICS[t.id]).stars, 0);
-    return `<details class="level-card" data-level="${L.key}">
-      <summary><span class="lc-name">${L.label}</span><span class="lc-meta">${tr('{0} pages', topics.length)} · ${stars}/${topics.length * 3} ★</span><a class="btn small" href="${L.home}">${tr('Open')}</a></summary>
-      ${L.units.map(u => `<section class="unit">
-        <div class="unit-top" style="background:${u.color}">${A.UNIT_ICONS[u.icon] ? A.UNIT_ICONS[u.icon]() : ''}<div><small>${unitKicker(u)}</small><h3>${u.title}</h3></div></div>
-        <ol>${u.topics.map(t => topicLink({ ...t, unit: u })).join('')}</ol></section>`).join('')}
-    </details>`; }).join('')}</div>`;
+  <section class="yard">
+    <h2>${tr('Choose a year')}</h2>
+    <div class="cloths">${ready.map(({ L, topics }) => {
+      const stars = topics.reduce((s, t) => s + topicScore(TOPICS[t.id]).stars, 0);
+      return `<a class="cloth" data-level="${L.key}" href="${L.home}"><span class="cloth-tag"><b>${L.label}</b><span>${tr('{0} pages', topics.length)}</span><span>${stars}/${topics.length * 3} ★</span></span></a>`;
+    }).join('')}</div>
+    <p class="yard-more">${btnAdults()}</p>
+  </section>`;
   const lv = main.querySelector('#pkLevel'), tp = main.querySelector('#pkTopic');
   lv.addEventListener('change', () => { tp.innerHTML = opts(LEVELS[lv.value]); });
   main.querySelector('#picker').addEventListener('submit', e => { e.preventDefault(); if (tp.value) location.hash = '#/t/' + tp.value; });
@@ -165,23 +165,21 @@ function renderHome() {
   document.title = `${SITE} · ${L.label}`;
   const first = allTopics.find(t => t.level === L.key && TOPICS[t.id]);
   const rimau = `<div class="hero-leo float">${A.svg('-80 -70 160 200', A.leo({ pose: 'wave', mood: 'happy' }), tr('Rimau the tiger cub'))}</div>`;
-  const art = H.img
-    ? `<div class="hero-art hero-photo"><img src="${H.img.src}" width="1200" height="${H.img.h}" alt="${tr(H.img.alt)}">${rimau}</div>`
-    : `<div class="hero-art">${artLabel(A.heroScene())}</div>`;
+  const art = `<div class="hero-art hero-photo"><img src="${H.img.src}" width="1200" height="${H.img.h}" alt="${tr(H.img.alt)}">${rimau}</div>`;
   const hero = `
-  <section class="hero hero-${L.key}">
+  <section class="hero">
     <div>
       <h1>${tr(H.h[0])}<span>${tr(H.h[1])}</span></h1>
       <p>${tr(H.p)} ${tr('Check your answers straight away, get hints, and see worked solutions.')}</p>
-      ${first ? `<a class="btn coral" href="#/t/${first.id}">${tr('Start with Topic {0} →', first.feature ? 1 : first.n)}</a>` : ''}
-      ${btnAdults('margin-left:6px')}
+      ${first ? `<a class="btn sun" href="#/t/${first.id}">${tr('Start with Topic {0} →', first.feature ? 1 : first.n)}</a>` : ''}
+      ${btnAdults()}
     </div>
     ${art}
   </section>`;
   const kpNote = L.key === 'p1' ? `<p class="kp-note">${tr('<b>New in 2027:</b> pages marked {0} practise the new Year 1 curriculum. Pages marked {1} go further, for pupils who want more. The eight <b>Everyday Maths</b> pages at the end were written for it.', kpTag({ kp: 'core' }), kpTag({ kp: 'extra' }))}</p>` : '';
   main.innerHTML = `${levelSwitch()}${hero}${kpNote}
   ${L.parts.map(p => `
-    <div class="part-head"><span class="tag" style="background:${p.color}">${p.tag || tr('Part {0}', p.id)}</span><div><h2>${p.title}</h2><p>${p.blurb}</p></div></div>
+    <div class="part-head"><span class="tag">${p.tag || tr('Part {0}', p.id)}</span><div><h2>${p.title}</h2><p>${p.blurb}</p></div></div>
     <div class="units">${L.units.filter(u => u.part === p.id).map(u => `
       <section class="unit">
         <div class="unit-top" style="background:${u.color}">${A.UNIT_ICONS[u.icon]()}<div><small>${unitKicker(u)}</small><h3>${u.title}</h3></div></div>
@@ -208,7 +206,7 @@ function renderTopic(id) {
 
   main.innerHTML = `
   <div class="crumbs"><a href="${LEVELS[meta.level].home}">${LEVELS[meta.level].label}</a> › ${unitKicker(u)}: ${u.title}</div>
-  <section class="topic-hero" style="background:linear-gradient(135deg, ${u.color}, ${shade(u.color)})">
+  <section class="topic-hero">
     <div>
       <div class="kicker">${label}${kpTag(meta)}</div>
       <h1>${bareTitle(t.title || meta.title)}</h1>
@@ -219,7 +217,7 @@ function renderTopic(id) {
   </section>
 
   <section class="section" id="explore">
-    <div class="section-title"><div class="ico" style="background:var(--sun-l)">🔍</div><h2>${t.explore.title || tr("Let's Explore")}</h2></div>
+    <div class="section-title"><div class="ico">${wau()}</div><h2>${t.explore.title || tr("Let's Explore")}</h2></div>
     <div class="card"><div class="story">
       <div><p style="margin-top:0">${fmt(t.explore.setup)}</p>${t.explore.img && t.explore.art ? `<div class="art-inline setup-art">${t.explore.art()}</div>` : ''}<div class="steps" id="steps"></div>
         <div class="step-controls"><button class="btn sun" id="nextStep">${tr('Next step ▶')}</button><button class="btn alt small" id="allSteps">${tr('Show all')}</button><span class="step-count" id="stepCount"></span></div></div>
@@ -228,12 +226,12 @@ function renderTopic(id) {
   </section>
 
   <section class="section" id="keys">
-    <div class="section-title"><div class="ico" style="background:var(--grape-l)">💡</div><h2>${tr('Remember')}</h2></div>
-    <div class="keys">${t.keys.map((k, j) => { const c = ['#0f9d94', '#ff6b5b', '#7b61ff', '#f2a516'][j % 4]; return `<div class="key" style="border-color:${c};background:${c}10"><h4 style="color:${c}">${k.title}</h4><p>${fmt(k.text)}</p></div>`; }).join('')}</div>
+    <div class="section-title"><div class="ico">${bunga()}</div><h2>${tr('Remember')}</h2></div>
+    <div class="keys">${t.keys.map(k => `<div class="key"><h4>${k.title}</h4><p>${fmt(k.text)}</p></div>`).join('')}</div>
   </section>
 
   <section class="section" id="practice">
-    <div class="section-title"><div class="ico" style="background:var(--leaf-l)">✏️</div><h2>${tr('Practise')}</h2></div>
+    <div class="section-title"><div class="ico">${canting()}</div><h2>${tr('Practise')}</h2></div>
     <div class="card score-card" id="score" style="margin-bottom:18px"></div>
     <div class="qlist" id="qlist"></div>
   </section>
@@ -278,12 +276,6 @@ function renderTopic(id) {
 // AI illustration: { src, alt, w, h }
 const pic = p => `<img src="${p.src}" alt="${p.alt}" width="${p.w || 1200}" height="${p.h || 676}" loading="lazy" decoding="async">`;
 
-function shade(hex) {
-  const n = parseInt(hex.slice(1), 16);
-  const f = c => Math.max(0, Math.round(c * 0.72)).toString(16).padStart(2, '0');
-  return '#' + f(n >> 16) + f((n >> 8) & 255) + f(n & 255);
-}
-
 function renderProgress() {
   document.title = tr('My Stars · MY Maths Thinkers');
   const rows = Object.values(LEVELS).map(L => {
@@ -291,11 +283,11 @@ function renderProgress() {
     if (!ts.length) return '';
     return `<tr class="lvl-row"><th colspan="3" style="text-align:left">${L.label}</th></tr>` + ts.map(t => {
       const sc = topicScore(TOPICS[t.id]);
-      return `<tr><td style="text-align:left"><a href="#/t/${t.id}">${t.feature ? t.title : tr('Topic {0}: {1}', t.n, t.title)}</a></td><td>${sc.done}/${sc.total}</td><td style="color:var(--sun);font-size:22px">${starStr(sc.stars)}</td></tr>`;
+      return `<tr><td style="text-align:left"><a href="#/t/${t.id}">${t.feature ? t.title : tr('Topic {0}: {1}', t.n, t.title)}</a></td><td>${sc.done}/${sc.total}</td><td style="color:#c07a00;font-size:22px">${starStr(sc.stars)}</td></tr>`;
     }).join('');
   }).join('');
   const total = allTopics.filter(t => TOPICS[t.id]).reduce((a, t) => a + topicScore(TOPICS[t.id]).stars, 0);
-  const big = `<b style="font-size:26px;color:var(--teal)">${total}</b>`;
+  const big = `<b style="font-size:26px;color:var(--lv)">${total}</b>`;
   main.innerHTML = `<div class="card" style="display:flex;gap:20px;align-items:center;flex-wrap:wrap">
     <div style="width:120px">${A.svg('-80 -70 160 200', A.leo({ pose: 'wave', mood: 'happy' }), tr('Rimau the tiger cub'))}</div>
     <div><h1 style="margin:0">${tr('My Stars')}</h1><p style="margin:0">${tr(total === 1 ? 'You have collected {0} star so far. Keep going!' : 'You have collected {0} stars so far. Keep going!', big)}</p></div></div>

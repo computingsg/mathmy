@@ -121,8 +121,9 @@ export const MS = {
   'Challenge': 'Cabaran',
   // all-levels index
   'MY Maths Thinkers · Year 1 to Year 6': 'MY Maths Thinkers · Tahun 1 hingga Tahun 6',
-  'Choose where to ': 'Pilih tempat untuk ',
-  'start.': 'bermula.',
+  'Let your thinking fly': 'Biar fikiranmu terbang tinggi',
+  'Aisyah, Wei Ming, Arjun and Dayang flying a big wau bulan kite over a padi field in Kelantan':
+    'Aisyah, Wei Ming, Arjun dan Dayang menerbangkan wau bulan yang besar di atas sawah padi di Kelantan',
   'Maths-thinking practice from <b>Year 1</b> to <b>Year 6</b>, set around Malaysia and built on KSSR. Pick any year, then jump straight to any topic: you do not have to begin at Topic 1.':
     'Latihan pemikiran matematik dari <b>Tahun 1</b> hingga <b>Tahun 6</b>, berlatarkan kehidupan di Malaysia dan berasaskan KSSR. Pilih mana-mana tahun, kemudian terus ke mana-mana topik: kamu tidak perlu bermula dari Topik 1.',
   'Year': 'Tahun',
@@ -130,13 +131,11 @@ export const MS = {
   'Start here →': 'Mula di sini →',
   'For parents & teachers': 'Untuk ibu bapa & guru',
   '{0} pages': '{0} halaman',
-  'Open': 'Buka',
   // level homes
   'Start with Topic {0} →': 'Mula dengan Topik {0} →',
   'Check your answers straight away, get hints, and see worked solutions.':
     'Semak jawapan kamu serta-merta, dapatkan petunjuk dan lihat penyelesaian langkah demi langkah.',
   'Rimau the tiger cub': 'Rimau si anak harimau',
-  'Pupils and Rimau the tiger cub in a Malaysian neighbourhood': 'Murid-murid dan Rimau si anak harimau di sebuah kawasan perumahan di Malaysia',
   "Hello, I'm ": 'Hai, saya ',
   'Rimau!': 'Rimau!',
   "Let's think with ": 'Jom berfikir bersama ',
