@@ -33,6 +33,7 @@ const t02 = {
   title: 'Factors and Multiples',
   intro: 'When things can be arranged in equal rows with nothing left over, factors are at work. Learn to find <b>every</b> factor of a number, quickly and without missing any.',
   skills: ['Factors', 'Multiples', 'Factor pairs'],
+  img: { src: 'img/p5/t02-banner.webp', alt: 'Pupils and a teacher setting out red and blue chairs in a school hall while dancers rehearse on stage' },
   art: () => svg('0 0 360 220', `<rect width="360" height="220" rx="20" fill="#dff3ff"/>
     ${A.cloud(250, 18, .6)}${A.hdb(14, 30, 70, 130, '#ffe3b3', 6)}
     <path d="M0 150 h360 v50 a20 20 0 0 1 -20 20 h-320 a20 20 0 0 1 -20 -20z" fill="#bfe8c9"/>
@@ -140,6 +141,7 @@ const t03 = {
   title: 'Common Factors and Common Multiples',
   intro: 'Cutting things into the <b>biggest</b> equal pieces? Waiting for two buses to leave <b>together</b> again? Meet the HCF and the LCM, and a quick "ladder" that finds both at once.',
   skills: ['HCF', 'LCM', 'Ladder method'],
+  img: { src: 'img/p5/t03-banner.webp', alt: 'A batik maker and two children painting hibiscus flowers on a long cloth in a workshop' },
   art: () => svg('0 0 360 220', `<rect width="360" height="220" rx="20" fill="#e6f3ff"/>
     <rect x="18" y="150" width="324" height="48" rx="10" fill="#c9cfdc" stroke="${INK}" stroke-width="2.5"/>
     <rect x="16" y="16" width="328" height="44" rx="10" fill="#23304a"/>
@@ -404,6 +406,7 @@ const t06 = {
   title: 'Divisibility Detective',
   intro: 'Can you tell whether a big number divides exactly by 3, 4, 8, 9 or 11 <b>without</b> doing the division? Learn the detective rules, then use them to recover smudged digits!',
   skills: ['Divisibility rules', 'Digit sums', 'Missing digits'],
+  img: { src: 'img/p5/t06-banner.webp', alt: 'Arjun examining a smudged receipt with a magnifying glass beside a worried shopkeeper in a sundry shop' },
   art: () => svg('0 0 360 220', `<rect width="360" height="220" rx="20" fill="#eef8ff"/>
     ${[['3672', '#ffc94a'], ['7392', '#ff8fb1'], ['4851', '#cdeee0']].map(([n, c], i) => `<rect x="${22 + i * 82}" y="36" width="70" height="44" rx="10" fill="${c}" stroke="${INK}" stroke-width="2.5"/>${T(57 + i * 82, 66, 0, n, { size: 18 })}`).join('')}
     <circle cx="110" cy="150" r="34" fill="#dff3ff" stroke="${INK}" stroke-width="5"/><path d="M134 174 l30 30" stroke="${INK}" stroke-width="9" stroke-linecap="round"/>${T(110, 158, 0, '÷ 9 ?', { size: 18, fill: '#d6453a' })}

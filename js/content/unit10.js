@@ -162,6 +162,7 @@ const t24 = {
   title: 'Lining Up with Special Conditions',
   intro: 'How many ways can you pick a meal set, or line up for a photo? When a job is done in steps, <b>multiply</b> the choices at each step. Then learn the tricks for friends who must (or must not!) stand together.',
   skills: ['Multiplication principle', 'Slots and tree diagrams', 'Arrangements with conditions'],
+  img: { src: 'img/p4/t24-banner.webp', alt: 'Four children choosing dishes at a nasi campur stall, with satay and teh tarik stalls beside it' },
   art: () => svg('0 0 360 220', `<rect width="360" height="220" rx="20" fill="#e6f4ff"/>
     ${A.cloud(140, 14, .7)}
     ${flyer(66, 64, 38)}

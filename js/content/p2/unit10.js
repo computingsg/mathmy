@@ -10,6 +10,7 @@ const CZ = {
   title: 'Mixed Challenge Problems',
   intro: 'You have a full Year 2 toolbox now: odd and even numbers, units of length and mass, brackets, clever adding, cube puzzles, number patterns, tree-planting gaps, bar models and working backwards. These problems don\'t tell you which tool to use. Read carefully, choose a strategy, and check your answer.',
   skills: ['Choosing a strategy', 'Drawing a picture', 'Checking'],
+  img: { src: 'img/p2/cz-banner.webp', alt: 'Aisyah, Wei Ming, Arjun and Dayang at a busy pasar malam, with apam balik, satay, fruit and pinwheel stalls.' },
   art: czBanner,
   explore: {
     title: 'Which Tool?',

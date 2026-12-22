@@ -624,10 +624,10 @@ const L1 = {
   title: 'Sprinklers on the Rooftop Farm',
   intro: 'In Malaysian cities, some vegetables now grow on rooftops, even on top of car parks! Each sprinkler waters a circle. Where should they go, and how much ground stays dry?',
   skills: ['Circle areas in real life', 'Overlaps and gaps', 'Quarter circles at corners'],
-  img: { src: 'img/p6/l1-banner.webp', alt: 'Rows of raised vegetable beds with spinning sprinklers on top of a multi-storey car park among blocks of flats' },
+  img: { src: 'img/p6/l1-banner.webp', alt: 'A rooftop farm with beds of vegetables and chillies under spinning sprinklers, with the Kuala Lumpur skyline behind' },
   explore: {
     setup: 'A rooftop farm on top of a multi-storey car park is a <b>20 m</b> by <b>10 m</b> rectangle. Uncle Ong has two sprinklers that each water a circle of radius <b>5 m</b>. (π = 3.14)',
-    img: { src: 'img/p6/l1-explore.webp', alt: 'Uncle Ong in a straw hat adjusts a sprinkler between vegetable beds on a rooftop farm while Wei Ming and Aisyah watch' },
+    img: { src: 'img/p6/l1-explore.webp', alt: 'Uncle Ong in a straw hat adjusting a sprinkler on the rooftop farm while Wei Ming and Aisyah hold a basket of vegetables' },
     art: () => farm(20, 10, [[5, 5, 5], [15, 5, 5]], { label: 'A 20 m by 10 m rooftop farm with two sprinklers, each watering a circle of radius 5 m that fits inside one half of the farm' }),
     steps: [
       { who: 'weiming', mood: 'think', text: 'Where should the sprinklers go so that the circles stay on the farm and don\'t waste water?' },

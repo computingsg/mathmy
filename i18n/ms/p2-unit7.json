@@ -4,7 +4,7 @@
  "p2t17|skills.0": "Kira ruang",
  "p2t17|skills.1": "Kedua-dua hujung: + 1",
  "p2t17|skills.2": "Tiada hujung: − 1",
- "p2t17|img.alt": "Pekerja taman berbaju hijau dan bertopi menanam sebaris pokok muda di sepanjang laluan di sebuah taman di sebelah blok pangsapuri, sambil memasang kayu penyokong dan menyiramnya.",
+ "p2t17|img.alt": "Tiga orang jiran menanam dan menyiram anak pokok di atas rumput di hadapan sebaris rumah teres.",
  "p2t17|explore.setup": "Pekerja taman menanam pokok di sepanjang satu sisi laluan <b>20 m</b> di taman permainan taman perumahan itu. Ada pokok di <b>kedua-dua hujung</b>, dan jarak antara pokok ialah <b>5 m</b>. Berapakah bilangan pokok yang mereka tanam?",
  "p2t17|explore.img.alt": "Seorang pekerja taman menggali lubang untuk pokok muda sementara dua orang kanak-kanak memerhati di sebelah pita ukur yang dibentangkan di sepanjang laluan, dengan tiga pokok menunggu untuk ditanam.",
  "p2t17|explore.steps.0.text": "20 ÷ 5 = 4, jadi 4 pokok?",

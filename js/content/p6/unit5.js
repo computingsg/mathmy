@@ -140,10 +140,11 @@ const t16 = {
   title: 'Work Done Separately, Think Together',
   intro: 'In a work problem, call the whole job <b>1</b>. A team that takes 10 days does 1/10 of the job each day. When two teams take turns, a clever trick is to <b>pretend part of it was done together</b>, because you know how fast they are together.',
   skills: ['Whole job = 1', 'Rate = 1 ÷ time', 'Turn "one after the other" into "together"'],
+  img: { src: 'img/p6/t16-banner.webp', alt: 'Volunteers in blue T-shirts painting a rainforest mural with hornbills, a tiger and rafflesia flowers' },
   art: () => workBar(Array.from({ length: 12 }, (_, i) => ({ f: 1 / 12, label: String(i + 1), color: i % 2 ? '#cdeffd' : '#ffd3cc' })), { top: 'whole mural = 1: together, 1/12 of it a day for 12 days', label: 'A bar for the whole mural split into 12 equal parts: working together, the two teams paint 1/12 of it each day' }),
   explore: {
-    setup: 'For a gotong-royong day, two teams of volunteers paint a big mural on the ground floor of their apartment block. <b>Working together</b>, they would finish in <b>12 days</b>. Instead, Team Blue paints alone for <b>8 days</b>, then Team Red takes over and finishes alone in <b>18 days</b>. How long would Team Red take on its own?',
-    img: { src: 'img/p6/t16-explore.webp', alt: 'Volunteers in blue T-shirts have finished painting the left half of a mural on the ground floor of a block of flats, while volunteers in red T-shirts are still painting the right half.' },
+    setup: 'For a gotong-royong day, two teams of volunteers paint a big mural on the wall of the community hall. <b>Working together</b>, they would finish in <b>12 days</b>. Instead, Team Blue paints alone for <b>8 days</b>, then Team Red takes over and finishes alone in <b>18 days</b>. How long would Team Red take on its own?',
+    img: { src: 'img/p6/t16-explore.webp', alt: 'Volunteers in blue T-shirts resting beside the finished left half of a mural while volunteers in red T-shirts start on the right half' },
     steps: [
       { who: 'weiming', mood: 'think', text: 'We don\'t know either team\'s speed on its own. Where do we start?' },
       { who: 'leo', mood: 'teach', text: 'Call the whole mural <b>1</b>. Together they do 1/12 of it each day. Now split Red\'s 18 days into 8 + 10, and imagine Blue\'s 8 days and Red\'s first 8 days happened <b>at the same time</b>.',

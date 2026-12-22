@@ -565,5 +565,8 @@
  "p5S1|practice.8.hint": "Nombor Fibonacci ke-11 ialah 89.",
  "p5S1|practice.8.solution.1": "Yang ke-11 ialah 34 + 55 = 89, dan yang ke-12 ialah 55 + 89 = <b>144</b>.",
  "p5S1|practice.8.solution.2": "Hasil tambah n nombor Fibonacci yang pertama sentiasa 1 kurang daripada nombor Fibonacci ke-(n + 2)!",
- "p5S1|adult": "<b>Tentang cerita ini:</b> jujukan Fibonacci biasanya diperkenalkan melalui teka-teki terkenal tentang arnab dari Itali abad ke-13. Di sini, kanak-kanak menemui nombor yang sama pada tangga sebuah blok pangsapuri, melalui idea utama memikirkan <b>langkah terakhir</b> (pengenalan awal kepada rekursi). <b>Kaitan KSSR:</b> pola nombor (KSSR Tahun 4–5); pengiraan secara rekursi ialah <b>Pengayaan (KBAT)</b>.<br><b>Perbincangan:</b> minta kanak-kanak mencari nombor Fibonacci dalam alam semula jadi di Taman Botani Perdana, Kuala Lumpur atau di taman berhampiran rumah: kira lingkaran pada buah pain atau nanas."
+ "p5S1|adult": "<b>Tentang cerita ini:</b> jujukan Fibonacci biasanya diperkenalkan melalui teka-teki terkenal tentang arnab dari Itali abad ke-13. Di sini, kanak-kanak menemui nombor yang sama pada tangga sebuah blok pangsapuri, melalui idea utama memikirkan <b>langkah terakhir</b> (pengenalan awal kepada rekursi). <b>Kaitan KSSR:</b> pola nombor (KSSR Tahun 4–5); pengiraan secara rekursi ialah <b>Pengayaan (KBAT)</b>.<br><b>Perbincangan:</b> minta kanak-kanak mencari nombor Fibonacci dalam alam semula jadi di Taman Botani Perdana, Kuala Lumpur atau di taman berhampiran rumah: kira lingkaran pada buah pain atau nanas.",
+ "p5t02|img.alt": "Murid-murid dan seorang guru menyusun kerusi merah dan biru di dewan sekolah sementara para penari berlatih di atas pentas",
+ "p5t03|img.alt": "Seorang pembatik dan dua orang kanak-kanak mewarna bunga raya pada kain panjang di sebuah bengkel",
+ "p5t06|img.alt": "Arjun meneliti resit yang kotor dengan kanta pembesar di sebelah pekedai runcit yang risau"
 }

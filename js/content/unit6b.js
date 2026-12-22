@@ -448,6 +448,7 @@ const S2 = {
   title: 'Counting the Merdeka Contingent',
   intro: 'How many cadets turned up for the Hari Merdeka parade rehearsal? Nobody has time to count them one by one! A few drill commands and the cadets left over in each line-up are all the clues you need.',
   skills: ['Remainders', 'Common multiples', 'List and test'],
+  img: { src: 'img/p4/s2-banner.webp', alt: 'Cadets marching across a field in front of the Sultan Abdul Samad Building while a teacher with a clipboard watches' },
   art: () => {
     const mix = [['npcc', 0], ['scout', 2], ['redcross', 3], ['brigade', 1], ['npcc', 4], ['redcross', 0], ['scout', 1], ['brigade', 3], ['npcc', 2], ['scout', 4], ['redcross', 1], ['brigade', 0]];
     let troops = '', k = 0;

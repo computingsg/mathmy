@@ -95,6 +95,7 @@ const S3 = {
   skills: ['Work backwards', 'Borrow and give back', 'Spot the pattern'],
   img: { src: 'img/p3/s3-banner.webp', alt: 'Three macaques sit on the grass under a full moon around a big pile of rambutans on a leaf, with smaller piles nearby' },
   explore: {
+    img: { src: 'img/p3/s3-explore.webp', alt: 'Wei Ming peeping from behind a tree at three macaques sharing a pile of rambutans' },
     setup: 'Wei Ming and Rimau hide behind a tree at the Penang Botanic Gardens and watch three long-tailed macaques with a pile of rambutans. The <b>first</b> monkey splits the pile into <b>3 equal piles</b> with <b>1 left over</b>. It eats the extra one, hides one pile, and pushes the other two piles back together. Then the <b>second</b> monkey comes along and does exactly the same, and then the <b>third</b>. What is the <b>smallest</b> number of rambutans the pile could have had?',
     art: () => piles([8, 8, 8], 1, { hide: 2, label: 'Rambutans in three equal piles of 8, with 1 left over; the third pile is dashed to show it is hidden' }),
     steps: [

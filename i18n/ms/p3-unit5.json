@@ -160,7 +160,7 @@
  "p3t12|skills.0": "Cari lompatan",
  "p3t12|skills.1": "Nombor yang berselang",
  "p3t12|skills.2": "Tambah dua nombor sebelumnya",
- "p3t12|img.alt": "Tiga orang murid melompat di sepanjang laluan berliku yang dibina daripada batu pijak bulat berwarna-warni pelbagai saiz di taman sekolah, dengan sebatang pokok hujan-hujan dan sebuah blok rumah pangsa di belakang",
+ "p3t12|img.alt": "Empat orang murid melompat di atas laluan batu pijak bulat yang berwarna-warni, dengan Gunung Kinabalu di belakang",
  "p3t12|explore.setup": "Rimau menulis kereta api nombor di papan putih: <b>3, 8, 4, 10, 5, 12, ?, ?</b>. Nombor-nombornya naik dan turun. Apakah yang seterusnya?",
  "p3t12|explore.steps.0.text": "3 ke 8 ialah +5, 8 ke 4 ialah −4, 4 ke 10 ialah +6… Lompatannya tidak mengikut peraturan.",
  "p3t12|explore.steps.1.text": "Apabila nombor melompat naik dan turun, lihat <b>nombor yang berselang</b>. Nombor ke-1, ke-3, ke-5: <b>3, 4, 5</b>. Nombor ke-2, ke-4, ke-6: <b>8, 10, 12</b>.",

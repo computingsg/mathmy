@@ -13,6 +13,7 @@ const CZ = {
   title: 'Mixed Challenge Problems',
   intro: 'You have a full Year 3 toolbox now: decimals and fractions, clever calculation, perimeters and areas, logic tables, meeting and catching up, bar models, working backwards, counting cases and overlapping groups. These problems don\'t tell you which tool to use. Read carefully, choose a strategy, and check your answer.',
   skills: ['Choosing a strategy', 'Pairing numbers', 'Checking'],
+  img: { src: 'img/p3/cz-banner.webp', alt: 'Four children solving a wooden shape puzzle on a mat while others play sepak takraw and a wau flies above' },
   art: czBanner,
   explore: {
     title: 'Pair Them Up',

@@ -27,6 +27,7 @@ const t09 = {
   title: 'Cut and Fill to Find Area',
   intro: 'Strange shapes are easy when you <b>cut</b> them into pieces you know, or <b>fill</b> them up into a bigger shape and take away the extra. Become a shape surgeon!',
   skills: ['Cutting', 'Filling up', 'Composite figures'],
+  img: { src: 'img/p5/t09-banner.webp', alt: 'Aisyah helping a man in a straw hat measure a raised bed in a kampung vegetable garden' },
   explore: {
     img: { src: 'img/p5/t09-explore.webp', alt: 'A grandfather and two children building a rectangular planter in a triangular corner of a community garden' },
     setup: 'At the community garden, Uncle Lim has a plot shaped like a <b>right-angled triangle</b>. He builds a rectangular planter in the right-angled corner so that its far corner just touches the slanted fence. The fence leaves a gap of <b>3 m</b> above the planter and <b>5 m</b> beside it. What is the area of the planter?',
@@ -120,7 +121,7 @@ const t10 = {
   title: 'Same Area, New Shape',
   intro: 'Slide the tip of a triangle along a line parallel to its base and its area <b>never changes</b>! Use this magic to find areas that look impossible.',
   skills: ['Same base, same height', 'Parallel lines', 'Half of a rectangle'],
-  img: { src: 'img/p5/t10-banner.webp', alt: 'The ground floor of a block of flats decorated with strings of colourful triangular bunting' },
+  img: { src: 'img/p5/t10-banner.webp', alt: 'Neighbours visiting a family for Deepavali beside a colourful kolam, with triangular bunting strung across the street' },
   explore: {
     img: { src: 'img/p5/t10-explore.webp', alt: 'Two pupils holding up triangular flags they made for Deepavali in a classroom' },
     setup: 'For Deepavali, Priya\'s class is making triangular bunting. Every flag must be sewn onto the same string, so every flag\'s base lies along the bottom line, and every tip just touches the same <b>dotted line</b>, which is parallel to it.',
@@ -198,6 +199,7 @@ const t11 = {
   title: 'Surface Area Shortcuts',
   intro: 'How much paint does a stack of cubes need? Instead of counting every little square, look at it from the <b>front</b>, the <b>top</b> and the <b>side</b>!',
   skills: ['Surface area', 'Three views', 'Hidden faces'],
+  img: { src: 'img/p5/t11-banner.webp', alt: 'Aisyah painting a staircase of wooden cubes blue and yellow in the art room' },
   explore: {
     img: { src: 'img/p5/t11-explore.webp', alt: 'Pupils building towers from wooden cubes and painting the outside faces' },
     setup: 'For the school art corner, Aisyah glues <b>6 cubes</b> (each 1 cm) into a staircase standing on the table. She wants to paint <b>every outside face</b>, including the bottom. How many square centimetres must she paint?',

@@ -339,6 +339,7 @@ const L1 = {
   title: 'Spread the Risk',
   intro: 'Why do people say "don\'t put all your eggs in one basket"? A kuih delivery on a rainy day shows us why.',
   skills: ['Reasoning', 'Sharing equally', 'Real life'],
+  img: { src: 'img/p4/l1-banner.webp', alt: 'Aisyah, Wei Ming and Arjun carrying baskets and tiffin carriers of kuih along a wet kampung path under a rainbow' },
   art: L1art,
   explore: {
     setup: 'After a kuih-making class at the community hall, Wei Ming, Aisyah and Arjun have made <b>12 onde-onde</b>, <b>12 pieces of kuih lapis</b> and <b>12 pineapple tarts</b>. They will share them equally among their <b>3 families</b>. It has just rained (it is the monsoon season), and the path home is slippery!',

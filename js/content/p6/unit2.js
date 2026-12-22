@@ -86,10 +86,10 @@ const t03 = {
   title: 'Recurring Decimals to Fractions',
   intro: 'Some decimals never end: 0.272727… goes on forever. Yet every recurring decimal is secretly a fraction. Learn the multiply-and-subtract trick that makes the endless tail vanish.',
   skills: ['Recurring decimals', 'Multiply and subtract', 'Simplest form'],
-  img: { src: 'img/p6/t03-banner.webp', alt: 'Aisyah at a stone table in the open ground-floor lobby of her block of flats, delighted as a never-ending rainbow ribbon streams out of her calculator' },
+  img: { src: 'img/p6/t03-banner.webp', alt: 'Aisyah on the porch of her terrace house, delighted as a never-ending rainbow ribbon streams out of her calculator' },
   explore: {
-    setup: 'Aisyah is doing homework at the study corner in the ground-floor lobby of her block of flats in Shah Alam. She works out 3 ÷ 11 on her calculator and the screen shows <b>0.27272727…</b> The 27 repeats forever. We write it as ' + R('0.(27)') + ', with dots over the first and last digit of the repeating block.',
-    img: { src: 'img/p6/t03-explore.webp', alt: 'Aisyah and Arjun doing homework together at a stone table in a sunny ground-floor lobby, with worksheets and a calculator' },
+    setup: 'Aisyah is doing homework on the porch of her family\'s terrace house in Shah Alam. She works out 3 ÷ 11 on her calculator and the screen shows <b>0.27272727…</b> The 27 repeats forever. We write it as ' + R('0.(27)') + ', with dots over the first and last digit of the repeating block.',
+    img: { src: 'img/p6/t03-explore.webp', alt: 'Aisyah and Arjun doing homework on the porch, with a calculator, iced tea and a plate of fritters on the table' },
     steps: [
       { who: 'aisyah', mood: 'think', text: 'If someone just showed me 0.272727…, could I find the fraction it came from?' },
       { who: 'leo', mood: 'teach', text: 'Yes! Call the number N. The repeating block "27" has <b>2 digits</b>, so multiply by 100 to shift the decimal point one whole block: N = 0.2727…, and 100 × N = 27.2727…' },

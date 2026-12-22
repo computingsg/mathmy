@@ -72,7 +72,7 @@
  "p5t10|skills.0": "Tapak sama, tinggi sama",
  "p5t10|skills.1": "Garis selari",
  "p5t10|skills.2": "Separuh segi empat tepat",
- "p5t10|img.alt": "Tingkat bawah sebuah blok rumah pangsa dihiasi untaian bendera kecil berbentuk segi tiga yang berwarna-warni",
+ "p5t10|img.alt": "Jiran-jiran mengunjungi sebuah keluarga sempena Deepavali di tepi kolam yang berwarna-warni, dengan bendera kecil segi tiga merentangi jalan",
  "p5t10|explore.img.alt": "Dua orang murid memegang bendera segi tiga yang mereka buat untuk Deepavali di dalam kelas",
  "p5t10|explore.setup": "Sempena Deepavali, kelas Priya sedang membuat untaian bendera segi tiga. Setiap bendera mesti dijahit pada tali yang sama, jadi tapak setiap bendera terletak pada garis bawah, dan setiap bucunya tepat menyentuh <b>garis bertitik</b> yang sama, yang selari dengan garis bawah itu.",
  "p5t10|explore.steps.0.text": "Bendera A ialah segi tiga yang gemuk dan bendera B sangat condong. Tentu B menggunakan lebih banyak kain?",
@@ -281,5 +281,7 @@
  "p5L1|practice.6.solution.0": "Susun 2 kotak pada muka 10 × 6: 10 × 6 × 8. Letakkan dua susunan bersebelahan di sepanjang sisi 6 cm: 10 × 12 × 8.",
  "p5L1|practice.6.solution.1": "Permukaan = 2 × (120 + 96 + 80) = <b>592 cm²</b>.",
  "p5L1|practice.6.solution.2": "Bandingkan: satu susunan 4 kotak (10 × 6 × 16) memberikan 2 × (60 + 96 + 160) = 632 cm², dan susunan lain lebih besar lagi.",
- "p5L1|adult": "<b>Tentang halaman ini:</b> satu kegunaan sebenar luas permukaan. Syarikat kurier dan gudang e-dagang memilih saiz kotak untuk mengurangkan bahan; idea \"sasarkan bentuk kubus\" ialah sebab yang sama banyak kotak kadbod hampir berbentuk kubus. <b>Kaitan KSSR:</b> kuboid dan isi padu (KSSR Tahun 5, Sukatan dan Geometri); luas permukaan tiada dalam KSSR sekolah rendah (Tingkatan 2), jadi ini ialah <b>Pengayaan (KBAT)</b>.<br><b>Perbincangan:</b> bawa tiga kotak bijirin atau kotak tisu dan uji susunannya dengan kertas pembalut atau surat khabar."
+ "p5L1|adult": "<b>Tentang halaman ini:</b> satu kegunaan sebenar luas permukaan. Syarikat kurier dan gudang e-dagang memilih saiz kotak untuk mengurangkan bahan; idea \"sasarkan bentuk kubus\" ialah sebab yang sama banyak kotak kadbod hampir berbentuk kubus. <b>Kaitan KSSR:</b> kuboid dan isi padu (KSSR Tahun 5, Sukatan dan Geometri); luas permukaan tiada dalam KSSR sekolah rendah (Tingkatan 2), jadi ini ialah <b>Pengayaan (KBAT)</b>.<br><b>Perbincangan:</b> bawa tiga kotak bijirin atau kotak tisu dan uji susunannya dengan kertas pembalut atau surat khabar.",
+ "p5t09|img.alt": "Aisyah membantu seorang lelaki bertopi mengukur batas tinggi di kebun sayur kampung",
+ "p5t11|img.alt": "Aisyah mengecat binaan bertangga daripada kubus kayu dengan warna biru dan kuning di bilik seni"
 }

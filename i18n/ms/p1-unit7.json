@@ -63,7 +63,7 @@
  "p1t20|skills.0": "Mula di setiap titik",
  "p1t20|skills.1": "Kira mengikut urutan",
  "p1t20|skills.2": "Kesan pola 1 + 2 + 3 …",
- "p1t20|img.alt": "Sebuah bas mini kuning yang penuh dengan kanak-kanak melambai bergerak di jalan melepasi perhentian bas dan blok rumah pangsa.",
+ "p1t20|img.alt": "Bas mini sekolah berwarna kuning yang penuh dengan kanak-kanak melambai tangan melalui sawah padi, seekor kerbau dan pondok menunggu bas.",
  "p1t20|explore.setup": "Sebuah bas ulang-alik bergerak di sepanjang jalan lurus di Seremban dengan <b>4</b> perhentian: A, B, C dan D. Pemandu memerlukan satu kad tambang bagi setiap perjalanan <b>di antara dua perhentian</b> (A ke B sama dengan B ke A). Berapakah perjalanan yang berlainan?",
  "p1t20|explore.img.alt": "Arjun dan Dayang menunggu di perhentian bas di tepi jalan lurus yang panjang dan dipenuhi pokok.",
  "p1t20|explore.steps.0.text": "A ke B, B ke C, C ke D… hanya 3 perjalanan?",

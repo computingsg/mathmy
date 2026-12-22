@@ -154,6 +154,7 @@ const L1 = {
   skills: ['Make amounts with RM1, RM2 and RM5', 'Use as few pieces as possible', 'Count the ways'],
   img: { src: 'img/p1/l1-banner.webp', alt: 'A school bookshop with shelves of exercise books, pencil cases and paints, and a smiling shopkeeper at the till.' },
   explore: {
+    img: { src: 'img/p1/l1-explore.webp', alt: 'Dayang holds coupons and points at a pencil case on the school bookshop stall on Canteen Day.' },
     setup: 'On Canteen Day, Dayang wants to buy a pencil case for <b>RM3</b> at the school bookshop stall. Every stall takes coupons worth RM1, RM2 and RM5. "Why isn\'t there an RM3 coupon?" she asks. Can she pay exactly RM3 with the coupons in her purse?',
     art: () => money(['RM1', 'RM2', 'RM5']),
     steps: [

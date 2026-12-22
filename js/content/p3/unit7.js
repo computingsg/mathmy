@@ -240,6 +240,7 @@ const t20 = {
   skills: ['Find one repeat', 'Divide and look at the remainder', 'Remainder 0 means the end of a group'],
   img: { src: 'img/p3/t20-banner.webp', alt: 'Pupils in traditional dress make crafts for Malaysia Day: bead strings, paper flowers and paper chains on a table under bunting and lanterns' },
   explore: {
+    img: { src: 'img/p3/t20-explore.webp', alt: 'Aisyah stringing red, yellow and blue beads while Dayang holds up a beaded collar' },
     setup: 'For Malaysia Day, Aisyah strings beads in the pattern <b>red, yellow, blue, red, yellow, blue, …</b> What colour is the <b>50th</b> bead?',
     art: () => beads(RYB, 12, { mark: true, label: 'A string of beads repeating red, yellow, blue, with dashed lines after every group of 3' }),
     steps: [

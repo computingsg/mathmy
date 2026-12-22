@@ -284,6 +284,7 @@ const t14 = {
     ${boat(286, 192, { kind: 'kayak', dir: -1, color: '#ffc94a', s: .8 })}
     ${tx(286, 214, 'against it: slower', { size: 12, fill: '#b8372d' })}`, '#dff3ff'), 'A river cruise boat going downstream past shophouses and a kayak going upstream'),
   explore: {
+    img: { src: 'img/p4/t14-explore.webp', alt: 'Wei Ming paddling a green canoe down a rainforest river, with camp tents on the bank and a hornbill overhead' },
     setup: 'The school canoeing club (a co-curricular activity) is at a river camp in Pahang. In still water (like a calm lake), Wei Ming can paddle at <b>6 km/h</b>. But this river flows at a steady <b>2 km/h</b>. The checkpoint is <b>8 km</b> downstream.',
     art: () => svg('0 0 340 300', panel(340, 300, `
       ${A.cloud(20, 10, .6)}${A.cloud(130, 24, .45)}
@@ -364,7 +365,7 @@ const t15 = {
   title: 'Trains Crossing Bridges',
   intro: 'A train is long! So when it crosses a bridge, it has to travel further than the bridge itself. Learn to follow the front of the train and you\'ll never be fooled.',
   skills: ['Speed', 'Length and distance', 'Diagrams'],
-  img: { src: 'img/p4/t15-banner.webp', alt: 'A train crossing a long bridge over a river near a park and apartment blocks' },
+  img: { src: 'img/p4/t15-banner.webp', alt: 'An intercity train crossing a steel bridge over a river among limestone hills, with a man in a sampan below' },
   art: () => svg('0 0 360 220', panel(360, 220, `
     <circle cx="300" cy="36" r="18" fill="#ffd45c"/>${A.cloud(30, 16, .7)}${A.cloud(170, 30, .5)}
     <path d="M0 132 V96 q30 -14 70 -4 V132z" fill="#8edb9f" ${S} stroke-width="2.4"/>

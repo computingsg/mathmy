@@ -9,6 +9,7 @@ const CZ = {
   title: 'Mixed Challenge Problems',
   intro: 'Your Year 1 toolbox is full: tens and ones, balances, making tens, shapes, patterns, counting in order, queues, bar models and working backwards. These problems don\'t tell you which tool to use. Read carefully, choose a tool, and check your answer.',
   skills: ['Choosing a tool', 'Drawing a picture', 'Checking'],
+  img: { src: 'img/p1/cz-banner.webp', alt: 'Dayang and Wei Ming collect big fallen leaves in a basket in a garden, watched by a hornbill.' },
   art: () => A.svg('0 0 360 220', `<rect width="360" height="220" rx="18" fill="#e6f4ff"/>${A.cloud(60, 40)}${A.cloud(280, 30, .8)}<path d="M180 18 l8 16 18 3 -13 12 3 18 -16 -9 -16 9 3 -18 -13 -12 18 -3z" fill="#ffd200" stroke="#2b2d42" stroke-width="2.5"/><rect x="0" y="190" width="360" height="30" fill="#b8e6c4"/>${A.kid('aisyah', { x: 50, y: 96, s: .8, pose: 'cheer' })}${A.kid('weiming', { x: 115, y: 98, s: .8, pose: 'wave' })}${A.leo({ x: 180, y: 98, s: .82, pose: 'wave' })}${A.kid('arjun', { x: 245, y: 98, s: .8, pose: 'wave', flip: true })}${A.kid('chloe', { x: 310, y: 96, s: .8, pose: 'cheer' })}`, 'Rimau the tiger cub and four friends cheer under a shining star'),
   explore: {
     title: 'Which Tool?',

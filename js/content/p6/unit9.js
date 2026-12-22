@@ -19,6 +19,7 @@ const cz = {
   title: 'Mixed Challenge Problems',
   intro: 'You have a full Year 6 toolbox now: clever calculation, numbers below zero, circles and solids, counting arrangements, work and clock problems, letters for unknowns, equations and extremes. These problems don\'t tell you which tool to use. Choose wisely!',
   skills: ['Choosing a strategy', 'Build up from small cases', 'Checking'],
+  img: { src: 'img/p6/cz-banner.webp', alt: 'Aisyah, Wei Ming, Arjun and Dayang looking out over the tea terraces of Cameron Highlands' },
   explore: {
     img: { src: 'img/p6/cz-explore.webp', alt: 'Two workers lay a long, narrow path of small white tiles and longer red and blue tiles at the ground floor of a block of flats while two pupils point at the pattern.' },
     title: 'Build Up from Small Cases',

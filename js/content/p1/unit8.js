@@ -107,7 +107,7 @@ const t24 = {
   title: 'Sum and Difference',
   intro: 'If you know how many two people have <b>altogether</b> (the sum) and how many <b>more</b> one has (the difference), draw two bars. Take away the extra part: what is left is <b>two equal parts</b>. Halve it to find the smaller amount, then add the extra for the bigger amount.',
   skills: ['Draw two bars', 'Take away the extra', 'Halve, then add back'],
-  img: { src: 'img/p1/t24-banner.webp', alt: 'Children play marbles in a chalk circle under a tree near blocks of flats.' },
+  img: { src: 'img/p1/t24-banner.webp', alt: 'Dayang and Arjun play marbles in a circle drawn in the sandy yard of a kampung house.' },
   explore: {
     setup: 'Dayang and Arjun have <b>10</b> marbles altogether. Dayang has <b>2 more</b> than Arjun. How many marbles does each of them have?',
     img: { src: 'img/p1/t24-explore.webp', alt: 'Dayang and Arjun kneel on the floor, each with a heap of marbles.' },
