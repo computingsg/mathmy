@@ -4,6 +4,7 @@
 export const PARTS = [
   { id: 'A', title: 'Maths Abilities', blurb: 'Grow your number sense, calculation power, spatial sense, logical thinking and modelling skills.', color: '#0f9d94' },
   { id: 'B', title: 'Maths Methods', blurb: 'Master problem-solving methods: diagrams, supposition, equations, counting principles and worst-case thinking.', color: '#ff6b5b' },
+  { id: 'C', title: 'Everyday Maths', blurb: 'Describe data with a few good numbers, choose a fair average and read pie charts.', color: '#7b61ff' },
 ];
 export const UNITS = [
   { id: 1, part: 'A', title: 'Number Sense', icon: 'number', color: '#0f9d94',
@@ -75,4 +76,10 @@ export const UNITS = [
     ] },
   { id: 13, part: 'B', title: 'Challenge Zone', icon: 'star', color: '#7b61ff',
     topics: [{ id: 'p5CZ', n: '★', title: 'Mixed Challenge Problems', feature: true }] },
+  { id: 14, part: 'C', title: 'Data Detective', icon: 'bar', color: '#4aa8ff',
+    topics: [
+      { id: 'p5t27', n: 27, title: 'Mode, Median, Mean and Range' },
+      { id: 'p5t28', n: 28, title: 'Which Average Tells the Truth?' },
+      { id: 'p5t29', n: 29, title: 'Reading Pie Charts' },
+    ] },
 ];

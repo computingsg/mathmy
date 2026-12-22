@@ -1,4 +1,4 @@
-// Drawing helpers for the Everyday Maths units (14 to 16) of Year 4.
+// Drawing helpers for the Everyday Maths units: Year 4 (14 to 16), Year 5 (14) and Year 6 (10).
 // Charts and tables return strings that sit inside a prompt or a story step, so their words are translated with it.
 import { svg, ink as INK } from '../art.js';
 const F = 'font-family="Nunito, sans-serif" font-weight="800"';
@@ -42,4 +42,18 @@ export function bag(balls, label) {
     g += `<circle cx="${W / 2 + (i % per - (k - 1) / 2) * 30}" cy="${62 + r * 30}" r="12" fill="${BALL[c]}" stroke="${INK}" stroke-width="2.5"/>`;
   });
   return svg(`0 0 ${W} ${H}`, g, label, `style="max-width:${W * 1.1}px"`);
+}
+
+// Pie chart. slices: [name, degrees, text under the name]. Names sit outside the circle, clockwise from the top.
+export function pie(slices, { title = '', label = '' } = {}) {
+  const cx = 170, cy = 128, R = 78, pt = (a, r) => [cx + r * Math.sin(a * Math.PI / 180), cy - r * Math.cos(a * Math.PI / 180)].map(v => Math.round(v * 10) / 10);
+  let g = title ? `<text x="${cx}" y="17" text-anchor="middle" ${F} font-size="14" fill="${INK}">${title}</text>` : '', a = 0;
+  slices.forEach(([name, deg, sub], i) => {
+    const [x1, y1] = pt(a, R), [x2, y2] = pt(a + deg, R), [lx, ly] = pt(a + deg / 2, R + 14), side = lx > cx + 12 ? 'start' : lx < cx - 12 ? 'end' : 'middle';
+    g += `<path d="M${cx} ${cy}L${x1} ${y1}A${R} ${R} 0 ${deg > 180 ? 1 : 0} 1 ${x2} ${y2}Z" fill="${COL[i % COL.length]}" stroke="${INK}" stroke-width="2.5" stroke-linejoin="round"/>`;
+    g += `<text x="${lx}" y="${ly + (sub ? -3 : 4)}" text-anchor="${side}" ${F} font-size="13" fill="${INK}">${name}</text>`;
+    if (sub) g += `<text x="${lx}" y="${ly + 13}" text-anchor="${side}" ${F} font-size="13" fill="${INK}">${sub}</text>`;
+    a += deg;
+  });
+  return svg('0 0 340 232', g, label, 'style="display:block;width:100%;max-width:390px;margin:10px 0"');
 }

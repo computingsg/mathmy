@@ -33,8 +33,8 @@ Routes keep the original level keys (`#/p1` … `#/p6`), and progress is stored 
 | Year 2 | `#/p2` | 33 | 297 | odd and even, length and mass, the meaning of × and ÷, brackets, perimeter and area on grids, cube puzzles, missing digits, patterns, trees and intervals, sum and times, difference and times, working backwards |
 | Year 3 | `#/p3` | 34 | 306 | decimals and fractions, units of area and volume, grouping to calculate, perimeters and areas, magic shapes, table reasoning, calendars, meeting and catching up, bar models, age problems, counting, overlapping groups |
 | Year 4 | `#/p4` | 38 | 337 | number sense, calculation power, seeing shapes, logical thinking, maths modelling, draw a model, work backwards, make a supposition, addition and multiplication principles, overlapping groups, the worst case, bar charts, misleading graphs, budgets, smart spending, foreign money, chance |
-| Year 5 | `#/p5` | 34 | 299 | factors and primes, area and surface area, logical thinking, journey graphs, diagrams, supposition, equations, counting routes, colouring maps, overlapping, the worst case and the pigeonhole principle |
-| Year 6 | `#/p6` | 29 | 261 | clever calculation, recurring decimals, defined operations, inequalities, powers, negative numbers, circles, cylinders and cones, arrangements, clock hands, work problems, equations, biggest and smallest |
+| Year 5 | `#/p5` | 37 | 326 | factors and primes, area and surface area, logical thinking, journey graphs, diagrams, supposition, equations, counting routes, colouring maps, overlapping, the worst case and the pigeonhole principle, mode, median, mean and range, pie charts |
+| Year 6 | `#/p6` | 31 | 279 | clever calculation, recurring decimals, defined operations, inequalities, powers, negative numbers, circles, cylinders and cones, arrangements, clock hands, work problems, equations, biggest and smallest, completing pie charts, likelihood |
 
 Each year ends with a Challenge Zone, and has Maths Stories and Maths in Life pages along the way.
 

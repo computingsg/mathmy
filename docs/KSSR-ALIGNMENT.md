@@ -19,8 +19,8 @@ The site came from a Singapore maths-thinking course, so it is a **problem-solvi
 | Year 2 | 33 | 7 | 10 | 16 | 0 |
 | Year 3 | 34 | 2 | 14 | 18 | 0 |
 | Year 4 | 38 | 6 | 13 | 17 | 2 |
-| Year 5 | 34 | 3 | 7 | 23 | 1 |
-| Year 6 | 29 | 0 | 4 | 11 | 14 |
+| Year 5 | 37 | 5 | 8 | 23 | 1 |
+| Year 6 | 31 | 2 | 4 | 11 | 14 |
 
 ## Mismatches and gaps worth knowing
 
@@ -37,8 +37,8 @@ The site came from a Singapore maths-thinking course, so it is a **problem-solvi
 **KSSR content this site does not cover (use the textbook for these):**
 
 - Money as a topic: financial management, saving and spending, foreign currency, payment instruments, credit and debt, investment, profit and loss, discount and interest. Year 1 has one page (p1t29) and Year 4 has three (t29 to t31: budgets and records, smart spending and ways to pay, foreign currency); for Years 2, 3, 5 and 6, RM appears in many word problems, but these financial-literacy standards are not practised directly.
-- Data handling outside Year 1 (p1t33: tally marks and pictographs) and Year 4 (t27 and t28: pictographs, bar charts and misleading graphs): pie charts, mode, median, mean and range (only a little "average" work in Year 4).
-- Likelihood in Year 6 itself (t32 is an early look in Year 4), coordinates as a topic (touched in Year 4 Maths Story S3), ratio and proportion as a topic, time zones.
+- Data handling in Years 2 and 3. Year 1 has p1t33 (tally marks and pictographs), Year 4 has t27 and t28 (pictographs, bar charts, misleading graphs), Year 5 has p5t27 to p5t29 (mode, median, mean, range, reading pie charts) and Year 6 has p6t22 (completing pie charts).
+- Coordinates as a topic (touched in Year 4 Maths Story S3), ratio and proportion as a topic, time zones.
 - Measurement conversions as routine practice (length, mass, volume of liquid) beyond what the puzzles need.
 
 **Kurikulum Persekolahan 2027 (Year 1 from January 2027):** Year 1 narrows to numbers to 100 with number bonds, addition and subtraction within 30, money (RM1/RM5/RM10 notes and 5 to 50 sen coins, with saving), 2D shapes only, time in whole hours and the calendar, length (non-standard units and cm) and pictographs. Repeated addition, 3D shapes, mass and volume of liquid leave Year 1. Pages p1t26 to p1t33 follow it closely. Many of our other Year 1 pages go beyond that: sums past 30, three-digit numbers, 3D solids, mass. Treat those pages as enrichment for pupils on KP2027. Years 2 to 6 stay on KSSR in 2027.
@@ -295,6 +295,9 @@ The Year 1 list marks each page **KP2027** (most of the page is in the new Year 
 | p5t26 | Planning for the Worst Case | Enrichment (KBAT): worst-case (extreme case) reasoning | Enrichment | Not a KSSR topic; uses only whole-number operations and division with remainder (Years 2 to 5). |
 | p5S4 | Maths Story: The Pigeonhole Principle at Recess | Enrichment (KBAT): pigeonhole principle; uses KSSR Years 2 to 4 division with remainder | Enrichment | The pigeonhole principle is not in primary (or lower secondary) KSSR/KSSM. Q h uses a square's diagonal (about 1.42 cm), beyond primary. |
 | p5CZ | Mixed Challenge Problems | Mixed review: KSSR Year 5 Whole Numbers (patterns, prime numbers, factors) plus Enrichment (KBAT) topics of this level | Partly | Factors and prime numbers are core Year 5 work; Fibonacci staircases, remainders of powers (2^50 ÷ 7), ring colouring and route counting are enrichment beyond KSSR. |
+| p5t27 | Mode, Median, Mean and Range | KSSR Year 5 Data Handling (mode, median, mean, range of ungrouped data) | Core | q.h and q.i KBAT. |
+| p5t28 | Which Average Tells the Truth? | Builds on KSSR Year 5 Data Handling | Partly | Choosing the average that describes a group best is KBAT, close to PISA. |
+| p5t29 | Reading Pie Charts | KSSR Year 5 Data Handling (interpret pie charts) | Core | q.h and q.i KBAT; figures made up for practice. |
 
 ## Year 6 (Tahun 6)
 
@@ -329,3 +332,5 @@ The Year 1 list marks each page **KP2027** (most of the page is in the new Year 
 | p6L4 | Measuring Volume with Water | Year 5–6 Measurement and Geometry (volume of cubes and cuboids, volume of liquid, 1 mL = 1 cm³) | Partly | Rise-in-level questions fit Year 6. Question (g) needs the area of a circle (KSSM Form 2); the "taller object" case needs a Form 1 equation (Enrichment). |
 | p6t21 | Biggest and Smallest | Enrichment (KBAT); uses KSSR Year 4–6 perimeter and area, volume of cuboids, factors, average (Year 5–6 Data Handling: purata) | Enrichment | Optimisation ("close numbers", AM–GM idea) and worst-case (kes terburuk / pigeonhole-style) question e are not in KSSR. |
 | p6CZ | Mixed Challenge Problems | Enrichment (KBAT); q i uses KSSR Year 6 Percentages / Money (discount) | Enrichment | Recursion (q a–c), round-table arrangements (f), work rate (g), clock-hand angles (h) and algebraic simplification (d) are not in primary KSSR. Circumference of a semicircle (e) is KSSM Form 2; KSSR Year 6 only names the parts of a circle. |
+| p6t22 | Completing Pie Charts | KSSR Year 6 Data Handling (complete pie charts with 45°, 90° and 180° angles, interpret data) | Core | q.h (60°) and q.i (135°) go beyond the three angles: KBAT. |
+| p6t23 | How Likely, and Why? | KSSR Year 6 Likelihood (impossible to certain, with a reason) | Core | q.h and q.i KBAT. |

@@ -4,6 +4,7 @@
 export const PARTS = [
   { id: 'A', title: 'Maths Abilities', blurb: 'Stretch your number sense, calculation power, spatial sense, logical thinking and modelling skills.', color: '#0f9d94' },
   { id: 'B', title: 'Maths Methods', blurb: 'Sharpen your methods: name the unknown, write equations and think about the extremes.', color: '#ff6b5b' },
+  { id: 'C', title: 'Everyday Maths', blurb: 'Complete pie charts and say how likely something is, with a good reason.', color: '#7b61ff' },
 ];
 export const UNITS = [
   { id: 1, part: 'A', title: 'Number Sense', icon: 'number', color: '#0f9d94',
@@ -58,4 +59,9 @@ export const UNITS = [
     topics: [{ id: 'p6t21', n: 21, title: 'Biggest and Smallest' }] },
   { id: 9, part: 'B', title: 'Challenge Zone', icon: 'star', color: '#7b61ff',
     topics: [{ id: 'p6CZ', n: '★', title: 'Mixed Challenge Problems', feature: true }] },
+  { id: 10, part: 'C', title: 'Data and Chance', icon: 'bar', color: '#4aa8ff',
+    topics: [
+      { id: 'p6t22', n: 22, title: 'Completing Pie Charts' },
+      { id: 'p6t23', n: 23, title: 'How Likely, and Why?' },
+    ] },
 ];
