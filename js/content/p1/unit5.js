@@ -232,7 +232,7 @@ const t14 = {
   img: { src: 'img/p1/t14-banner.webp', alt: 'Children in the art room print rings, squares and stars on a long sheet of paper with paint, tins and blocks.' },
   explore: {
     setup: 'In art class, Aisyah dips the ends of different blocks into paint and stamps them on paper. The cube makes one shape, the Milo tin another, and the cuboid another. What shapes appear?',
-    img: { src: 'img/p1/t14-explore.webp', alt: 'Aisyah presses a tin into paint to print rings on paper, with wooden stamping blocks and paint trays beside her.' },
+    img: { src: 'img/p1/t14-explore.webp', alt: 'Aisyah presses a tin onto paper to print circles in paint, with wooden stamping blocks and paint trays beside her.' },
     art: () => flats(['square', 'circle', 'rectangle', 'triangle'], { label: 'A square, a circle, a rectangle and a triangle' }),
     steps: [
       { who: 'aisyah', mood: 'think', text: 'The cube stamps a shape with 4 equal sides: a <b>square</b>.' },
