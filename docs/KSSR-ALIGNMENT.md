@@ -18,7 +18,7 @@ The site came from a Singapore maths-thinking course, so it is a **problem-solvi
 | Year 1 | 40 | 17 | 13 | 10 | 0 |
 | Year 2 | 33 | 7 | 10 | 16 | 0 |
 | Year 3 | 34 | 2 | 14 | 18 | 0 |
-| Year 4 | 32 | 2 | 11 | 17 | 2 |
+| Year 4 | 38 | 6 | 13 | 17 | 2 |
 | Year 5 | 34 | 3 | 7 | 23 | 1 |
 | Year 6 | 29 | 0 | 4 | 11 | 14 |
 
@@ -36,9 +36,9 @@ The site came from a Singapore maths-thinking course, so it is a **problem-solvi
 
 **KSSR content this site does not cover (use the textbook for these):**
 
-- Money as a topic: financial management, saving and spending, foreign currency, payment instruments, credit and debt, investment, profit and loss, discount and interest. Year 1 has one page (p1t29); for Years 2 to 6, RM appears in many word problems, but these financial-literacy standards are not practised directly.
-- Data handling after Year 1 (p1t33 covers tally marks and pictographs): pictographs, bar charts, pie charts, mode, median, mean and range (only a little "average" work in Year 4).
-- Likelihood (Year 6), coordinates as a topic (touched in Year 4 Maths Story S3), ratio and proportion as a topic, time zones.
+- Money as a topic: financial management, saving and spending, foreign currency, payment instruments, credit and debt, investment, profit and loss, discount and interest. Year 1 has one page (p1t29) and Year 4 has three (t29 to t31: budgets and records, smart spending and ways to pay, foreign currency); for Years 2, 3, 5 and 6, RM appears in many word problems, but these financial-literacy standards are not practised directly.
+- Data handling outside Year 1 (p1t33: tally marks and pictographs) and Year 4 (t27 and t28: pictographs, bar charts and misleading graphs): pie charts, mode, median, mean and range (only a little "average" work in Year 4).
+- Likelihood in Year 6 itself (t32 is an early look in Year 4), coordinates as a topic (touched in Year 4 Maths Story S3), ratio and proportion as a topic, time zones.
 - Measurement conversions as routine practice (length, mass, volume of liquid) beyond what the puzzles need.
 
 **Kurikulum Persekolahan 2027 (Year 1 from January 2027):** Year 1 narrows to numbers to 100 with number bonds, addition and subtraction within 30, money (RM1/RM5/RM10 notes and 5 to 50 sen coins, with saving), 2D shapes only, time in whole hours and the calendar, length (non-standard units and cm) and pictographs. Repeated addition, 3D shapes, mass and volume of liquid leave Year 1. Pages p1t26 to p1t33 follow it closely. Many of our other Year 1 pages go beyond that: sums past 30, three-digit numbers, 3D solids, mass. Treat those pages as enrichment for pupils on KP2027. Years 2 to 6 stay on KSSR in 2027.
@@ -250,6 +250,12 @@ The Year 1 list marks each page **KP2027** (most of the page is in the new Year 
 | t25 | Two and Three Overlapping Groups | Enrichment (KBAT); uses KSSR Year 4 Whole Numbers and Operations, and Year 4 Space (area of squares and rectangles) | Enrichment | Sets and Venn diagrams are taught in Form 1 (KSSM), not in primary KSSR. Two-group questions (a, b) suit any Year 4 pupil; three-group inclusion–exclusion is olympiad style. Question f uses multiples (Year 4 to 5); question i uses the supposition strategy (membuat andaian). |
 | t26 | The Pigeonhole Principle | Enrichment (KBAT); uses KSSR Year 4 Whole Numbers and Operations (division with remainder) | Enrichment | The pigeonhole principle (prinsip sarang merpati) and worst-case reasoning are not in primary KSSR (LOCALISE §5 lists it as beyond primary). Division with remainder is taught from Year 2 to Year 4. Question i (iii) also uses simple counting of arrangements (3 × 2). Question f uses old RM2 notes, which are no longer issued. |
 | CZ | Mixed Challenge Problems | Enrichment (KBAT); revision of Units 2 to 12 using KSSR Polya problem-solving steps (memahami masalah, merancang strategi, melaksanakan strategi, menyemak semula) | Enrichment | Individual skills span KSSR Year 4 (mixed operations, money, multiplication) to Year 5 to 6 (average/purata in Year 5; angles in 2D shapes Year 5 to 6). Venn diagrams (Form 1), pigeonhole and permutations are beyond primary KSSR. The explore story is set on a Year 5 trip to the Ambang Merdeka concert. |
+| t27 | Pictographs and Bar Charts | KSSR Year 4 Data Handling (8.1, 8.2) | Core | Build and read pictographs and bar charts; q.h and q.i KBAT. |
+| t28 | Don't Be Tricked by a Graph | KSSR Year 4 Data Handling (8.1, 8.2); judging graphs is Enrichment (KBAT) | Partly | Scales that do not start at 0, different keys and unfair surveys are not listed in KSSR Year 4; close to PISA. |
+| t29 | My Money Plan | KSSR Year 4 Money (3.3, 3.4) | Core | Budget, savings and spending record, needs before wants; q.h and q.i KBAT. |
+| t30 | Smart Spending | KSSR Year 4 Money (3.1, 3.4, 3.6, 3.7) | Core | Unit price, payment instruments, 5 sen cash rounding; q.h and q.i KBAT. |
+| t31 | Money Around the World | KSSR Year 4 Money (3.5) | Core | Rates are rounded practice rates, not real ones; q.h and q.i KBAT. |
+| t32 | Impossible, Likely or Certain? | KSSR Year 6 Likelihood | Partly | Taught in Year 6; needs only counting and halves, so offered early. |
 
 ## Year 5 (Tahun 5)
 

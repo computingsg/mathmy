@@ -394,3 +394,5 @@ input.blank.wide{width:12em}
 /* a picture as an answer choice */
 .opt svg{display:block;width:110px;height:auto}
 .tbl.picto tr:last-child td{letter-spacing:0;text-align:center;background:var(--bg);font-size:15px}
+/* half a counter in a pictograph */
+.half{display:inline-block;width:.6em;height:1.2em;border-radius:1.2em 0 0 1.2em;background:#f7921e;vertical-align:-.25em}

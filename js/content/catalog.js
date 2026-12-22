@@ -3,6 +3,7 @@
 export const PARTS = [
   { id: 'A', title: 'Maths Abilities', blurb: 'Build number sense, calculation power, spatial sense, logical thinking and modelling.', color: '#0f9d94' },
   { id: 'B', title: 'Maths Methods', blurb: 'Learn powerful problem-solving strategies (KBAT) for tricky word problems.', color: '#ff6b5b' },
+  { id: 'C', title: 'Everyday Maths', blurb: 'Read charts, plan your money, spend wisely, exchange ringgit and think about chance.', color: '#7b61ff' },
 ];
 export const UNITS = [
   { id: 1, part: 'A', title: 'Number Sense', icon: 'number', color: '#0f9d94',
@@ -64,4 +65,17 @@ export const UNITS = [
     topics: [{ id: 't26', n: 26, title: 'The Pigeonhole Principle' }] },
   { id: 13, part: 'B', title: 'Challenge Zone', icon: 'star', color: '#7b61ff',
     topics: [{ id: 'CZ', n: '★', title: 'Mixed Challenge Problems', feature: true }] },
+  { id: 14, part: 'C', title: 'Reading Data', icon: 'bar', color: '#4aa8ff',
+    topics: [
+      { id: 't27', n: 27, title: 'Pictographs and Bar Charts' },
+      { id: 't28', n: 28, title: 'Don\'t Be Tricked by a Graph' },
+    ] },
+  { id: 15, part: 'C', title: 'Smart Money', icon: 'calc', color: '#3dbb6b',
+    topics: [
+      { id: 't29', n: 29, title: 'My Money Plan' },
+      { id: 't30', n: 30, title: 'Smart Spending' },
+      { id: 't31', n: 31, title: 'Money Around the World' },
+    ] },
+  { id: 16, part: 'C', title: 'What Are the Chances?', icon: 'logic', color: '#ff6b5b',
+    topics: [{ id: 't32', n: 32, title: 'Impossible, Likely or Certain?' }] },
 ];
