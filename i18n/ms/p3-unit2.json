@@ -6,7 +6,7 @@
  "p3t03|skills.2": "Memilih unit yang sesuai",
  "p3t03|img.alt": "Murid-murid menutup lantai bilik darjah dengan kepingan tikar span berwarna segi empat sama dan menyemat kertas nota segi empat sama pada papan kenyataan",
  "p3t03|explore.setup": "Aisyah menutup papan kenyataan di bilik darjahnya dengan pelekat segi empat sama. Setiap pelekat berukuran <b>1 cm kali 1 cm</b>. Satu baris memuatkan <b>8</b> keping pelekat, dan ada <b>5</b> baris. Berapakah luas bahagian yang ditutupnya?",
- "p3t03|explore.img.alt": "Aisyah menampal pelekat kecil segi empat sama berwarna kuning dalam baris-baris pada papan kenyataan untuk memenuhi sebuah segi empat tepat",
+ "p3t03|explore.img.alt": "Aisyah menunjuk papan kenyataan yang ditampal pelekat kecil segi empat sama berwarna kuning dalam baris-baris kemas sehingga membentuk segi empat tepat",
  "p3t03|explore.steps.0.text": "Perlukah saya mengira setiap pelekat satu demi satu?",
  "p3t03|explore.steps.1.text": "Boleh, tetapi ada cara yang lebih cepat. 5 baris yang setiap satunya ada 8 keping pelekat: 5 × 8 = <b>40</b> keping pelekat. Setiap pelekat meliputi 1 cm², jadi luasnya ialah <b>40 cm²</b>.",
  "p3t03|explore.steps.2.text": "Jadi untuk segi empat tepat, luas = panjang × lebar!",

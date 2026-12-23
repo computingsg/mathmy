@@ -48,7 +48,7 @@ const t03 = {
   img: { src: 'img/p3/t03-banner.webp', alt: 'Pupils covering a classroom floor with coloured foam mat squares and pinning square paper notes on a notice board' },
   explore: {
     setup: 'Aisyah covers a notice board in her classroom with square stickers. Each sticker is <b>1 cm by 1 cm</b>. One row holds <b>8</b> stickers, and there are <b>5</b> rows. What is the area of the part she covered?',
-    img: { src: 'img/p3/t03-explore.webp', alt: 'Aisyah sticking small yellow square stickers in rows on a notice board to fill a rectangle' },
+    img: { src: 'img/p3/t03-explore.webp', alt: 'Aisyah pointing at a notice board where small yellow square stickers in neat rows make a rectangle' },
     art: () => gridRect(8, 5, { label: 'A rectangle made of 8 by 5 square stickers, each 1 cm by 1 cm' }),
     steps: [
       { who: 'aisyah', mood: 'think', text: 'Should I count every sticker one by one?' },

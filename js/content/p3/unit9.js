@@ -41,7 +41,7 @@ const t23 = {
   img: { src: 'img/p3/t23-banner.webp', alt: 'Pupils pass balls to each other in a school sports hall while a PE teacher with a whistle and clipboard looks on' },
   explore: {
     setup: 'Wei Ming, Aisyah and Dayang pass a ball in PE. Nobody may keep the ball, so each pass goes to one of the other two. Wei Ming starts. In how many ways can the ball be back with <b>Wei Ming</b> after <b>4</b> passes?',
-    img: { src: 'img/p3/t23-explore.webp', alt: 'Wei Ming, Aisyah and Dayang stand in a triangle on a field passing a red ball, with dotted arrows showing the passes' },
+    img: { src: 'img/p3/t23-explore.webp', alt: 'Wei Ming, Aisyah and Dayang stand in a triangle on a field and throw a red ball to one another' },
     art: () => wayTable(['Wei Ming', 'Aisyah', 'Dayang'], [[1, 0, 0], [0, 1, 1], [2, 1, 1], [2, 3, 3], [6, 5, 5]], { label: 'Table of ways: before any pass Wei Ming 1; after pass 1: 0, 1, 1; pass 2: 2, 1, 1; pass 3: 2, 3, 3; pass 4: 6, 5, 5' }),
     steps: [
       { who: 'weiming', mood: 'think', text: 'Wei Ming to Aisyah to Dayang to… there are so many paths to list!' },

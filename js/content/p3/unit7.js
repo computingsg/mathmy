@@ -119,7 +119,7 @@ const t18 = {
   title: 'Sum, Difference and Times',
   intro: 'When one amount is a number of <b>times</b> another, draw the smaller amount as <b>1 unit</b> and the bigger one as that many units. If you know the <b>total</b>, divide by the number of units altogether. If you know the <b>difference</b>, divide by the difference in units.',
   skills: ['Smaller = 1 unit', 'Total ÷ units altogether', 'Difference ÷ units more'],
-  img: { src: 'img/p3/t18-banner.webp', alt: 'A recycling corner on the ground floor of a block of flats: an auntie holds up a hanging scale while children bring bags of cans and bundles of newspapers to the blue recycling bins' },
+  img: { src: 'img/p3/t18-banner.webp', alt: 'A recycling drive in the yard of a community hall: an auntie holds up a hanging scale while children bring cans, newspapers and a glass bottle, with blue recycling bins beside them' },
   explore: {
     setup: 'Aisyah and Wei Ming collect <b>96</b> cans for recycling altogether. Wei Ming collects <b>3 times</b> as many as Aisyah. How many cans does each of them collect?',
     img: { src: 'img/p3/t18-explore.webp', alt: 'Aisyah holds a small bag of cans and Wei Ming holds a much bigger bag of cans beside a blue recycling bin' },
@@ -238,7 +238,7 @@ const t20 = {
   title: 'Repeating Patterns',
   intro: 'In a pattern that <b>repeats</b>, find one <b>group</b> (one full repeat). Then divide by the size of the group: the <b>remainder</b> tells you where you are inside the next group.',
   skills: ['Find one repeat', 'Divide and look at the remainder', 'Remainder 0 means the end of a group'],
-  img: { src: 'img/p3/t20-banner.webp', alt: 'Pupils in traditional dress make crafts for Malaysia Day: bead strings, paper flowers and paper chains on a table under bunting and lanterns' },
+  img: { src: 'img/p3/t20-banner.webp', alt: 'Pupils in traditional dress make crafts for Malaysia Day: bead strings and paper flowers on a table under bunting and lanterns' },
   explore: {
     img: { src: 'img/p3/t20-explore.webp', alt: 'Aisyah stringing red, yellow and blue beads while Dayang holds up a beaded collar' },
     setup: 'For Malaysia Day, Aisyah strings beads in the pattern <b>red, yellow, blue, red, yellow, blue, …</b> What colour is the <b>50th</b> bead?',

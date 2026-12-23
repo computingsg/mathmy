@@ -287,7 +287,7 @@ const t13 = {
   title: 'Number Tables and Calendars',
   intro: 'A calendar is a <b>number table</b>. Moving one box <b>right</b> adds 1; moving one box <b>down</b> adds 7, because a week has 7 days. Know one date and its day, and you can work out the whole month.',
   skills: ['Right is +1, down is +7', 'Count in weeks', 'Patterns in a box of dates'],
-  img: { src: 'img/p3/t13-banner.webp', alt: 'A mother lifting her son on a step stool to circle a date on a blank wall calendar in the kitchen, as his little sister watches' },
+  img: { src: 'img/p3/t13-banner.webp', alt: 'A mother steadying her son on a step stool as he circles a date on a blank wall calendar in the kitchen, as his little sister watches' },
   explore: {
     setup: 'Wei Ming says, "Tell me one date and its day, and I can make the whole month\'s calendar!" Dayang is counting down to Christmas, so she tests him with December: "The <b>5th</b> is a <b>Monday</b>, and the month has <b>31</b> days."',
     img: { src: 'img/p3/t13-explore.webp', alt: 'Wei Ming proudly holding up a hand-drawn calendar grid in a classroom while Dayang looks on, amazed' },

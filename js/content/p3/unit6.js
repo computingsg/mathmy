@@ -117,7 +117,7 @@ const t15 = {
   img: { src: 'img/p3/t15-banner.webp', alt: 'Sports Day on a school running track, with a boy in a yellow vest pulling ahead of a girl in blue on the bend while classmates cheer with house flags' },
   explore: {
     setup: 'Wei Ming leaves home for school, walking <b>60 m</b> each minute. <b>5 minutes</b> later, his sister sees his water bottle on the table. She cycles after him at <b>160 m</b> each minute. How long does she take to catch him?',
-    img: { src: 'img/p3/t15-explore.webp', alt: 'Wei Ming\'s sister cycling along a covered walkway between blocks of flats holding out his water bottle, as Wei Ming walks ahead with his school bag' },
+    img: { src: 'img/p3/t15-explore.webp', alt: 'Wei Ming\'s sister on her bicycle in a lane beside low houses, handing his water bottle to Wei Ming, who turns to her with his school bag on his back' },
     art: () => path({ ends: ['home', 'school'], walkers: [{ at: 0.04, dir: 1, text: 'sister 160 m/min', color: BLUE }, { at: 0.42, dir: 1, text: 'Wei Ming 60 m/min' }], spans: [{ from: 0, to: 0.4, text: '300 m head start' }], label: 'A path from home to school: Wei Ming is 300 m ahead walking at 60 m a minute, and his sister starts from home cycling at 160 m a minute' }),
     steps: [
       { who: 'weiming', mood: 'think', text: 'I had a 5-minute head start. How far ahead was I?' },
@@ -171,7 +171,7 @@ const t16 = {
   title: 'Overlapping Lengths',
   intro: 'When strips, ropes or sticks are joined with an <b>overlap</b>, the total length is less than all the pieces added up. In a straight line, the number of overlaps is <b>one less</b> than the number of pieces.',
   skills: ['Overlaps = pieces − 1', 'Total = all pieces − all overlaps', 'Rings are different'],
-  img: { src: 'img/p3/t16-banner.webp', alt: 'Pupils on a classroom floor gluing coloured paper strips end to end into a long banner, while their teacher measures it with a long ruler' },
+  img: { src: 'img/p3/t16-banner.webp', alt: 'Pupils on a classroom floor gluing coloured paper strips end to end into a long banner, while their teacher kneels beside them and helps' },
   explore: {
     setup: 'For the class banner, Arjun glues <b>6</b> paper strips in a line. Each strip is <b>50 cm</b> long, and each join overlaps by <b>5 cm</b>. How long is the banner?',
     art: () => strips([50, 50, 50, 50, 50, 50], 5, { unit: 1.4, text: '6 strips of 50 cm, overlapping 5 cm at each join', label: 'Six 50 cm strips in a line, each overlapping the next by 5 cm' }),
@@ -231,7 +231,7 @@ const L3 = {
   title: 'The Counting-Off Game',
   intro: 'Children sit in a ring and count off "1, 2, 1, 2, …" round and round. Whoever says <b>2</b> leaves the ring. The last one left wins. Where should you sit to win? Try small rings first and look for a pattern.',
   skills: ['Try small cases', 'Spot the pattern', 'Use the pattern for a big ring'],
-  img: { src: 'img/p3/l3-banner.webp', alt: 'Children sitting in a ring on a play mat at a birthday party in a flat, with balloons and a cake, as some children get up and leave the ring laughing' },
+  img: { src: 'img/p3/l3-banner.webp', alt: 'Children sitting in a ring on a play mat at a birthday party in a living room, with balloons and a cake, as some children get up and leave the ring laughing' },
   explore: {
     setup: 'At Dayang\'s birthday party, <b>10</b> children sit in a ring with name cards <b>1 to 10</b>. Starting from child 1, they count "1, 2, 1, 2, …" round and round. Everyone who says "2" leaves. Which card wins?',
     art: () => ring(10, { out: [2, 4, 6, 8, 10, 3, 7, 1, 9], win: 5, label: '10 children in a ring numbered 1 to 10. Children 1, 2, 3, 4, 6, 7, 8, 9 and 10 are crossed out and child 5 is the winner' }),

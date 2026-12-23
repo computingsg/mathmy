@@ -116,7 +116,7 @@ const t02 = {
   title: 'Fractions: Meet and Compare',
   intro: 'A fraction is part of a whole cut into <b>equal</b> parts. ' + F(3, 5) + ' means 3 of 5 equal parts. To compare fractions, check whether they have the <b>same bottom</b> (denominator) or the <b>same top</b> (numerator).',
   skills: ['Equal parts', 'Same denominator', 'Same numerator'],
-  img: { src: 'img/p3/t02-banner.webp', alt: 'Dayang and her mum in their flat kitchen with a green pandan chiffon cake and a tray of layered kuih lapis cut into squares' },
+  img: { src: 'img/p3/t02-banner.webp', alt: 'Dayang and her mum in their kitchen with a green pandan chiffon cake and a tray of layered kuih lapis cut into squares' },
   explore: {
     setup: 'Dayang\'s mum bakes two same-sized pandan cakes for their neighbour Mrs Pillai\'s Deepavali open house. One is cut into <b>6</b> equal slices and the other into <b>8</b> equal slices. Dayang can take <b>one slice</b> from either cake. Which slice is bigger: ' + F(1, 6) + ' or ' + F(1, 8) + '?',
     img: { src: 'img/p3/t02-explore.webp', alt: 'Dayang watching her mum cut two same-sized pandan cakes on cake stands, one into fewer, bigger slices and one into more, smaller slices' },
