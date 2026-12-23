@@ -11,7 +11,7 @@ const t29 = {
   img: { src: 'img/p4/t29-banner.webp', alt: 'A family sits around a kitchen table with a coin tin, a notebook and a pot of tea.' },
   explore: {
     setup: 'Wei Ming wants a badminton racket that costs <b>RM60</b>. He gets <b>RM25</b> pocket money every week and spends <b>RM15</b> on food at school. How many weeks must he save?',
-    img: { src: 'img/p4/t29-explore.webp', alt: 'Wei Ming drops a coin into a clay tabung, with a badminton shuttlecock on the table beside him.' },
+    img: { src: 'img/p4/t29-explore.webp', alt: 'Wei Ming drops a coin into a hen-shaped clay tabung, with a badminton shuttlecock on the table beside him.' },
     steps: [
       { who: 'weiming', mood: 'think', text: 'RM60 is so much. I will never have it!' },
       { who: 'leo', mood: 'teach', text: `Make a plan. Write what comes <b>in</b> and what goes <b>out</b> each week. What is left is your <b>saving</b>.${grid(['Each week', 'RM'], ['money in', 25], ['money out', 15], ['saving', 10])}` },

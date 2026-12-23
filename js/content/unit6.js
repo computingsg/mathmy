@@ -204,7 +204,7 @@ const t16 = {
   art: t16art,
   explore: {
     setup: 'After a recycling drive on the ground floor of their block of flats, four friends count the drink cans each of them collected: Aisyah <b>12</b>, Arjun <b>7</b>, Dayang <b>9</b> and Mei Ling <b>8</b>.',
-    img: { src: 'img/p4/t16-explore.webp', alt: 'Aisyah, Arjun, Dayang and Mei Ling holding bags of cans beside a recycling bin on the ground floor of a block of flats' },
+    img: { src: 'img/p4/t16-explore.webp', alt: 'Aisyah, Arjun, Dayang and Mei Ling beside a recycling bin outside a wooden house, one of them holding bags of cans' },
     svgArt: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#eef3f8"/>
       <path d="M20 0 h300 q20 0 20 20 v24 h-340 v-24 q0 -20 20 -20z" fill="#cdd6e3"/>
       <rect x="70" y="10" width="200" height="28" rx="8" fill="${LEAF}" ${S} stroke-width="2.5"/><text x="170" y="30" text-anchor="middle" ${HEAD} font-size="16" fill="#fff">RECYCLING DRIVE</text>

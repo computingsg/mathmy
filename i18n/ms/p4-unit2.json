@@ -6,7 +6,7 @@
  "t05|skills.2": "Deria nombor",
  "t05|img.alt": "Murid-murid berbaju-T rumah sukan bersorak di tempat duduk penonton tepi trek larian pada hari Sukan Tahunan",
  "t05|explore.setup": "Untuk Sukan Tahunan, sekolah menempah baju-T rumah sukan untuk murid Tahun 4. Setiap helai baju-T berharga <b>RM15</b>. Wei Ming membantu Cikgu Kavitha menyemak bil, tetapi tiada sesiapa yang mempunyai kalkulator!",
- "t05|explore.img.alt": "Wei Ming membantu Cikgu Kavitha menyusun timbunan baju-T rumah sukan yang baharu di pejabat sekolah",
+ "t05|explore.img.alt": "Wei Ming membantu Cikgu Kavitha menyusun timbunan baju-T rumah sukan yang baharu",
  "t05|explore.steps.0.text": "Bil pertama adalah untuk <b>104</b> helai baju-T pada harga RM15 sehelai… 15 × 104. Nampak susah untuk dikira secara mental!",
  "t05|explore.steps.1.text": "Pecahkan 104 kepada bahagian yang mesra: <b>104 = 100 + 4</b>. Bayar untuk 100 helai baju, kemudian bayar untuk 4 helai lagi, dan tambahkan.",
  "t05|explore.steps.2.text": "Jadi jumlah bilnya ialah <b>RM1560</b>. Kita pecahkan <b>104</b>, tetapi <b>15</b> mesti mendarab <b>kedua-dua</b> bahagian.",

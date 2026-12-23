@@ -28,7 +28,7 @@ const t01 = {
   title: 'Decimals That Stop and Decimals That Go On',
   intro: 'Some divisions finish neatly. Others go on and on forever! Learn to spot the difference and write never-ending decimals the smart way.',
   skills: ['Division', 'Decimals', 'Patterns'],
-  img: { src: 'img/p4/t01-banner.webp', alt: 'A mother in the kitchen of her flat pouring pink sirap bandung into a row of equal glasses while her children watch' },
+  img: { src: 'img/p4/t01-banner.webp', alt: 'A mother at a table pouring pink sirap bandung into a row of equal glasses while her children watch' },
   art: () => svg('0 0 360 210', `
     <rect width="360" height="210" rx="20" fill="#fff0f5"/>
     ${A.bottle(24, 50, { label: '1 L' })}
@@ -343,7 +343,7 @@ const L1 = {
   art: L1art,
   explore: {
     setup: 'After a kuih-making class at the community hall, Wei Ming, Aisyah and Arjun have made <b>12 onde-onde</b>, <b>12 pieces of kuih lapis</b> and <b>12 pineapple tarts</b>. They will share them equally among their <b>3 families</b>. It has just rained (it is the monsoon season), and the path home is slippery!',
-    img: { src: 'img/p4/l1-explore.webp', alt: 'Wei Ming, Aisyah and Arjun carrying boxes of kuih along a wet path between apartment blocks after rain' },
+    img: { src: 'img/p4/l1-explore.webp', alt: 'Wei Ming, Aisyah and Arjun carrying boxes of kuih along a wet path between low houses after rain' },
     svgArt: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#e2f3ff"/>
       ${A.cloud(30, 20, .9)}${A.cloud(220, 34, .7)}
       <path d="M0 200 q170 -30 340 0 v100 h-340z" fill="#9edcaa"/><path d="M60 300 q60 -80 140 -100 q60 -10 140 -4 v104z" fill="#e9d8b8"/>

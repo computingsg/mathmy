@@ -181,7 +181,7 @@ const t22 = {
   title: 'Trying Out Specific Numbers',
   intro: 'Some problems never tell you the total: "a tank", "a batch", "her money". The trick? <b>Suppose</b> a friendly number for it, and the problem becomes easy!',
   skills: ['Supposition', 'Common multiples', 'Rates'],
-  img: { src: 'img/p4/t22-banner.webp', alt: 'Neighbours sitting on mats in the balai raya, folding paper stars for Hari Merdeka' },
+  img: { src: 'img/p4/t22-banner.webp', alt: 'Neighbours sitting on mats beside the balai raya, folding paper stars for Hari Merdeka' },
   art: () => svg('0 0 360 220', `<rect width="360" height="220" rx="20" fill="#e9f7ff"/>
     <rect x="14" y="34" width="132" height="12" rx="5" fill="#b9c3d6" ${S} stroke-width="2.4"/><rect x="128" y="34" width="14" height="30" rx="4" fill="#b9c3d6" ${S} stroke-width="2.4"/>
     <rect x="216" y="34" width="54" height="12" rx="5" fill="#b9c3d6" ${S} stroke-width="2.4"/><rect x="216" y="34" width="14" height="30" rx="4" fill="#b9c3d6" ${S} stroke-width="2.4"/>
@@ -196,7 +196,7 @@ const t22 = {
       <text x="312" y="120" text-anchor="middle" ${HF} font-size="16" fill="#7b61ff">Suppose</text><text x="312" y="140" text-anchor="middle" ${HF} font-size="16" fill="#7b61ff">it holds</text><text x="312" y="162" text-anchor="middle" ${HF} font-size="20" fill="#d6453a">12 L!</text></g>`, 'Two taps filling a tank of unknown size, with a note saying suppose it holds 12 litres'),
   explore: {
     setup: 'For Hari Merdeka, the residents\' association needs a batch of paper stars to decorate the balai raya (village hall). <b>Aisyah</b> can fold the whole batch by herself in <b>3 hours</b>. <b>Arjun</b> needs <b>6 hours</b>. Nobody has said how many stars are in the batch!',
-    img: { src: 'img/p4/t22-explore.webp', alt: 'Aisyah and Arjun folding red and white paper stars on a mat in the balai raya' },
+    img: { src: 'img/p4/t22-explore.webp', alt: 'Aisyah and Arjun folding red and white paper stars on a mat outside the balai raya' },
     svgArt: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#eef4fb"/>
       <rect x="0" y="0" width="340" height="40" rx="20" fill="#d9e3f2"/>
       <rect x="18" y="40" width="26" height="250" fill="#f3e3c8" ${S} stroke-width="2.4"/><rect x="296" y="40" width="26" height="250" fill="#f3e3c8" ${S} stroke-width="2.4"/>

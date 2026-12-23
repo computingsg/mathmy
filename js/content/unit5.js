@@ -284,7 +284,7 @@ const t14 = {
     ${boat(286, 192, { kind: 'kayak', dir: -1, color: '#ffc94a', s: .8 })}
     ${tx(286, 214, 'against it: slower', { size: 12, fill: '#b8372d' })}`, '#dff3ff'), 'A river cruise boat going downstream past shophouses and a kayak going upstream'),
   explore: {
-    img: { src: 'img/p4/t14-explore.webp', alt: 'Wei Ming paddling a green canoe down a rainforest river, with camp tents on the bank and a hornbill overhead' },
+    img: { src: 'img/p4/t14-explore.webp', alt: 'Wei Ming paddling a green canoe down a rainforest river, with a tent on the bank and a colourful bird overhead' },
     setup: 'The school canoeing club (a co-curricular activity) is at a river camp in Pahang. In still water (like a calm lake), Wei Ming can paddle at <b>6 km/h</b>. But this river flows at a steady <b>2 km/h</b>. The checkpoint is <b>8 km</b> downstream.',
     art: () => svg('0 0 340 300', panel(340, 300, `
       ${A.cloud(20, 10, .6)}${A.cloud(130, 24, .45)}

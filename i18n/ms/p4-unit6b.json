@@ -6,7 +6,7 @@
  "t18|skills.2": "Model bar",
  "t18|img.alt": "Murid-murid beratur di gerai makanan ringan kantin sekolah yang menjual karipap dan susu soya",
  "t18|explore.setup": "Hujan turun semasa waktu rehat dan senarai harga di gerai makanan ringan kantin menjadi kabur! Empat orang sahabat masih menyimpan resit mereka. Bolehkah mereka mencari harga <b>sebiji karipap</b> dan <b>sekotak susu soya</b>?",
- "t18|explore.img.alt": "Aisyah dan Wei Ming membandingkan resit di meja kantin pada hari hujan",
+ "t18|explore.img.alt": "Aisyah dan Wei Ming membandingkan resit di meja kantin",
  "t18|explore.steps.0.text": "Resit saya tertulis <b>2 biji karipap dan 1 kotak susu soya: RM3.70</b>. Resit Arjun pula <b>2 biji karipap dan 3 kotak susu soya: RM5.50</b>. Mari kita susun satu di bawah yang lain.",
  "t18|explore.steps.1.text": "Bahagian hijau adalah sama. Saya cuma membeli <b>2 kotak susu soya lagi</b>, dan membayar <b>RM1.80 lebih</b>. Jadi susu soya tambahan itu mesti berharga sama dengan wang tambahan itu!",
  "t18|explore.steps.2.text": "Itulah <b>memadankan kuantiti</b>: beza dalam <b>kuantiti</b> sepadan dengan beza dalam <b>wang</b>. 2 kotak susu soya berharga RM1.80, jadi 1 kotak susu soya berharga RM1.80 ÷ 2 = <b>RM0.90</b>. Kemudian 2 biji karipap berharga RM3.70 − RM0.90 = RM2.80, jadi sebiji karipap berharga <b>RM1.40</b>.",

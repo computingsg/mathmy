@@ -6,7 +6,7 @@
  "t29|skills.2": "Dahulukan keperluan daripada kehendak",
  "t29|img.alt": "Sebuah keluarga duduk di meja dapur dengan tin syiling, buku nota dan seteko teh.",
  "t29|explore.setup": "Wei Ming mahu membeli raket badminton yang berharga <b>RM60</b>. Dia mendapat wang saku <b>RM25</b> setiap minggu dan membelanjakan <b>RM15</b> untuk makanan di sekolah. Berapa minggukah dia perlu menyimpan?",
- "t29|explore.img.alt": "Wei Ming memasukkan sekeping syiling ke dalam tabung tanah liat, dengan bulu tangkis di atas meja di sebelahnya.",
+ "t29|explore.img.alt": "Wei Ming memasukkan sekeping syiling ke dalam tabung tanah liat berbentuk ayam, dengan bulu tangkis di atas meja di sebelahnya.",
  "t29|explore.steps.0.text": "RM60 banyak sungguh. Saya tidak akan dapat membelinya!",
  "t29|explore.steps.1.text": "Buat pelan. Tulis wang yang <b>masuk</b> dan wang yang <b>keluar</b> setiap minggu. Bakinya ialah <b>simpanan</b> kamu.<table class=\"tbl\"><thead><tr><th>Setiap minggu</th><th>RM</th></tr></thead><tbody><tr><td>wang masuk</td><td>25</td></tr><tr><td>wang keluar</td><td>15</td></tr><tr><td>simpanan</td><td>10</td></tr></tbody></table>",
  "t29|explore.steps.2.text": "Saya boleh menyimpan RM10 seminggu. 60 ÷ 10 = <b>6 minggu</b>. Tidaklah lama sangat!",

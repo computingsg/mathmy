@@ -97,7 +97,7 @@ const t05 = {
   art: t05art,
   explore: {
     setup: 'For Sports Day (Sukan Tahunan), the school orders sports-house T-shirts for the Year 4 pupils. Each T-shirt costs <b>RM15</b>. Wei Ming is helping Cikgu Kavitha check the bills, but nobody has a calculator!',
-    img: { src: 'img/p4/t05-explore.webp', alt: 'Wei Ming helping Cikgu Kavitha sort piles of new sports-house T-shirts in the school office' },
+    img: { src: 'img/p4/t05-explore.webp', alt: 'Wei Ming helping Cikgu Kavitha sort piles of new sports-house T-shirts' },
     art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#fff6e4"/>
       <path d="M0 0 h340 v52 h-340z" fill="#ffe0a3"/><path d="M14 52 h312" stroke="#ff6b5b" stroke-width="8" stroke-dasharray="22 12"/>
       <text x="170" y="36" text-anchor="middle" ${HEAD} font-size="22" fill="${INK}">SPORTS DAY</text>

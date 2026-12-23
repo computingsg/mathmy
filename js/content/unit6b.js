@@ -78,7 +78,7 @@ const t18 = {
     ${tx(180, 204, '3 more pens cost RM3.60 more!', { size: 17, fill: '#d6453a', b: true })}`, '#fff8e6'), 'Two sets of pens and notebooks: 3 extra pens cost RM3.60 more'),
   explore: {
     setup: 'It rained during recess and the price list at the canteen snack stall got smudged! Four friends still have their receipts. Can they work out the price of <b>one curry puff</b> and <b>one packet of soya milk</b>?',
-    img: { src: 'img/p4/t18-explore.webp', alt: 'Aisyah and Wei Ming comparing receipts at a canteen table on a rainy day' },
+    img: { src: 'img/p4/t18-explore.webp', alt: 'Aisyah and Wei Ming comparing receipts at a canteen table' },
     art: () => svg('0 0 340 300', panel(340, 300, `
       <rect x="0" y="0" width="340" height="40" fill="${CORAL}"/>
       ${tx(170, 28, 'SNACKS &amp; DRINKS', { size: 19, fill: '#fff', b: true })}
