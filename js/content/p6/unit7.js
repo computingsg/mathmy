@@ -49,10 +49,10 @@ const t20 = {
   title: 'Fraction and Percentage Word Problems',
   intro: 'Working backwards through "spent a fraction, then a fraction of the rest" can be confusing. Instead, call the unknown amount <b>x</b>, write what the story says as an <b>equation</b>, and solve it going forwards.',
   skills: ['Let the unknown be x', 'Fraction of the remainder', 'Percentage change'],
-  img: { src: 'img/p6/t20-banner.webp', alt: 'Pupils browse tables of storybooks and stationery at a school book fair in the hall, with a parent volunteer at the cashier table.' },
+  img: { src: 'img/p6/t20-banner.webp', alt: 'Pupils sit around tables of storybooks and stationery at a school book fair, with a parent volunteer beside them.' },
   explore: {
     setup: 'At the school book fair, Aisyah spends ' + F(2, 5) + ' of her money on storybooks. Then she spends ' + F(1, 3) + ' of the <b>remaining</b> money on stationery. She has <b>RM24</b> left. How much money did she have at first?',
-    img: { src: 'img/p6/t20-explore.webp', alt: 'Aisyah, in a white tudung, holds some storybooks and takes money from her small purse as she looks at a tray of pens and notebooks.' },
+    img: { src: 'img/p6/t20-explore.webp', alt: 'Aisyah, in a white tudung, holds some storybooks beside a tray of pens and notebooks, with three friends around her.' },
     steps: [
       { who: 'aisyah', mood: 'think', text: 'Working backwards gets messy. Is there a straighter way?' },
       { who: 'leo', mood: 'teach', text: 'Let her money at first be <b>RMx</b>. Storybooks: ' + F(2, 5) + 'x. Remaining: ' + F(3, 5) + 'x. Stationery: ' + F(1, 3) + ' × ' + F(3, 5) + 'x = ' + F(1, 5) + 'x.',

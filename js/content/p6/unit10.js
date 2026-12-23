@@ -62,7 +62,7 @@ const t23 = {
   title: 'How Likely, and Why?',
   intro: 'It is easy to say "It will probably happen". A good thinker also says <b>why</b>. Count all the ways, count the ways you want, and compare them with a <b>half</b>. Then choose a word: <b>impossible, less likely, equally likely, more likely</b> or <b>certain</b>.',
   skills: ['Count all the ways', 'Give a good reason', 'Compare two events'],
-  img: { src: 'img/p6/t23-banner.webp', alt: 'Fishing boats rest on a beach in Terengganu as tall monsoon clouds gather over the sea.' },
+  img: { src: 'img/p6/t23-banner.webp', alt: 'Three fishermen hold a net beside painted boats in a seaside village in Terengganu.' },
   explore: {
     setup: 'Teacher puts the names of all <b>30</b> pupils of 6 Cempaka into a box: <b>20 girls</b> and <b>10 boys</b>. She will draw <b>one</b> name to ring the school bell. Dayang and Wei Ming guess who it will be.',
     img: { src: 'img/p6/t23-explore.webp', alt: 'A teacher draws a folded paper from a box while Dayang and Wei Ming watch.' },

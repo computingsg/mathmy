@@ -70,10 +70,10 @@ const t15 = {
   title: 'Clock Hands on the Move',
   intro: 'The two hands of a clock are like two runners on a round track. The minute hand is faster, so it keeps <b>catching up</b> with the hour hand. Use speed, distance and time to find exactly when the hands meet, form a right angle or make a straight line.',
   skills: ['Speeds of the hands', 'Catching up', 'Overlap, right angle, straight line'],
-  img: { src: 'img/p6/t15-banner.webp', alt: 'Pupils in football kits do drills with cones and balls on the school field while their coach blows a whistle; a big round clock hangs on the school building behind them.' },
+  img: { src: 'img/p6/t15-banner.webp', alt: 'Pupils in football kits do drills with cones and balls on a field while their coach blows a whistle; a round clock hangs on the wooden house behind them.' },
   explore: {
     setup: 'Arjun\'s football training starts at <b>3 o\'clock</b>. Coach says, "We stop for a drink when the two hands of the clock <b>first overlap</b>." At exactly what time is the drink break?',
-    img: { src: 'img/p6/t15-explore.webp', alt: 'Arjun and his football coach look up at the clock in the sports pavilion; the hour hand points to 3 and the minute hand points straight up.' },
+    img: { src: 'img/p6/t15-explore.webp', alt: 'Arjun and his football coach stand beside a big clock in the sports pavilion; the hour hand points to 3 and the minute hand points straight up.' },
     art: () => clock(3, 0, { shade: true, note: '90°' }),
     steps: [
       { who: 'arjun', mood: 'think', text: 'At 3 o\'clock the hands are 90° apart. The minute hand has to catch up 90°. But the hour hand keeps moving too!' },
@@ -144,7 +144,7 @@ const t16 = {
   art: () => workBar(Array.from({ length: 12 }, (_, i) => ({ f: 1 / 12, label: String(i + 1), color: i % 2 ? '#cdeffd' : '#ffd3cc' })), { top: 'whole mural = 1: together, 1/12 of it a day for 12 days', label: 'A bar for the whole mural split into 12 equal parts: working together, the two teams paint 1/12 of it each day' }),
   explore: {
     setup: 'For a gotong-royong day, two teams of volunteers paint a big mural on the wall of the community hall. <b>Working together</b>, they would finish in <b>12 days</b>. Instead, Team Blue paints alone for <b>8 days</b>, then Team Red takes over and finishes alone in <b>18 days</b>. How long would Team Red take on its own?',
-    img: { src: 'img/p6/t16-explore.webp', alt: 'Volunteers in blue T-shirts resting beside the finished left half of a mural while volunteers in red T-shirts start on the right half' },
+    img: { src: 'img/p6/t16-explore.webp', alt: 'Volunteers in blue T-shirts resting on the grass while volunteers in red T-shirts take over painting the wall' },
     steps: [
       { who: 'weiming', mood: 'think', text: 'We don\'t know either team\'s speed on its own. Where do we start?' },
       { who: 'leo', mood: 'teach', text: 'Call the whole mural <b>1</b>. Together they do 1/12 of it each day. Now split Red\'s 18 days into 8 + 10, and imagine Blue\'s 8 days and Red\'s first 8 days happened <b>at the same time</b>.',
@@ -277,7 +277,7 @@ const t18 = {
   title: 'Work Problems with Ratios',
   intro: 'Sometimes we know how much faster one worker is than another: a <b>ratio</b> of their rates. Then we can give each worker a number of <b>units of work per day</b>, and count the whole job in units, often without any fractions.',
   skills: ['Rates as units', 'Total units of work', 'Time ratio is the rate ratio turned round'],
-  img: { src: 'img/p6/t18-banner.webp', alt: 'A Hari Raya table set with pineapple tarts, kuih lapis, jars of cookies, a teapot and gift boxes, with ketupat decorations and pelita oil lamps around the room.' },
+  img: { src: 'img/p6/t18-banner.webp', alt: 'Four children at a Hari Raya table set with pineapple tarts, kuih lapis, jars of cookies, a teapot and a gift box, with ketupat decorations and pelita oil lamps around the room.' },
   explore: {
     setup: 'Aisyah and her older brother Hakim pack kuih tart boxes for Hari Raya orders. Hakim packs at a rate of <b>3 boxes</b> for every <b>2</b> that Aisyah packs. Aisyah packs alone for <b>2 hours</b>, then Hakim joins, and after <b>4 more hours</b> together, <b>half</b> the order is packed. How long would Hakim take to pack the whole order alone?',
     img: { src: 'img/p6/t18-explore.webp', alt: 'Aisyah, in a white tudung, and her older brother Hakim pack pineapple tarts from a big tray into small green boxes, with a stack of finished boxes beside them.' },

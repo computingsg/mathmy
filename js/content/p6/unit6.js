@@ -39,7 +39,7 @@ const t19 = {
   title: 'Give the Repeated Part a Name',
   intro: 'Some sums look scary because the numbers are huge or the same chunk keeps appearing. Give that chunk a <b>letter</b>, let the algebra tidy itself up, and the answer often falls out with almost no calculating.',
   skills: ['Spot the repeated part', 'Nearly equal numbers', 'Fractions inside fractions'],
-  img: { src: 'img/p6/t19-banner.webp', alt: 'Pupils in a classroom look at a whiteboard covered in long sums, with some groups of digits circled in colour; one boy holds a calculator.' },
+  img: { src: 'img/p6/t19-banner.webp', alt: 'Pupils in a classroom look at a whiteboard covered in columns of coloured dots, with some groups circled; one boy holds a calculator.' },
   explore: {
     setup: 'Wei Ming\'s calculator shows "Error" when he tries to compare<br><b>A</b> = 123 456 789 × 987 654 322 and <b>B</b> = 123 456 790 × 987 654 321.<br>Which is bigger, and by how much?',
     art: () => svg('0 0 340 200', `<rect x="8" y="8" width="324" height="184" rx="16" fill="#fff8e6" stroke="${INK}" stroke-width="2.5"/>`
@@ -108,7 +108,7 @@ const L3 = {
   title: 'One Big Pizza or Two Small Ones?',
   intro: 'A pizza deal says "one large or two medium, same price". Which gives more pizza? The answer depends on <b>area</b>, not diameter, and a letter for the diameter shows why doubling the size gives <b>four times</b> as much.',
   skills: ['Area of a circle', 'Scale and area', 'Best value'],
-  img: { src: 'img/p6/l3-banner.webp', alt: 'Families order at a pizza shop counter where pizzas of three different sizes are on display, with a brick pizza oven behind.' },
+  img: { src: 'img/p6/l3-banner.webp', alt: 'A mother and two children at a pizza shop counter where pizzas of three different sizes are on display, with a brick pizza oven behind.' },
   explore: {
     setup: 'For Dayang\'s class party, a pizza shop in Kuching offers a deal: <b>one 30 cm pizza</b> or <b>two 20 cm pizzas</b>, both for <b>RM24</b>. Which gives more pizza?',
     img: { src: 'img/p6/l3-explore.webp', alt: 'At a class party, Dayang looks thoughtfully at one big pizza and two smaller pizzas in their boxes while Arjun measures across a pizza with a ruler.' },

@@ -4,7 +4,7 @@
  "p6t21|skills.0": "Hasil tambah tetap, hasil darab terbesar",
  "p6t21|skills.1": "Hasil darab tetap, hasil tambah terkecil",
  "p6t21|skills.2": "Menyusun digit",
- "p6t21|img.alt": "Di sebuah kebun komuniti di sebelah blok rumah pangsa di sebuah taman, seorang pak cik dan tiga orang kanak-kanak memacak reban ayam berbentuk segi empat sama dengan tiang dan tali sementara ayam betina mematuk-matuk di sekeliling mereka.",
+ "p6t21|img.alt": "Di sebuah kebun komuniti di sebelah sebuah rumah kayu, seorang pak cik dan tiga orang kanak-kanak memacak reban ayam berbentuk segi empat sama dengan tiang dan tali sementara ayam betina mematuk-matuk di sekeliling mereka.",
  "p6t21|explore.setup": "Pak Cik Ravi ada <b>36 m</b> pagar untuk membuat reban ayam berbentuk segi empat tepat di kebun komuniti di taman mereka di Ipoh. Panjang sisinya mestilah nombor bulat dalam meter. Segi empat tepat yang manakah memberikan ruang yang <b>paling luas</b> untuk ayam-ayam itu?",
  "p6t21|explore.img.alt": "Arjun dan Aisyah melutut di atas rumput sambil mengikat tali pada pancang kayu, membentuk satu segi empat tepat yang panjang dan sempit serta satu segi empat sama, sementara ayam-ayam memerhati.",
  "p6t21|explore.steps.0.text": "Perimeternya 36 m, jadi panjang + lebar = 18 m. Mari kita cuba beberapa pasangan.",

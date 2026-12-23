@@ -86,7 +86,7 @@ const t03 = {
   title: 'Recurring Decimals to Fractions',
   intro: 'Some decimals never end: 0.272727… goes on forever. Yet every recurring decimal is secretly a fraction. Learn the multiply-and-subtract trick that makes the endless tail vanish.',
   skills: ['Recurring decimals', 'Multiply and subtract', 'Simplest form'],
-  img: { src: 'img/p6/t03-banner.webp', alt: 'Aisyah on the porch of her terrace house, delighted as a never-ending rainbow ribbon streams out of her calculator' },
+  img: { src: 'img/p6/t03-banner.webp', alt: 'Aisyah in the street outside her house, delighted as a never-ending rainbow ribbon streams out of her calculator' },
   explore: {
     setup: 'Aisyah is doing homework on the porch of her family\'s terrace house in Shah Alam. She works out 3 ÷ 11 on her calculator and the screen shows <b>0.27272727…</b> The 27 repeats forever. We write it as ' + R('0.(27)') + ', with dots over the first and last digit of the repeating block.',
     img: { src: 'img/p6/t03-explore.webp', alt: 'Aisyah and Arjun doing homework on the porch, with a calculator, iced tea and a plate of fritters on the table' },
@@ -295,7 +295,7 @@ const t06 = {
   img: { src: 'img/p6/t06-banner.webp', alt: 'A sheet of paper shown folded again and again into smaller, thicker stacks, surrounded by origami cranes, boats and frogs' },
   explore: {
     setup: 'At an origami workshop at the public library in Kuching, Dayang folds a sheet of paper in half, then in half again, five times. How many layers thick is the paper now?',
-    img: { src: 'img/p6/t06-explore.webp', alt: 'Dayang carefully folds paper in half at a library origami workshop while Aisyah and Arjun fold their own sheets' },
+    img: { src: 'img/p6/t06-explore.webp', alt: 'Dayang carefully folds paper in half at a library origami workshop while Aisyah and another friend fold their own sheets' },
     steps: [
       { who: 'chloe', text: 'Each fold doubles the layers: 2, 4, 8, 16, 32. That is 2 × 2 × 2 × 2 × 2 = <b>32 layers</b>.' },
       { who: 'leo', mood: 'teach', text: 'Writing 2 × 2 × 2 × 2 × 2 is long. Mathematicians write ' + P(2, 5) + ', read "2 to the power of 5". The <b>2</b> is the <b>base</b> (the number being multiplied) and the small <b>5</b> is the <b>index</b> (how many 2s are multiplied).' },
@@ -391,10 +391,10 @@ const S2 = {
   title: 'The Knotted Rope at the Community Garden',
   intro: 'How do you mark a perfect square corner with no set square? Uncle Ravi\'s community garden needs one, and a simple knotted rope holds the secret of one of the most famous facts in maths.',
   skills: ['Right angles', 'Squares on the sides', 'a² + b² = c²'],
-  img: { src: 'img/p6/s2-banner.webp', alt: 'Residents of all ages tend chilli, vegetables and climbing gourds in raised planter beds at the foot of a block of flats' },
+  img: { src: 'img/p6/s2-banner.webp', alt: 'Residents of all ages tend chilli, vegetables and climbing gourds in raised planter beds beside a wooden house' },
   explore: {
     setup: 'Uncle Ravi is building a new rectangular planter bed at the community garden of their taman in Petaling Jaya. Its corners must be perfect right angles, but no set square is big enough. Rimau hands Aisyah and Wei Ming a rope with knots tied at <b>12 equal gaps</b>.',
-    img: { src: 'img/p6/s2-explore.webp', alt: 'Uncle Ravi, Aisyah and Wei Ming stretch a knotted rope into a right-angled triangle on the grass beside an unfinished planter frame' },
+    img: { src: 'img/p6/s2-explore.webp', alt: 'Uncle Ravi, Aisyah and Wei Ming stretch a knotted rope into a right-angled triangle on the grass' },
     steps: [
       { who: 'aisyah', mood: 'think', text: 'How can a rope make a right angle?' },
       { who: 'leo', mood: 'teach', text: 'Stretch it tight into a triangle with sides of <b>3 gaps, 4 gaps and 5 gaps</b> (3 + 4 + 5 = 12). The corner between the 3-side and the 4-side is exactly a right angle!',

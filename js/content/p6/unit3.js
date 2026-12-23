@@ -220,10 +220,10 @@ const t07 = {
   title: 'Clever Circle Perimeters I',
   intro: 'The curved parts of a shape can look messy, but they often join up into whole circles or semicircles. Spot that, and the perimeter is easy.',
   skills: ['Circumference', 'Semicircles and quarter circles', 'Arcs that join up'],
-  img: { src: 'img/p6/t07-banner.webp', alt: 'Runners in house T-shirts crouch at staggered starting lines on a curved school running track while classmates cheer' },
+  img: { src: 'img/p6/t07-banner.webp', alt: 'Runners in house T-shirts crouch at staggered starting lines on a curved school running track' },
   explore: {
     setup: 'Sukan Tahunan, the school sports day, is coming! Wei Ming\'s school track has two straights of <b>85 m</b> and two semicircular ends with diameter <b>50 m</b> (π = 3.14). Why do runners in the outer lane start further ahead?',
-    img: { src: 'img/p6/t07-explore.webp', alt: 'Wei Ming, Aisyah, Arjun and Dayang in sports attire stand on the curved end of a track and point at the staggered lane lines' },
+    img: { src: 'img/p6/t07-explore.webp', alt: 'Wei Ming, Aisyah and two friends in sports attire lean over the curved end of a track and point at the staggered lane lines' },
     art: () => track(85, 50),
     steps: [
       { who: 'weiming', mood: 'think', text: 'One lap: two straights is 2 × 85 = 170 m. And the curved ends?' },
@@ -288,10 +288,10 @@ const t08 = {
   title: 'Clever Circle Perimeters II',
   intro: 'How much string to tie up a bundle of tins? How far does a rolling coin\'s centre travel? Split the path into straight parts and curved parts, and the curved parts always add up to whole circles.',
   skills: ['Straight parts + curved parts', 'Rope round a bundle', 'Rolling paths'],
-  img: { src: 'img/p6/t08-banner.webp', alt: 'Shelves in a kedai runcit (sundry shop) stacked with plain tins tied together with string, beside rolls of string on the counter' },
+  img: { src: 'img/p6/t08-banner.webp', alt: 'A stack of plain green tins on the counter of a kedai runcit (sundry shop), beside balls of string and an abacus' },
   explore: {
     setup: 'Pak Rahman at the kedai runcit (sundry shop) ties Milo tins together with string for a promotion. Each tin has a diameter of <b>10 cm</b>. How much string does he need to go once round a row of <b>4 tins</b>? (π = 3.14, ignore the knot)',
-    img: { src: 'img/p6/t08-explore.webp', alt: 'Pak Rahman, in a songkok, ties four green tins in a row with string at his shop counter while Dayang watches' },
+    img: { src: 'img/p6/t08-explore.webp', alt: 'Pak Rahman, in a songkok, ties four green tins in a row with string at his shop counter while Dayang and a friend watch' },
     art: () => bundle([[0, 0], [1, 0], [2, 0], [3, 0]], 10, 'Four tins in a row with a string tied tightly round them'),
     steps: [
       { who: 'chloe', mood: 'think', text: 'The string has straight bits along the top and bottom, and curvy bits at the two ends.' },
@@ -424,10 +424,10 @@ const t10 = {
   title: 'Clever Circle Areas II',
   intro: 'Some shaded areas look impossible until you move a piece, or notice that two shaded parts are equal. Then the answer falls out with almost no work.',
   skills: ['Equal shaded parts', 'Cut and move', 'Scaling circles'],
-  img: { src: 'img/p6/t10-banner.webp', alt: 'A curved lawn with two trees beside a rectangular flower bed in a taman (housing estate) garden, with residents walking on the path' },
+  img: { src: 'img/p6/t10-banner.webp', alt: 'A curved lawn with two trees beside a rectangular flower bed in a taman (housing estate) garden, with children walking on the path' },
   explore: {
     setup: 'Arjun is planning the community garden. A quarter-circle lawn of radius <b>20 m</b> and a rectangular flower bed <b>20 m</b> long share one corner. The part of the lawn outside the bed has the <b>same area</b> as the part of the bed outside the lawn. How wide is the bed? (π = 3.14)',
-    img: { src: 'img/p6/t10-explore.webp', alt: 'Arjun kneels with a clipboard plan beside a curved lawn and a roped-off rectangular flower bed while a resident waters plants' },
+    img: { src: 'img/p6/t10-explore.webp', alt: 'Arjun kneels with a clipboard plan beside a curved lawn and a roped-off rectangular flower bed while a resident waters plants beside a small child' },
     art: () => quarterRect(20, 15.7),
     steps: [
       { who: 'arjun', mood: 'think', text: 'Neither of those two odd-shaped parts has a formula. How can I compare them?' },
@@ -491,10 +491,10 @@ const t11 = {
   title: 'Surface Area of Cylinders and Cones',
   intro: 'Peel the label off a tin and lay it flat: it is a rectangle! A cylinder\'s surface is one rectangle and two circles. A cone\'s surface opens into a fan shape and a circle.',
   skills: ['Nets of cylinders and cones', 'Curved surface', 'Total surface area'],
-  img: { src: 'img/p6/t11-banner.webp', alt: 'A drum, pillars, tins and a party hat on a table, with one tin\'s label unrolled flat into a rectangle' },
+  img: { src: 'img/p6/t11-banner.webp', alt: 'A drum, pillars, tins and a party hat on a table, with a paper label partly unrolled' },
   explore: {
     setup: 'At the kedai runcit, Aisyah peels the paper label off a Milo tin. The tin has a diameter of <b>10 cm</b> and a height of <b>12 cm</b>. How big is the label, and how much metal is the whole tin made of? (π = 3.14)',
-    img: { src: 'img/p6/t11-explore.webp', alt: 'Aisyah peels a blue label off a tin at a kedai runcit counter while the smiling shopkeeper watches' },
+    img: { src: 'img/p6/t11-explore.webp', alt: 'A blue label lies flat beside a bare tin on a kedai runcit counter as Aisyah, Arjun and the smiling shopkeeper look on' },
     art: () => cylFig(10, 12, { show: 'd' }),
     steps: [
       { who: 'aisyah', text: 'Unrolled, the label is a rectangle! Its height is the tin\'s height, 12 cm.' },
