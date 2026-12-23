@@ -165,7 +165,7 @@ const t22 = {
   img: { src: 'img/p2/t22-banner.webp', alt: 'In the reading corner, four pupils sit on beanbags comparing stacks of storybooks of different heights.' },
   explore: {
     setup: 'Dayang has <b>4 times</b> as many storybooks as Wei Ming. She has <b>9 more</b> than he does. How many storybooks does each of them have?',
-    img: { src: 'img/p2/t22-explore.webp', alt: 'Dayang raises her hand beside a tall stack of twelve storybooks while Wei Ming laughs next to his small stack of three.' },
+    img: { src: 'img/p2/t22-explore.webp', alt: 'Dayang stands beside a tall stack of twelve storybooks while Wei Ming stands next to his small stack of three.' },
     art: () => bars([{ name: 'Wei Ming', segs: units(1) }, { name: 'Dayang', segs: units(4) }], { braces: [{ row: 1, from: 3, to: 12, text: '9 more' }], label: 'Bar model: Wei Ming 1 unit, Dayang 4 units; the extra 3 units are 9' }),
     steps: [
       { who: 'weiming', mood: 'think', text: 'I don\'t know the total this time. Only the difference.' },

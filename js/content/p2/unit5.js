@@ -68,7 +68,7 @@ const t09 = {
   img: { src: 'img/p2/t09-banner.webp', alt: 'Three pupils colour a garden plan drawn on a big sheet of squared paper, with flower beds, a path and a pond.' },
   explore: {
     setup: 'Arjun and Wei Ming each make a plan for the community garden in their taman, on squared paper. Each square side is <b>1 m</b>. Arjun\'s is a 4 × 3 rectangle. Wei Ming\'s is a staircase that fits in the same 4 × 3 space. Whose garden needs the longer fence? Whose has more space for plants?',
-    img: { src: 'img/p2/t09-explore.webp', alt: 'Arjun shows Wei Ming the raised vegetable beds of a community garden beside blocks of flats in their taman, the kind of garden they are planning.' },
+    img: { src: 'img/p2/t09-explore.webp', alt: 'Arjun shows Wei Ming the raised vegetable beds of a community garden beside the terrace houses in their taman, the kind of garden they are planning.' },
     art: () => gridShape([[0, 0], [1, 0], [2, 0], [3, 0], [0, 1], [1, 1], [2, 1], [3, 1], [0, 2], [1, 2], [2, 2], [3, 2]], 4, 3, { label: 'A 4 by 3 rectangle on squared paper' }) + gridShape([[0, 0], [0, 1], [1, 1], [0, 2], [1, 2], [2, 2], [3, 2]], 4, 3, { label: 'A staircase shape: 1 square in the top row, 2 in the middle row, 4 in the bottom row, all lined up on the left' }),
     steps: [
       { who: 'arjun', text: 'My rectangle has 4 + 3 + 4 + 3 = <b>14 m</b> of fence and 4 × 3 = <b>12</b> squares.' },
@@ -128,7 +128,7 @@ const t10 = {
   img: { src: 'img/p2/t10-banner.webp', alt: 'Four children on a round rug build a castle of wooden blocks with towers and a ring-shaped wall.' },
   explore: {
     setup: 'Dayang builds this stack of building blocks. No blocks are hidden behind. What is the <b>smallest</b> number of blocks she must add to make it into a big <b>cube</b>?',
-    img: { src: 'img/p2/t10-explore.webp', alt: 'At home, Dayang kneels on the floor stacking coloured cubes into a stepped pile, with a basket of spare cubes beside her.' },
+    img: { src: 'img/p2/t10-explore.webp', alt: 'At home, Dayang stands at a low table stacking coloured cubes into a stepped pile, with a basket of spare cubes beside her.' },
     art: () => isoCubes(pyr, { label: 'A staircase stack of cubes on a 3 by 3 base: the back-left tower is 3 high, the towers next to it are 2 high, then 1 high, and the front-right corner is empty', maxw: 260 }),
     steps: [
       { who: 'chloe', mood: 'think', text: 'The stack is 3 blocks tall and 3 wide each way. So the smallest cube it fits in is 3 × 3 × 3.' },
