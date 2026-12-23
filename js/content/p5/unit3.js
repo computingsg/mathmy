@@ -29,7 +29,7 @@ const t09 = {
   skills: ['Cutting', 'Filling up', 'Composite figures'],
   img: { src: 'img/p5/t09-banner.webp', alt: 'Aisyah helping a man in a straw hat measure a raised bed in a kampung vegetable garden' },
   explore: {
-    img: { src: 'img/p5/t09-explore.webp', alt: 'A grandfather and two children building a rectangular planter in a triangular corner of a community garden' },
+    img: { src: 'img/p5/t09-explore.webp', alt: 'A grandfather and two children planting in a rectangular planter in a garden' },
     setup: 'At the community garden, Uncle Lim has a plot shaped like a <b>right-angled triangle</b>. He builds a rectangular planter in the right-angled corner so that its far corner just touches the slanted fence. The fence leaves a gap of <b>3 m</b> above the planter and <b>5 m</b> beside it. What is the area of the planter?',
     steps: [
       { who: 'arjun', mood: 'think', text: 'We don\'t know the length or the width of the planter at all! How can we find its area?', art: () => triRect(3, 5) },
@@ -201,7 +201,7 @@ const t11 = {
   skills: ['Surface area', 'Three views', 'Hidden faces'],
   img: { src: 'img/p5/t11-banner.webp', alt: 'Aisyah painting a staircase of wooden cubes blue and yellow in the art room' },
   explore: {
-    img: { src: 'img/p5/t11-explore.webp', alt: 'Pupils building towers from wooden cubes and painting the outside faces' },
+    img: { src: 'img/p5/t11-explore.webp', alt: 'Three pupils with towers built from coloured and wooden cubes' },
     setup: 'For the school art corner, Aisyah glues <b>6 cubes</b> (each 1 cm) into a staircase standing on the table. She wants to paint <b>every outside face</b>, including the bottom. How many square centimetres must she paint?',
     steps: [
       { who: 'aisyah', mood: 'think', text: '6 cubes have 6 × 6 = 36 faces, but where cubes touch, the faces are hidden. Counting them one by one is confusing!', art: () => isoCubes(stair3, { label: 'Staircase of 6 cubes' }) },
@@ -269,7 +269,7 @@ const L1 = {
   title: 'Maths in Life: Packing with the Least Material',
   intro: 'Delivery riders, shops and families all wrap parcels. Stack the boxes the smart way and you save paper, tape and money, and help the environment too!',
   skills: ['Surface area', 'Comparing arrangements', 'Real-life saving'],
-  img: { src: 'img/p5/l1-banner.webp', alt: 'A delivery rider stacking parcels on a trolley at the lift lobby of a block of flats with two children helping' },
+  img: { src: 'img/p5/l1-banner.webp', alt: 'A delivery rider stacking parcels on a trolley at a lift lobby with two children helping' },
   explore: {
     img: { src: 'img/p5/l1-explore.webp', alt: 'A boy and his mother wrapping three stacked gift boxes in brown paper' },
     setup: 'Ravi is sending three identical gift boxes to his cousins in Kuching. Each box is <b>8 cm × 5 cm × 2 cm</b>. He will stack them into one block and wrap it in brown paper. Which way uses the <b>least</b> paper?',

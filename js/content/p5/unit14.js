@@ -59,7 +59,7 @@ const t28 = {
   title: 'Which Average Tells the Truth?',
   intro: 'One very big or very small number can pull the <b>mean</b> a long way. Then the mean is still correct, but it does not describe most of the group. A data detective chooses the number that tells the <b>true story</b>.',
   skills: ['Spot a value far from the rest', 'Choose mean, median or mode', 'Use the range to compare'],
-  img: { src: 'img/p5/t28-banner.webp', alt: 'Children play badminton in a community hall in the evening while a coach cheers them on.' },
+  img: { src: 'img/p5/t28-banner.webp', alt: 'Children play badminton in a community hall while a coach blows a whistle.' },
   explore: {
     setup: 'Dayang wants to join a badminton group. The poster says, "<b>Mean age: 16</b>". She is only 11. "They are all too old for me," she says. Then she meets the group. Their ages are <b>9, 10, 10, 11</b> and <b>40</b>.',
     img: { src: 'img/p5/t28-explore.webp', alt: 'Dayang holds a racket beside four children of her age and their cheerful coach.' },

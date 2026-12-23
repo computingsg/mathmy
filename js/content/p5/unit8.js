@@ -33,7 +33,7 @@ const t20 = {
   skills: ['Distance = speed × time', 'Writing an equation', 'Two-part journeys'],
   img: { src: 'img/p5/t20-banner.webp', alt: 'An excursion bus of waving pupils driving along a winding road towards a farm' },
   explore: {
-    img: { src: 'img/p5/t20-explore.webp', alt: 'Wei Ming wheeling his bicycle along the road as Ah Ma waves from the door of her wooden house' },
+    img: { src: 'img/p5/t20-explore.webp', alt: 'Wei Ming wheeling his bicycle along the road as Ah Ma and a small child greet him from the door of her wooden house' },
     setup: 'Wei Ming cycles to Ah Ma\'s house at <b>12 km/h</b> to bring her some groceries. When he is ready to leave, his tyre is flat, but he does not fuss: he walks his bicycle home along the same route at <b>4 km/h</b>. The whole trip takes <b>2 hours</b>. How far is Ah Ma\'s house?',
     steps: [
       { who: 'chloe', mood: 'think', text: 'We know the speeds and the total time, but not the distance or each part\'s time.' },
@@ -162,7 +162,7 @@ const s3 = {
   title: 'Maths Story: Counting Across the River',
   intro: 'Two groups of friends at a riverside park in Kuala Lumpur shout to each other across the river. "Send one over and we\'ll be equal!" Can you find how many are in each group?',
   skills: ['Giving and taking', 'Ages', 'Two unknowns'],
-  img: { src: 'img/p5/s3-banner.webp', alt: 'A footbridge over the river in a city park in Kuala Lumpur with children walking across' },
+  img: { src: 'img/p5/s3-banner.webp', alt: 'Four children standing on a footbridge over a lotus pond in a park' },
   explore: {
     img: { src: 'img/p5/s3-explore.webp', alt: 'Two groups of children waving to each other from opposite banks of a park river, with a footbridge behind' },
     setup: 'Dinesh\'s group and Hui Ling\'s group are on opposite banks. Dinesh calls: "If one of you crosses the bridge to us, our groups will be <b>equal</b>!" Hui Ling replies: "If one of <i>you</i> crosses to us, we\'ll have <b>twice as many</b> as you!" How many are in each group?',

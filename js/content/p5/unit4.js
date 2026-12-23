@@ -150,9 +150,9 @@ const t13 = {
   title: 'Winning Strategies',
   intro: 'Some games can be won <b>every single time</b>, if you know the secret! Learn to work backwards from the end of a game and always stay in control.',
   skills: ['Working backwards', 'Remainders', 'Key positions'],
-  img: { src: 'img/p5/t13-banner.webp', alt: 'A grandfather and grandson playing congkak on the veranda of a kampung house by the sea' },
+  img: { src: 'img/p5/t13-banner.webp', alt: 'A grandfather and grandson playing congkak in front of a kampung house' },
   explore: {
-    img: { src: 'img/p5/t13-explore.webp', alt: 'Two children playing a take-away game with a pile of sweets at a school carnival booth' },
+    img: { src: 'img/p5/t13-explore.webp', alt: 'Two children playing a take-away game with a pile of ice-cream sticks at a school carnival booth while friends watch' },
     setup: 'At the school carnival, Hafiz runs a game stall to raise money for a children\'s charity. There are <b>30 ice-cream sticks</b>. Two players take turns removing <b>1, 2 or 3</b> sticks. Whoever takes the <b>last stick</b> wins a prize. Hafiz always seems to win… what is his secret?',
     steps: [
       { who: 'aisyah', mood: 'think', text: 'Let\'s work backwards. If it is my turn and there are 1, 2 or 3 sticks left, I take them all and win. But if <b>4</b> are left, whatever I take (1, 2 or 3), my opponent takes the rest. 4 is a <b>losing</b> number for whoever must move!' },
@@ -289,7 +289,7 @@ const L2 = {
   skills: ['Logical reasoning', 'Splitting into three', 'Fewest steps'],
   img: { src: 'img/p5/l2-banner.webp', alt: 'A shopkeeper and two children checking packets of rice with a two-pan balance' },
   explore: {
-    img: { src: 'img/p5/l2-explore.webp', alt: 'A girl weighing coins on a two-pan balance while a classmate takes notes' },
+    img: { src: 'img/p5/l2-explore.webp', alt: 'A girl weighing small cloth packets on a two-pan balance while a classmate takes notes' },
     setup: 'Uncle Tan at the kedai runcit (provision shop) has <b>9</b> identical-looking packets of rice. One was not filled properly and is <b>lighter</b>. Using a two-pan balance (no weights), what is the fewest number of weighings that is <b>sure</b> to find it?',
     steps: [
       { who: 'arjun', mood: 'think', text: 'Put 4 on each side? If one side goes up, the light packet is among those 4… then I need more weighings. Hmm.' },

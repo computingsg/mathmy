@@ -44,7 +44,7 @@ const t02 = {
     ${kid('arjun', { x: 70, y: 96, s: .8, pose: 'wave' })}`, 'Arjun beside 12 potted plants arranged in 3 rows of 4 at a rooftop garden'),
   explore: {
     setup: 'It\'s the school\'s Malaysia Day concert! Cikgu Lim needs <b>36 chairs</b> in the school hall for the parents watching the dances. She wants <b>equal rows</b>, with no chair left over.',
-    img: { src: 'img/p5/t02-explore.webp', alt: 'Pupils helping a teacher arrange chairs into equal rows in a school hall, with children in traditional costumes in the background' },
+    img: { src: 'img/p5/t02-explore.webp', alt: 'Three pupils and a teacher standing among rows of chairs in a school hall, with children in traditional costumes in the background' },
     art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#fff6e4"/>
       ${[0, 1, 2, 3].map(r => [0, 1, 2, 3, 4, 5, 6, 7, 8].map(c => chair(60 + c * 30, 40 + r * 34, ['#ff6b5b', '#4aa8ff', '#ffc94a', '#3dbb6b'][r])).join('')).join('')}
       ${kid('chloe', { x: 90, y: 190, s: .7, pose: 'think', mood: 'think' })}${leo({ x: 240, y: 196, s: .66, pose: 'point' })}`, 'Dayang and Rimau with 36 chairs in 4 rows of 9'),
@@ -342,7 +342,7 @@ const t05 = {
   skills: ['Factor trees', 'Prime factors', 'Counting factors'],
   img: { src: 'img/p5/t05-banner.webp', alt: 'Pupils building a large paper factor tree in a school makerspace with their teacher' },
   explore: {
-    img: { src: 'img/p5/t05-explore.webp', alt: 'Three cousins of different ages at a birthday party on the ground floor of an apartment block' },
+    img: { src: 'img/p5/t05-explore.webp', alt: 'Three cousins of different ages at a birthday party around a table with a cake' },
     setup: 'At a family party on the ground floor of their apartment block, Cousin Farah says: "Our three ages multiplied together make <b>1001</b>. We are all older than 1." How old are the cousins?',
     steps: [
       { who: 'arjun', mood: 'think', text: '1001 is big… where do I even start? Guessing will take forever.' },
@@ -481,7 +481,7 @@ const t07 = {
   skills: ['Friendly pairs', 'Distributive law', 'Rounding and adjusting'],
   img: { src: 'img/p5/t07-banner.webp', alt: 'A boy racing a calculator in mental sums at a school maths fair while classmates cheer' },
   explore: {
-    img: { src: 'img/p5/t07-explore.webp', alt: 'Dayang and Aisyah buying chicken rice from a Malay stallholder at a busy hawker centre' },
+    img: { src: 'img/p5/t07-explore.webp', alt: 'Dayang and Aisyah buying chicken rice from a Malay stallholder at her food stall' },
     setup: 'At the hawker centre, Aunty Rosnah buys <b>8</b> packets of chicken rice at <b>RM4.25</b> each for her family, and Uncle Jun buys <b>2</b> more at the same price for his. Dayang and Aisyah try to find the total in their heads.',
     steps: [
       { who: 'chloe', mood: 'think', text: '8 × 4.25 = … and then 2 × 4.25 = … and then add them. That\'s a lot of steps!' },
@@ -636,9 +636,9 @@ const S1 = {
   title: 'Maths Story: Climbing the Block Stairs',
   intro: 'Wei Ming climbs the stairs up from the ground floor of his apartment block every day, taking one or two steps at a time. How many different ways can he do it? The answer hides one of the most famous number patterns in the world!',
   skills: ['Patterns', 'Counting ways', 'Fibonacci numbers'],
-  img: { src: 'img/p5/s1-banner.webp', alt: 'Pupils and their teacher admiring the spiral patterns of a giant sunflower, a pineapple and pine cones in an open-air botanical garden' },
+  img: { src: 'img/p5/s1-banner.webp', alt: 'Pupils and their teacher admiring the spiral patterns of a giant sunflower, a pineapple and pine cones in a garden' },
   explore: {
-    img: { src: 'img/p5/s1-explore.webp', alt: 'A boy climbing the stairs of an apartment block one or two steps at a time while a friend counts from the landing' },
+    img: { src: 'img/p5/s1-explore.webp', alt: 'A boy climbing the stairs one or two steps at a time while a friend waves from the landing' },
     setup: 'The lift at Block 128 is under repair, so Wei Ming walks up. Each time, he climbs either <b>1 step</b> or <b>2 steps</b>. Aisyah wonders: "How many different ways can you climb a flight of <b>10 steps</b>?"',
     steps: [
       { who: 'weiming', mood: 'think', text: 'Ten steps is too many to list. Let me start small. 1 step: only (1). 2 steps: (1,1) or (2), which is 2 ways. 3 steps: (1,1,1), (1,2), (2,1): 3 ways.' },
