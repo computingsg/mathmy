@@ -175,3 +175,11 @@ Gi asked that Sec 1–3 build in MOE's 21st Century Competencies framework (http
 - **Age 13–15.** Contexts teenagers live: NAPFA, CCAs (Robotics, Infocomm, Art, Enterprise Club), phone data plans, screen time, games, class funds, learning journeys, partner schools, family trips across the Causeway. No adult-only settings.
 - **Teachers' notes.** End `adult` with `<b>21st Century Competencies.</b>` and one sentence naming the strands the page's tasks build.
 - **Sec 1** retrofits them from `js/content/s1/think.js` (merged in `s1/index.js`; checks in `tools/verify/s1/think21.py`). **Sec 2 and Sec 3** write them inline in each topic's `practice` and `adult`, together with the §14 features (opening puzzle, try-first, explorers), which already practise the same competencies.
+
+## 16. Marking and saved progress (added 2026-12-24)
+
+- **Where:** `js/marking.js` decides what is wrong with an answer and holds every feedback sentence (`SAY`, with the BM in `js/i18n.js`). `js/units.js` holds the units. `js/store.js` holds what counts as solved alone, solved with help, or solution opened. `js/engine.js` only draws the question. The shared version is in mathsg (its AUTHORING.md, section 17a).
+- **Units:** the engine reads the unit from the text beside the box, in EN and in BM: `{0} cm`, `RM{0}`, `{0} jam`. A bare number or that unit is accepted, any other unit is not. If the unit is not printed beside the box, set `unit: 'cm'` on the blank. `50 sen` and `RM0.50` count as the same amount.
+- **Labels:** a screen reader hears the question number, the blank's `label` (or the words before the box) and the unit. Give a blank a `label` when the words before it do not name the quantity.
+- **Tries:** only a wrong value uses up a try. An equal but unsimplified fraction, another unit, a zero denominator or an unreadable answer gets its own message.
+- **After changing a file that is imported with `?v=`** (engine, store, marking, units, i18n): change the date in every import that carries it (`grep -rn "?v=" js index.html`), or returning visitors may get a mix of old and new files.

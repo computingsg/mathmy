@@ -72,7 +72,7 @@ const clean = s => String(s ?? '').trim().replace(/[−–]/g, '-').replace(/[×
 export function parseSet(raw) {
   const s = clean(raw).toLowerCase().replace(/\b[a-z]\s*=\s*/g, '');
   if (!s) return null;
-  const parts = s.split(/\s*(?:,|;|\bor\b|\band\b)\s*/).filter(Boolean);
+  const parts = s.split(/\s*(?:,|;|\b(?:or|and|atau|dan)\b)\s*/).filter(Boolean);
   const v = parts.map(parseNum);
   return v.some(x => !isFinite(x)) ? null : v.sort((a, b) => a - b);
 }

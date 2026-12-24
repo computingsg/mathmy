@@ -6,9 +6,10 @@ import { PARTS as P1_PARTS, UNITS as P1_UNITS } from './content/p1/catalog.js';
 import { PARTS as P2_PARTS, UNITS as P2_UNITS } from './content/p2/catalog.js';
 import { TOPICS } from './content/index.js';
 import { fmt } from './format.js';
-import { renderQuestion } from './engine.js';
-import { topicScore, resetTopic, resetAll } from './store.js';
-import { t as tr, isMs, setLang, artLabel, translateCatalogs, translateTopic, isTranslated } from './i18n.js';
+// The ?v= makes returning visitors load a matching set of files. Change it everywhere (also in index.html) whenever one of these files changes.
+import { renderQuestion } from './engine.js?v=20261224';
+import { topicScore, scoreLine, resetTopic, resetAll } from './store.js?v=20261224';
+import { t as tr, isMs, setLang, artLabel, translateCatalogs, translateTopic, isTranslated } from './i18n.js?v=20261224';
 import * as A from './art.js';
 import { wau, bunga, canting } from './batik.js';
 
@@ -264,8 +265,8 @@ function renderTopic(id) {
   const update = () => {
     const sc = topicScore(t);
     main.querySelector('#score').innerHTML = `<div class="bigstars" aria-label="${tr('{0} of 3 stars', sc.stars)}">${starStr(sc.stars)}</div>
-      <div style="flex:1;min-width:200px"><b>${tr('{0} of {1} questions done', sc.done, sc.total)}</b><div class="meter" style="margin-top:6px"><i style="width:${sc.total ? Math.round(100 * sc.done / sc.total) : 0}%"></i></div>
-      <small style="color:var(--ink-soft)">${tr('Get it right on your first try to earn the most stars. ★★★ = 90% or more.')}</small></div>
+      <div style="flex:1;min-width:200px"><b>${tr('{0} of {1} questions solved', sc.done, sc.total)}</b><div>${scoreLine(sc)}</div><div class="meter" style="margin-top:6px"><i style="width:${sc.total ? Math.round(100 * sc.done / sc.total) : 0}%"></i></div>
+      <small style="color:var(--ink-soft)">${tr('Solve questions to earn stars. Your own first tries count most, and opening a solution earns none. ★★★ = 90% or more.')}</small></div>
       <button class="btn alt small" id="resetT">${tr('Start again')}</button>`;
     main.querySelector('#resetT').onclick = () => { if (confirm(tr('Clear your answers for this topic?'))) { resetTopic(t.id); renderTopic(id); } };
   };
@@ -283,15 +284,15 @@ function renderProgress() {
     if (!ts.length) return '';
     return `<tr class="lvl-row"><th colspan="3" style="text-align:left">${L.label}</th></tr>` + ts.map(t => {
       const sc = topicScore(TOPICS[t.id]);
-      return `<tr><td style="text-align:left"><a href="#/t/${t.id}">${t.feature ? t.title : tr('Topic {0}: {1}', t.n, t.title)}</a></td><td>${sc.done}/${sc.total}</td><td style="color:#c07a00;font-size:22px">${starStr(sc.stars)}</td></tr>`;
+      return `<tr><td style="text-align:left"><a href="#/t/${t.id}">${t.feature ? t.title : tr('Topic {0}: {1}', t.n, t.title)}</a></td><td>${sc.done}/${sc.total}${sc.done ? `<br><small>${tr('{0} on your own', sc.independent)}</small>` : ''}</td><td style="color:#c07a00;font-size:22px;white-space:nowrap" aria-label="${tr('{0} of 3 stars', sc.stars)}">${starStr(sc.stars)}</td></tr>`;
     }).join('');
   }).join('');
   const total = allTopics.filter(t => TOPICS[t.id]).reduce((a, t) => a + topicScore(TOPICS[t.id]).stars, 0);
   const big = `<b style="font-size:26px;color:var(--lv)">${total}</b>`;
   main.innerHTML = `<div class="card" style="display:flex;gap:20px;align-items:center;flex-wrap:wrap">
     <div style="width:120px">${A.svg('-80 -70 160 200', A.leo({ pose: 'wave', mood: 'happy' }), tr('Rimau the tiger cub'))}</div>
-    <div><h1 style="margin:0">${tr('My Stars')}</h1><p style="margin:0">${tr(total === 1 ? 'You have collected {0} star so far. Keep going!' : 'You have collected {0} stars so far. Keep going!', big)}</p></div></div>
-    <div class="card" style="margin-top:18px;overflow-x:auto"><table class="tbl" style="width:100%"><thead><tr><th style="text-align:left">${tr('Topic')}</th><th>${tr('Done')}</th><th>${tr('Stars')}</th></tr></thead><tbody>${rows}</tbody></table>
+    <div><h1 style="margin:0">${tr('My Stars')}</h1><p style="margin:0">${tr(total === 1 ? 'You have collected {0} star so far. Keep going!' : 'You have collected {0} stars so far. Keep going!', big)}</p><p style="margin:6px 0 0"><small>${tr("This is the work saved in this browser. If several children share this device, their work is mixed together here, so please don't use the stars as a report of what one child can do.")}</small></p></div></div>
+    <div class="card" style="margin-top:18px;overflow-x:auto"><table class="tbl" style="width:100%"><thead><tr><th style="text-align:left">${tr('Topic')}</th><th>${tr('Solved')}</th><th>${tr('Stars')}</th></tr></thead><tbody>${rows}</tbody></table>
     <p><button class="btn alt small" id="resetAll">${tr('Clear all my progress')}</button></p></div>`;
   main.querySelector('#resetAll').onclick = () => { if (confirm(tr('Clear ALL progress on this device?'))) { resetAll(); renderProgress(); } };
 }
@@ -311,14 +312,14 @@ const ABOUT_EN = `
   <ul>
     <li><b>Let's Explore</b>: a short worked example, revealed one step at a time, so children think before they see the next step.</li>
     <li><b>Remember</b>: the key ideas in a few sentences.</li>
-    <li><b>Practise</b>: questions rated ★ to ★★★. A wrong first try gives a <i>hint</i>; a second wrong try shows the <i>worked solution</i>, and the child can try again. Children can also press "Show me how" at any time.</li>
-    <li><b>Stars</b>: earned per topic (★★★ for 90% or more, with first-try answers counting most). An answer that is right only after the solution has been shown is marked as solved but adds nothing to the stars. Progress is stored only in this browser, so nothing is sent anywhere.</li>
+    <li><b>Practise</b>: questions marked Warm-up, Practice or Challenge. A wrong first try gives a <i>hint</i>; a second, different wrong try shows the <i>worked solution</i>, and the child can try again. Children can also press "Show me how" at any time.</li>
+    <li><b>Stars</b>: earned per topic for solved questions (★★★ for 90% or more, with first tries counting most). Opening a solution earns no star, and a question solved after a hint or a solution is counted separately as "with help". Stars are encouragement, not an assessment: to check understanding, ask your child to explain an answer or solve a similar question with new numbers. Progress is stored only in this browser, so nothing is sent anywhere, and children who share a device share one record.</li>
   </ul>
   <h3>KSSR alignment</h3>
   <p>The topics are built on <b>KSSR Mathematics</b> (Kurikulum Standard Sekolah Rendah, Semakan 2017) for Years 1 to 6: whole numbers and operations; fractions, decimals and percentages; money; time; measurement; space; coordinates, ratio and proportion; and data handling. From 2027, Year 1 follows the new <b>Kurikulum Persekolahan 2027 (KP2027)</b> (numbers to 100, adding and subtracting within 30, money, shapes, time and pictographs), while Years 2 to 6 keep KSSR. Each Year 1 page is marked <b>KP2027</b> or <b>Extra challenge</b> to show which ones fit.</p>
   <p>Many pages are <b>enrichment (KBAT)</b>: they use the year's content in non-routine problems. Some go <b>beyond primary KSSR</b> on purpose for curious pupils, for example recurring decimals, negative numbers (Form 1), the volume of cylinders and cones, arrangements, the pigeonhole principle and clock-hand problems. Each topic has a "Notes for parents &amp; teachers" box saying where it fits in KSSR, common mistakes and a tip. The full topic-by-topic map is in <a href="${KSSR_DOC}" rel="noopener">docs/KSSR-ALIGNMENT.md</a>.</p>
   <h3>Typing answers</h3>
-  <p>Answer boxes accept whole numbers, decimals (<code>0.625</code>), fractions (<code>7/4</code>), mixed numbers (<code>1 3/4</code>) and negative numbers (<code>-5</code>). Fractions must be in their <b>simplest form</b>: an equal but unsimplified fraction such as <code>10/24</code> gets a gentle "simplify it" nudge. Units such as <code>cm</code>, <code>RM</code>, <code>sen</code> or <code>jam</code> are ignored, so answers work the same in English and in BM.</p>
+  <p>Answer boxes accept whole numbers, decimals (<code>0.625</code>), fractions (<code>7/4</code>), mixed numbers (<code>1 3/4</code>) and negative numbers (<code>-5</code>). Fractions must be in their <b>simplest form</b>: an equal but unsimplified fraction such as <code>10/24</code> gets a gentle "simplify it" nudge. You can leave the unit out. If your child types one, in English or in BM, it must fit the question, so <code>80 kg</code> is not accepted for a length in centimetres. Money can be typed either way: <code>50 sen</code> and <code>RM0.50</code> are the same amount.</p>
   <h3>Credits and licence</h3>
   <p>MY Maths Thinkers is adapted from <a href="${ORIGINAL}" rel="noopener">SG Maths Thinkers</a> by ComputingSG, a Singapore site for Primary 1 to Secondary 1. Its Primary 1 to 6 pages were localised for Malaysia and translated into Bahasa Melayu. Each level's topic sequence follows the contents list of a maths-thinking workbook; no text or images from those books are reproduced. The <b>scene illustrations are AI-generated</b>; Rimau the tiger cub and all maths diagrams are hand-coded SVG, and every diagram is drawn to match the numbers in its question. Content and illustrations are shared under <a href="${LICENCE}" rel="noopener">CC BY-NC-SA 4.0</a>; the code is MIT.</p>
   <p class="note">Spotted a mistake or have an idea? Let us know via the <a href="${ISSUES}" rel="noopener">GitHub project page</a>.</p>`;
@@ -331,14 +332,14 @@ const ABOUT_MS = `
   <ul>
     <li><b>Jom Teroka</b>: satu contoh lengkap yang dibuka selangkah demi selangkah, supaya murid berfikir dahulu sebelum melihat langkah seterusnya.</li>
     <li><b>Ingat</b>: idea-idea utama dalam beberapa ayat.</li>
-    <li><b>Latihan</b>: soalan bertaraf ★ hingga ★★★. Jawapan salah kali pertama memberi <i>petunjuk</i>; jawapan salah kali kedua menunjukkan <i>penyelesaian</i>, dan murid boleh mencuba lagi. Murid juga boleh menekan "Tunjukkan caranya" pada bila-bila masa.</li>
-    <li><b>Bintang</b>: diperoleh bagi setiap topik (★★★ untuk 90% atau lebih, dan jawapan betul pada cubaan pertama paling banyak markahnya). Jawapan yang betul hanya selepas penyelesaian ditunjukkan ditanda selesai tetapi tidak menambah bintang. Kemajuan disimpan dalam pelayar ini sahaja, jadi tiada apa-apa yang dihantar ke mana-mana.</li>
+    <li><b>Latihan</b>: soalan bertanda Pemanas Badan, Latihan atau Cabaran. Jawapan salah kali pertama memberi <i>petunjuk</i>; jawapan salah kali kedua yang berbeza menunjukkan <i>penyelesaian</i>, dan murid boleh mencuba lagi. Murid juga boleh menekan "Tunjukkan caranya" pada bila-bila masa.</li>
+    <li><b>Bintang</b>: diperoleh bagi setiap topik untuk soalan yang diselesaikan (★★★ untuk 90% atau lebih, dan jawapan betul pada cubaan pertama paling banyak markahnya). Membuka penyelesaian tidak memberi bintang, dan soalan yang diselesaikan selepas petunjuk atau penyelesaian dikira berasingan sebagai "dengan bantuan". Bintang ialah galakan, bukan penilaian: untuk menyemak kefahaman, minta anak anda menerangkan jawapannya atau menyelesaikan soalan serupa dengan nombor baharu. Kemajuan disimpan dalam pelayar ini sahaja, jadi tiada apa-apa yang dihantar ke mana-mana, dan kanak-kanak yang berkongsi peranti berkongsi satu rekod.</li>
   </ul>
   <h3>Penjajaran dengan KSSR</h3>
   <p>Topik-topik dibina berasaskan <b>KSSR Matematik</b> (Kurikulum Standard Sekolah Rendah, Semakan 2017) bagi Tahun 1 hingga 6: nombor bulat dan operasi; pecahan, perpuluhan dan peratus; wang; masa dan waktu; ukuran; ruang; koordinat, nisbah dan kadaran; serta pengurusan data. Mulai 2027, Tahun 1 mengikut <b>Kurikulum Persekolahan 2027 (KP2027)</b> yang baharu (nombor hingga 100, tambah dan tolak dalam lingkungan 30, wang, bentuk, masa dan piktograf), manakala Tahun 2 hingga 6 kekal dengan KSSR. Setiap halaman Tahun 1 ditanda <b>KP2027</b> atau <b>Cabaran tambahan</b> untuk menunjukkan halaman yang sesuai.</p>
   <p>Banyak halaman ialah <b>pengayaan (KBAT)</b>: kandungan tahun itu digunakan dalam masalah bukan rutin. Ada juga yang sengaja pergi <b>melangkaui KSSR sekolah rendah</b> untuk murid yang ingin tahu, contohnya perpuluhan berulang, nombor negatif (Tingkatan 1), isi padu silinder dan kon, susunan, prinsip sarang merpati dan masalah jarum jam. Setiap topik mempunyai kotak "Nota untuk ibu bapa &amp; guru" yang menyatakan kedudukannya dalam KSSR, kesilapan lazim dan satu tip. Peta lengkap bagi setiap topik terdapat dalam <a href="${KSSR_DOC}" rel="noopener">docs/KSSR-ALIGNMENT.md</a>.</p>
   <h3>Menaip jawapan</h3>
-  <p>Kotak jawapan menerima nombor bulat, perpuluhan (<code>0.625</code>), pecahan (<code>7/4</code>), nombor bercampur (<code>1 3/4</code>) dan nombor negatif (<code>-5</code>). Pecahan mesti dalam <b>bentuk termudah</b>: pecahan yang sama nilai tetapi belum dipermudahkan, seperti <code>10/24</code>, akan mendapat peringatan lembut untuk mempermudahkannya. Unit seperti <code>cm</code>, <code>RM</code>, <code>sen</code> atau <code>jam</code> diabaikan, jadi jawapan disemak dengan cara yang sama dalam bahasa Inggeris dan BM.</p>
+  <p>Kotak jawapan menerima nombor bulat, perpuluhan (<code>0.625</code>), pecahan (<code>7/4</code>), nombor bercampur (<code>1 3/4</code>) dan nombor negatif (<code>-5</code>). Pecahan mesti dalam <b>bentuk termudah</b>: pecahan yang sama nilai tetapi belum dipermudahkan, seperti <code>10/24</code>, akan mendapat peringatan lembut untuk mempermudahkannya. Unit tidak perlu ditaip. Jika anak anda menaip unit, dalam bahasa Inggeris atau BM, unit itu mesti sesuai dengan soalan, jadi <code>80 kg</code> tidak diterima bagi panjang dalam sentimeter. Wang boleh ditaip dengan dua cara: <code>50 sen</code> dan <code>RM0.50</code> ialah jumlah yang sama.</p>
   <h3>Penghargaan dan lesen</h3>
   <p>MY Maths Thinkers diadaptasi daripada <a href="${ORIGINAL}" rel="noopener">SG Maths Thinkers</a> oleh ComputingSG, sebuah laman Singapura untuk Darjah 1 hingga Menengah 1. Halaman Darjah 1 hingga 6 laman itu telah disesuaikan untuk Malaysia dan diterjemahkan ke dalam Bahasa Melayu. Urutan topik bagi setiap tahun mengikut senarai kandungan sebuah buku kerja pemikiran matematik; tiada teks atau gambar daripada buku-buku itu disalin. <b>Ilustrasi pemandangan dijana oleh AI</b>; Rimau si anak harimau dan semua rajah matematik dilukis dengan kod SVG, dan setiap rajah dilukis mengikut nombor dalam soalannya. Kandungan dan ilustrasi dikongsi di bawah lesen <a href="${LICENCE}" rel="noopener">CC BY-NC-SA 4.0</a>; kodnya di bawah lesen MIT.</p>
   <p class="note">Terjumpa kesilapan atau ada cadangan? Beritahu kami melalui <a href="${ISSUES}" rel="noopener">halaman projek GitHub</a>.</p>`;
