@@ -1,6 +1,6 @@
 // Unit 15 · Smart Money — original content, Malaysian context.
 // KSSR Year 4 Money: saving and spending records, budgets, needs and wants, payment instruments, foreign currency (3.1 to 3.7).
-import { grid } from './chart.js?v=20261224c';
+import { grid } from './chart.js?v=20261224d';
 
 // ---------- t29 · My money plan ----------
 const t29 = {

@@ -1,6 +1,6 @@
 // P6 Unit 10 · Data and Chance — original content, Malaysian context.
 // KSSR Year 6 Data Handling and Likelihood: complete pie charts with 45°, 90° and 180° slices; say how likely an event is, with a reason.
-import { pie, grid } from '../chart.js?v=20261224c';
+import { pie, grid } from '../chart.js?v=20261224d';
 
 const JOBS = pie([['sweeping', 180, '180°'], ['painting', 90, '90°'], ['planting', 45, '45°'], ['serving', 45, '45°']], { title: 'Gotong-royong jobs', label: 'Pie chart of gotong-royong jobs. Sweeping 180°, painting 90°, planting 45°, serving 45°.' });
 const LANG = pie([['Netball', 180, '180°'], ['Chess', 90, '90°'], ['Choir', 90, '90°']], { title: 'Clubs', label: 'Pie chart of clubs. Netball 180°, chess 90°, choir 90°.' });

@@ -446,6 +446,7 @@ input.blank.wide{width:12em}
 .lesson-nav button:hover{background:var(--lv-l)}
 .lesson-nav button[aria-current]{background:var(--lv-l);color:var(--lv-d);border-color:var(--lv)}
 .lesson-nav .now{margin-left:auto;background:var(--lv);color:var(--wax)}
+.lesson-nav .now[aria-current]{background:var(--lv-d);color:var(--wax);border-color:var(--gold)}
 .lesson-nav .now:hover{background:var(--lv-d)}
 .in-lesson .q,.in-lesson .section{scroll-margin-top:76px}
 .q:focus,.section-title h2:focus{outline:3px solid var(--blue);outline-offset:4px}

@@ -1,9 +1,10 @@
 // Unit 14 · Reading Data — original content, Malaysian context.
 // KSSR Year 4 Data Handling: pictographs and bar charts (build, read, solve problems), then judging a graph (KBAT).
-import { bars, pictograph, grid } from './chart.js?v=20261224c';
+import { bars, pictograph, grid } from './chart.js?v=20261224d';
 
 const SALES = [['nasi lemak', 40], ['satay', 70], ['karipap', 55], ['cendol', 35]];
-const RAIN = bars([['Oct', 15], ['Nov', 20], ['Dec', 25], ['Jan', 10]], { max: 30, step: 5, title: 'Rainy days', label: 'Bar chart of rainy days. October 15, November 20, December 25, January 10.' });
+const rain = table => bars([['Oct', 15], ['Nov', 20], ['Dec', 25], ['Jan', 10]], { max: 30, step: 5, title: 'Rainy days', table, label: 'Bar chart of rainy days. October 15, November 20, December 25, January 10.' });
+const RAIN = rain(true);
 const SATAY = pictograph([['Friday', '🍢🍢🍢🍢'], ['Saturday', '🍢🍢🍢🍢🍢🍢'], ['Sunday', '🍢🍢🍢🍢🍢']], '🍢 = 20 sticks of satay');
 const BOOKS = bars([['Amanah', 60], ['Bestari', 90], ['Cekal', 40]], { max: 100, step: 20, title: 'Books read', shown: { Bestari: 'halfway between 80 and 100' }, label: 'Bar chart of books read. The Amanah bar reaches 60. The Bestari bar stops halfway between 80 and 100. The Cekal bar reaches 40.' });
 const CANS = bars([['Mon', 30], ['Tue', 45], ['Wed', 20], ['Thu', null]], { max: 50, step: 10, title: 'Cans collected', shown: { Tue: 'halfway between 40 and 50' }, label: 'Bar chart of cans collected. Monday 30, Tuesday halfway between 40 and 50, Wednesday 20, Thursday unknown.' });
@@ -35,7 +36,7 @@ const t27 = {
     { title: 'A good chart', text: 'It has a title, names, and a scale with equal steps.' },
   ],
   practice: [
-    { id: 'a', level: 1, type: 'blanks', prompt: `A school in Kuantan counts the rainy days in the monsoon season. How many rainy days were there in <b>November</b>?${RAIN}`, template: '{0} days', blanks: [{ answer: 20 }],
+    { id: 'a', level: 1, type: 'blanks', prompt: `A school in Kuantan counts the rainy days in the monsoon season. How many rainy days were there in <b>November</b>?${rain(false)}`, template: '{0} days', blanks: [{ answer: 20 }],
       hint: 'Find the top of the November bar. Then look left at the scale.', solution: ['The top of the November bar is level with 20.', 'There were <b>20</b> rainy days.'] },
     { id: 'b', level: 1, type: 'blanks', prompt: `How many <b>more</b> rainy days were there in December than in January?${RAIN}`, template: '{0} days', blanks: [{ answer: 15 }],
       hint: 'Read both bars first. Then subtract.', solution: ['December has 25 rainy days. January has 10.', '25 − 10 = <b>15</b> more days.'] },
