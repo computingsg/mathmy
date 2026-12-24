@@ -189,4 +189,5 @@ Gi asked that Sec 1–3 build in MOE's 21st Century Competencies framework (http
 - **Section links:** `js/lesson.js` draws the strip that stays in view (example, key idea, current question). They are buttons, not `#` links, because the router uses the part after `#`.
 - **Charts:** `bars` and `pie` in `js/content/chart.js` add "Read this chart as a table". Put in it only what the chart shows, never the answer: for a bar that ends between two lines, give `shown: { Tue: 'halfway between 40 and 50' }`. A chart with no scale or a wrong scale has no table.
 - **BM:** after changing a chart, run `node tools/i18n/chart_tables.mjs` and then `node tools/i18n/build.mjs`.
+- **Caching:** the live site keeps a script for up to 4 hours. When a change to a content file must show at once (a changed chart makes its BM text fall back to English until both are new), add or raise `?v=` on its import, on every import that leads to it, and in `index.html`.
 - **Narrow phones:** check 320, 360 and 390 px. Nothing should be wider than the screen.

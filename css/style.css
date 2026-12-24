@@ -451,6 +451,8 @@ input.blank.wide{width:12em}
 .q:focus,.section-title h2:focus{outline:3px solid var(--blue);outline-offset:4px}
 .data-table{margin-top:8px;font-size:16px}
 .data-table summary{cursor:pointer;font-weight:800;min-height:44px;display:flex;align-items:center;color:var(--lv-d)}
+.data-table summary::before{content:"▸";margin-right:8px}
+.data-table[open] summary::before{content:"▾"}
 /* Narrow screens: wide tables scroll inside their own box, and answers get a full row each */
 @media (max-width:560px){.q-art:has(>table),.q-prompt:has(>table){overflow-x:auto}}
 @media (max-width:350px){.opts{grid-template-columns:minmax(0,1fr)}}

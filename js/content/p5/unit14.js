@@ -1,6 +1,6 @@
 // P5 Unit 14 · Data Detective — original content, Malaysian context.
 // KSSR Year 5 Data Handling: mode, median, mean and range of ungrouped data; reading pie charts. t28 is KBAT.
-import { bars, pie } from '../chart.js';
+import { bars, pie } from '../chart.js?v=20261224c';
 
 const KUIH = bars([['Mon', 20], ['Tue', 30], ['Wed', 30], ['Thu', 40], ['Fri', 50]], { max: 60, step: 10, title: 'Kuih sold', label: 'Bar chart of kuih sold. Monday 20, Tuesday 30, Wednesday 30, Thursday 40, Friday 50.' });
 

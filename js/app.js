@@ -4,7 +4,7 @@ import { PARTS as P6_PARTS, UNITS as P6_UNITS } from './content/p6/catalog.js';
 import { PARTS as P3_PARTS, UNITS as P3_UNITS } from './content/p3/catalog.js';
 import { PARTS as P1_PARTS, UNITS as P1_UNITS } from './content/p1/catalog.js';
 import { PARTS as P2_PARTS, UNITS as P2_UNITS } from './content/p2/catalog.js';
-import { TOPICS } from './content/index.js';
+import { TOPICS } from './content/index.js?v=20261224c';
 import { fmt } from './format.js';
 // The ?v= makes returning visitors load a matching set of files. Change it everywhere (also in index.html) whenever one of these files changes.
 import { renderQuestion } from './engine.js?v=20261224b';

@@ -1,6 +1,6 @@
 // Unit 14 · Reading Data — original content, Malaysian context.
 // KSSR Year 4 Data Handling: pictographs and bar charts (build, read, solve problems), then judging a graph (KBAT).
-import { bars, pictograph, grid } from './chart.js';
+import { bars, pictograph, grid } from './chart.js?v=20261224c';
 
 const SALES = [['nasi lemak', 40], ['satay', 70], ['karipap', 55], ['cendol', 35]];
 const RAIN = bars([['Oct', 15], ['Nov', 20], ['Dec', 25], ['Jan', 10]], { max: 30, step: 5, title: 'Rainy days', label: 'Bar chart of rainy days. October 15, November 20, December 25, January 10.' });
