@@ -18,8 +18,9 @@ C['t28/f'] = [i for i, x in enumerate([t == max(m, t, w, h), w == 3 * h, 2 * m =
 C['t28/g'] = [(140 - 100) // (120 - 100), 140 - 120]; C['t28/h'] = [120 // 20, 140 // 20]; C['t28/i'] = [40 + 3 * (50 - 40)]
 C['t29/a'] = [20 - 14]; C['t29/b'] = [next(n for n in range(1, 99) if 9 * n >= 45)]; C['t29/c'] = [1]
 C['t29/d'] = [25 + 10, 18 + 4, 35 - 22]; C['t29/e'] = [2 if 30 - 8 - 12 == 15 - 5 else -1]; C['t29/f'] = [500 - 220 - 180]
-C['t29/g'] = [40 + 15 - 22 - 8]; C['t29/h'] = [max(s for s in range(26) if 6 * (25 - s) >= 90)]
+C['t29/g'] = [next(n for n, (was, change, now) in enumerate([(40, 15, 55), (55, -22, 43), (43, -8, 35)], 2) if was + change != now), 40 + 15 - 22 - 8]; C['t29/h'] = [max(s for s in range(26) if 6 * (25 - s) >= 90)]
 C['t29/i'] = [n for n in range(100) if 18 + 4 * n == 6 + 7 * n]
+C['t29/j'] = [10 + 5 * 10 - 5, next(n for n in range(2, 99) if 10 + 10 * n - 5 >= 60)]
 r5 = lambda x: (D(x) / D('0.05')).quantize(D(1), ROUND_HALF_UP) * D('0.05')
 C['t30/a'] = [D(10) / 4]; C['t30/b'] = [50 - D('12.30') - D('8.70')]; C['t30/c'] = [2]
 C['t30/d'] = [0 if D('9.00') / 6 < D('6.40') / 4 else 1]; C['t30/e'] = [r5('7.43'), r5('12.61')]

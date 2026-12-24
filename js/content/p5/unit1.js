@@ -41,7 +41,7 @@ function kuehBoxes(full, left) {
 const t01 = {
   id: 'p5t01',
   title: 'Whole Parts and Decimal Parts',
-  intro: 'How many <b>full</b> boxes? How many <b>whole</b> metres? Some questions only care about the whole-number part of an answer. Meet two special brackets that split any number into its whole part and its decimal part.',
+  intro: 'How many <b>full</b> boxes? How many <b>whole</b> metres? Some questions only care about the whole-number part of an answer. Meet two special brackets that split a number into its whole part and its decimal part. On this page, every number is <b>zero or more</b>.',
   skills: ['Decimals', 'Whole part [x]', 'Decimal part {x}'],
   img: { src: 'img/p5/t01-banner.webp', alt: 'Pupils queuing to board yellow school buses for an excursion while a teacher counts them' },
   explore: {
@@ -55,13 +55,13 @@ const t01 = {
         art: () => `<table class="tbl"><thead><tr><th>Number</th><th>Rounded to a whole number</th><th>Whole part [x]</th><th>Decimal part {x}</th></tr></thead><tbody>
           <tr><td>3.3</td><td>3</td><td class="hl">3</td><td>0.3</td></tr><tr><td>9.86</td><td>10</td><td class="hl">9</td><td>0.86</td></tr>
           <tr><td>0.76</td><td>1</td><td class="hl">0</td><td>0.76</td></tr><tr><td>7</td><td>7</td><td class="hl">7</td><td>0</td></tr></tbody></table>` },
-      { who: 'chloe', text: 'And the curly bracket keeps only the bit <b>after</b> the decimal point: ' + D('9.86') + ' = 0.86. So any number = whole part + decimal part: 9.86 = 9 + 0.86.', art: () => wholeDecLine(9.86, 8, 11, 'x') },
+      { who: 'chloe', text: 'And the curly bracket keeps only the bit <b>after</b> the decimal point: ' + D('9.86') + ' = 0.86. So a number = whole part + decimal part: 9.86 = 9 + 0.86.', art: () => wholeDecLine(9.86, 8, 11, 'x') },
       { who: 'arjun', text: 'For the ondeh-ondeh, ' + D('8.333…') + ' = 0.333… of a box. 0.333… × 6 = <b>2 ondeh-ondeh</b> left over, the same as the remainder of 50 ÷ 6!' },
       { who: 'aisyah', mood: 'think', text: 'But if Nek wants <b>every</b> ondeh-ondeh in a box, we need 8 full boxes <b>plus 1 more</b> for the 2 extras: <b>9 boxes</b>. "How many full?" and "how many needed?" are different questions!' },
     ],
   },
   keys: [
-    { title: 'Whole part ' + W('x'), text: 'The biggest whole number that is <b>not more than</b> x. Just drop the decimal part: ' + W('6.95') + ' = 6, ' + W('0.4') + ' = 0, ' + W('12') + ' = 12.' },
+    { title: 'Whole part ' + W('x'), text: 'The whole part tells us how many <b>complete ones</b> there are. It is the biggest whole number that is <b>not more than</b> x. When x is zero or more, just drop the decimal part: ' + W('6.95') + ' = 6, ' + W('0.4') + ' = 0, ' + W('12') + ' = 12.' },
     { title: 'Decimal part ' + D('x'), text: D('x') + ' = x − ' + W('x') + '. It is always at least 0 and less than 1: ' + D('6.95') + ' = 0.95, ' + D('12') + ' = 0.' },
     { title: 'Not the same as rounding', text: 'Rounding can go up (6.95 → 7). The whole part never goes up. "How many <b>full</b>?" uses ' + W('x') + '. "How many <b>needed</b>?" is ' + W('x') + ' + 1 when there is something left over.' },
     { title: 'Work inside first', text: 'Calculate inside the brackets before taking the part: ' + W('2.5 + 3.7') + ' = ' + W('6.2') + ' = 6, but ' + W('2.5') + ' + ' + W('3.7') + ' = 2 + 3 = 5.' },
@@ -113,7 +113,7 @@ const t01 = {
       hint: 'Call the whole part n. Then 2 × ' + D('x') + ' = 7.4 − n. Since ' + D('x') + ' is between 0 and 1, 2 × ' + D('x') + ' must be at least 0 and less than 2. Which whole numbers n make that true?',
       solution: ['Let n = ' + W('x') + '. Then 2 × ' + D('x') + ' = 7.4 − n.', '0 ≤ ' + D('x') + ' &lt; 1, so 0 ≤ 7.4 − n &lt; 2. Only n = 6 or n = 7 work.', 'n = 6: 2 × ' + D('x') + ' = 1.4, so ' + D('x') + ' = 0.7 and x = <b>6.7</b>.', 'n = 7: 2 × ' + D('x') + ' = 0.4, so ' + D('x') + ' = 0.2 and x = <b>7.2</b>.', 'Check: 6 + 2 × 0.7 = 7.4 ✓ and 7 + 2 × 0.2 = 7.4 ✓'] },
   ],
-  adult: '<b>KSSR link:</b> builds on KSSR Mathematics Year 4–5 decimals, division with remainder and rounding to the nearest whole number. The brackets themselves are <b>Enrichment (KBAT)</b>, beyond the KSSR Year 5 content: [x] is the <i>floor function</i>, usually written ⌊x⌋ and met properly in secondary school (Form) and beyond. Here we only use positive numbers.<br><b>Why it matters:</b> real-life "or part thereof" rules (car-park charges, e-hailing and taxi fares, postage) and "how many full boxes / how many buses" problems are exactly this idea.<br><b>Common mistakes:</b> treating [x] as rounding ([6.8] is 6, not 7); taking the whole part of each term instead of working inside first ([2.6 × 3] ≠ 3 × [2.6]); forgetting the "+1" when asked how many are <i>needed</i>.<br><b>Tip:</b> link {x} back to the remainder: for 50 ÷ 6, {8.333…} × 6 = 2, the remainder.',
+  adult: '<b>KSSR link:</b> builds on KSSR Mathematics Year 4–5 decimals, division with remainder and rounding to the nearest whole number. The brackets themselves are <b>Enrichment (KBAT)</b>, beyond the KSSR Year 5 content: [x] is the <i>floor function</i>, usually written ⌊x⌋ and met properly in secondary school (Form) and beyond. Here every number is <b>zero or more</b>, and only then does "drop the decimal part" always give [x]. For negative numbers the two ideas differ: dropping the decimal part of −2.3 gives −2, but the floor is ⌊−2.3⌋ = −3, because the decimal part must be at least 0 (−2.3 = −3 + 0.7). There is no need to teach this in Year 5.<br><b>Why it matters:</b> real-life "or part thereof" rules (car-park charges, e-hailing and taxi fares, postage) and "how many full boxes / how many buses" problems are exactly this idea.<br><b>Common mistakes:</b> treating [x] as rounding ([6.8] is 6, not 7); taking the whole part of each term instead of working inside first ([2.6 × 3] ≠ 3 × [2.6]); forgetting the "+1" when asked how many are <i>needed</i>.<br><b>Tip:</b> link {x} back to the remainder: for 50 ÷ 6, {8.333…} × 6 = 2, the remainder.',
 };
 
 export default { p5t01: t01 };

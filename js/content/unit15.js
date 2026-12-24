@@ -10,7 +10,7 @@ const t29 = {
   skills: ['Keep a money record', 'Plan savings for a goal', 'Put needs before wants'],
   img: { src: 'img/p4/t29-banner.webp', alt: 'A family sits around a kitchen table with a coin tin, a notebook and a pot of tea.' },
   explore: {
-    setup: 'Wei Ming wants a badminton racket that costs <b>RM60</b>. He gets <b>RM25</b> pocket money every week and spends <b>RM15</b> on food at school. How many weeks must he save?',
+    setup: 'Wei Ming wants a badminton racket that costs <b>RM60</b>. He gets <b>RM25</b> pocket money every week and spends <b>RM15</b> on food at school. His tabung is empty now. How many weeks must he save?',
     img: { src: 'img/p4/t29-explore.webp', alt: 'Wei Ming drops a coin into a hen-shaped clay tabung, with a badminton shuttlecock on the table beside him.' },
     steps: [
       { who: 'weiming', mood: 'think', text: 'RM60 is so much. I will never have it!' },
@@ -23,7 +23,7 @@ const t29 = {
   },
   keys: [
     { title: 'Saving', text: 'Saving = money in − money out.' },
-    { title: 'How long?', text: 'Weeks needed = goal ÷ saving each week.' },
+    { title: 'How long?', text: 'Take away what you have already saved. Then divide by the saving each week. If there is a remainder, save one more week.' },
     { title: 'Needs first', text: 'Pay for what you need, save a little, then think about wants.' },
     { title: 'Write it down', text: 'A record shows where your money goes.' },
   ],
@@ -40,14 +40,16 @@ const t29 = {
       hint: 'How much is left after the exercise books and the bus card?', solution: ['8 + 12 = 20, and 30 − 20 = RM10 left.', 'The toy costs RM15, and 15 − 10 = 5. <b>No, she needs RM5 more.</b>'] },
     { id: 'f', level: 2, type: 'blanks', prompt: 'Encik Rahim plans <b>RM500</b> for Hari Raya: <b>RM220</b> for food, <b>RM180</b> for clothes, and the rest for duit raya. How much is for duit raya?', template: 'RM{0}', blanks: [{ answer: 100 }],
       hint: 'Add food and clothes. Take the total away from RM500.', solution: ['220 + 180 = 400.', '500 − 400 = <b>RM100</b> for duit raya.'] },
-    { id: 'g', level: 2, type: 'blanks', think: 'error', prompt: `Suresh made a mistake in the last line of his record. What should the last balance be?${grid(['What happened', 'RM', 'Balance (RM)'], ['start', '', 40], ['birthday gift', '+15', 55], ['school trip', '−22', 33], ['snacks', '−8', 30])}`, template: 'RM{0}', blanks: [{ answer: 25 }],
-      hint: 'Start from the line before: RM33. What happens next?', solution: ['40 + 15 = 55 ✓ and 55 − 22 = 33 ✓.', '33 − 8 = <b>RM25</b>, not RM30.'] },
+    { id: 'g', level: 2, type: 'blanks', think: 'error', prompt: `Suresh made one mistake when he worked out his balances. Check each line. Which line is the <b>first</b> with a wrong balance? What should the <b>last</b> balance be?${grid(['Line', 'What happened', 'RM', 'Balance (RM)'], [1, 'start', '', 40], [2, 'birthday gift', '+15', 55], [3, 'school trip', '−22', 43], [4, 'snacks', '−8', 35])}`, template: 'first wrong line: {0}<br>last balance: RM{1}', blanks: [{ answer: 3 }, { answer: 25 }],
+      hint: 'For each line, start from the balance in the line before. Then add or subtract.', solution: ['Line 2: 40 + 15 = 55 ✓. Line 3: 55 − 22 = 33, not 43 ✗. The mistake starts in line <b>3</b>.', 'Line 4 starts from the wrong balance, so it is wrong too. It should be 33 − 8 = <b>RM25</b>.'] },
     { id: 'h', level: 3, type: 'blanks', prompt: 'Aisyah wants to save <b>RM90</b> in <b>6 weeks</b> for a school camp. She gets <b>RM25</b> a week. What is the <b>most</b> she can spend each week?', template: 'RM{0}', blanks: [{ answer: 10 }],
       hint: 'First find how much she must save each week.', solution: ['She must save 90 ÷ 6 = RM15 a week.', '25 − 15 = <b>RM10</b> is the most she can spend.'] },
     { id: 'i', level: 3, type: 'blanks', prompt: 'Hafiz has <b>RM18</b> in his tabung and saves <b>RM4</b> a week. Mei Ling has <b>RM6</b> and saves <b>RM7</b> a week. After how many weeks do they have the <b>same amount</b>?', template: '{0} weeks', blanks: [{ answer: 4 }],
       hint: 'How much more does Hafiz have now? How much of that gap does Mei Ling close each week?', solution: ['The gap is 18 − 6 = RM12. Mei Ling closes 7 − 4 = RM3 of it each week.', '12 ÷ 3 = <b>4</b> weeks. Check: 18 + 16 = 34 and 6 + 28 = 34 ✓.'] },
+    { id: 'j', level: 3, type: 'blanks', prompt: 'Wei Ming starts again with <b>RM10</b> in his tabung. He saves <b>RM10</b> every week, but in week 2 he must take out <b>RM5</b> to replace a lost shuttlecock. How much is in the tabung at the end of <b>week 5</b>? The racket costs <b>RM60</b>. At the end of which week can he first buy it?', template: 'end of week 5: RM{0}<br>he can buy it at the end of week {1}', blanks: [{ answer: 55 }, { answer: 6 }],
+      hint: 'Write the balance at the end of each week. Remember the RM5 in week 2.', solution: ['End of week 1: RM20. Week 2: 20 + 10 − 5 = RM25. Then RM35, RM45 and <b>RM55</b> at the end of week 5.', 'RM55 is still RM5 short, so he needs one more week. At the end of week <b>6</b> he has RM65: enough for the racket, with RM5 left.'] },
   ],
-  adult: '<b>Curriculum link:</b> KSSR Mathematics Year 4, Money (standards 3.3 and 3.4: plan a budget, keep a record of savings and spending, put needs before wants). Questions h and i are KBAT.<br><b>Common mistakes:</b> dividing the goal by the pocket money instead of by the saving; forgetting money already saved.<br><b>Tip:</b> give your child a small notebook and keep a real savings and spending record together for two weeks.',
+  adult: '<b>Curriculum link:</b> KSSR Mathematics Year 4, Money (standards 3.3 and 3.4: plan a budget, keep a record of savings and spending, put needs before wants). Questions h, i and j are KBAT.<br><b>Common mistakes:</b> dividing the goal by the pocket money instead of by the saving; forgetting money already saved; mixing up the <b>balance</b> (all the money there now) with the <b>saving</b> (what is added each week).<br><b>Ask:</b> in question g, why is line 4 wrong too, although 43 − 8 = 35 is correct?<br><b>Tip:</b> at home, keep a savings and spending record together for two weeks. In class, use made-up amounts, so that no child has to share family money matters.',
 };
 
 // ---------- t30 · Smart spending ----------

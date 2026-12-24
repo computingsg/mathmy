@@ -432,3 +432,8 @@ input.blank.wide{width:12em}
 /* half a counter in a pictograph */
 .half{display:inline-block;width:.6em;height:1.2em;border-radius:1.2em 0 0 1.2em;background:#f7921e;vertical-align:-.25em}
 @media (max-width:400px){.brand-text small{white-space:normal;line-height:1.15}}
+/* Very narrow phones: the menu moves to its own row, so the language switch is never cut off */
+@media (max-width:359px){
+  .topbar{flex-wrap:wrap}.topnav{width:100%;justify-content:space-between;margin-left:0}
+  .q .tbl{font-size:15px}.q .tbl td,.q .tbl th{padding:5px 6px}
+}
