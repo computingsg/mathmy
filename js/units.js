@@ -2,7 +2,7 @@
 // A bare number is always fine. A typed unit must be the one the answer box asks for:
 // the unit is read from the text printed next to the box, or from `unit` on the blank.
 // Names are in English and Bahasa Melayu, so a pupil can type either in both versions of the page.
-import { t } from './i18n.js?v=20261224';
+import { t } from './i18n.js?v=20261224b';
 
 export const UNITS = {
   RM: ['rm', 'ringgit'], sen: ['sen', 'cent', 'cents', '¢'], $: ['$', 'dollar', 'dollars', 'dolar'], baht: ['baht'], '%': ['%', 'percent', 'per cent', 'peratus'],
@@ -40,11 +40,10 @@ export function splitUnit(raw) {
   return { num: m[1], unit: known || '', word: known ? '' : word, typed: word };
 }
 
-const plain = s => s.replace(/<sup>([23])<\/sup>/g, (_, p) => (p === '2' ? '²' : '³')).replace(/<[^>]*>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&[a-z]+;/g, ' ')
+const plain = s => s.replace(/\s+/g, ' ').replace(/ ?<br *\/?> ?/g, '\n').replace(/<sup>([23])<\/sup>/g, (_, p) => (p === '2' ? '²' : '³')).replace(/<[^>]*>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&[a-z]+;/g, ' ')
   .replace(/\[\[\w:([^\]]*)\]\]/g, '$1').replace(/\*\*/g, '');
-// Words that look like a unit but are not: "f = {0} g = {1}" (letters), "five {0}s" (plural), BM "Min: {1}" (mean), "hari bulan" (date), "Hari Ahad" (Sundays).
+// Words that look like a unit but are not: "five {0}s" (plural), BM "Min: {1}" (mean), "hari bulan" (date), "Hari Ahad" (Sundays).
 const NOT_UNIT = /^(?:s\b|\s*min\s*:|\s*hari (?:bulan|ahad))/;
-const isLetter = (before, after) => /=\s*$/.test(before) && /^\s*[a-z]\s*=/.test(after);
 // Every unit named in the question itself: "How many kg?" with nothing printed beside the box.
 function unitsAsked(prompt) {
   const s = tidy(plain(String(prompt ?? '')));
@@ -57,7 +56,8 @@ export function boxContext(q) {
   toks.forEach((t, k) => {
     const prevEnd = k ? toks[k - 1].index + toks[k - 1][0].length : 0;
     const before = plain(tpl.slice(prevEnd, t.index)), after = plain(tpl.slice(t.index + t[0].length, toks[k + 1]?.index ?? tpl.length));
-    const text = tidy(after), w = !NOT_UNIT.test(text) && !isLetter(before, text) && text.match(/^\s*([a-z°¢²³/%]+)/);
+    // Only a word right beside the box can be its unit: after a wide gap comes the next box's label ("g = ").
+    const text = tidy(after.split('\n')[0]), w = !NOT_UNIT.test(text) && text.match(/^\s?([a-z°¢²³/%]+)/);
     const unit = /RM\s*$/.test(before) ? 'RM' : (w && ALIAS.get(w[1])) || '';
     for (const i of t[1].split(',')) out[+i] = { before, after, asked, unit: q.blanks?.[i]?.unit ?? unit };
   });

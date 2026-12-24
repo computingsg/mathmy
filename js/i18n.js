@@ -176,6 +176,7 @@ export const MS = {
   "Let's Explore": 'Jom Teroka',
   'Remember': 'Ingat',
   'Practise': 'Latihan',
+  'On this page': 'Pada halaman ini', 'Example': 'Contoh', 'Key idea': 'Idea utama',
   'Next step ▶': 'Langkah seterusnya ▶',
   'Show all': 'Tunjuk semua',
   'Step {0} of {1}': 'Langkah {0} daripada {1}',

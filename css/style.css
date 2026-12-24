@@ -438,3 +438,19 @@ input.blank.wide{width:12em}
   .topbar{flex-wrap:wrap}.topnav{width:100%;justify-content:space-between;margin-left:0}
   .q .tbl{font-size:15px}.q .tbl td,.q .tbl th{padding:5px 6px}
 }
+
+/* Lesson pages: a strip of section links stays in view, and the site header scrolls away to leave room */
+.in-lesson .topbar{position:relative}
+.lesson-nav{position:sticky;top:0;z-index:15;display:flex;gap:6px;overflow-x:auto;margin:0 0 16px;padding:8px;background:var(--paper);border-radius:0 0 26px 8px;box-shadow:0 3px 10px rgba(83,45,20,.16)}
+.lesson-nav button{flex:none;min-height:44px;padding:6px 12px;border:2px solid transparent;border-radius:var(--leafcut-s);background:none;color:var(--ink);font:800 16px var(--font)}
+.lesson-nav button:hover{background:var(--lv-l)}
+.lesson-nav button[aria-current]{background:var(--lv-l);color:var(--lv-d);border-color:var(--lv)}
+.lesson-nav .now{margin-left:auto;background:var(--lv);color:var(--wax)}
+.lesson-nav .now:hover{background:var(--lv-d)}
+.in-lesson .q,.in-lesson .section{scroll-margin-top:76px}
+.q:focus,.section-title h2:focus{outline:3px solid var(--blue);outline-offset:4px}
+.data-table{margin-top:8px;font-size:16px}
+.data-table summary{cursor:pointer;font-weight:800;min-height:44px;display:flex;align-items:center;color:var(--lv-d)}
+/* Narrow screens: wide tables scroll inside their own box, and answers get a full row each */
+@media (max-width:560px){.q-art:has(>table),.q-prompt:has(>table){overflow-x:auto}}
+@media (max-width:350px){.opts{grid-template-columns:minmax(0,1fr)}}

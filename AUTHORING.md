@@ -183,3 +183,10 @@ Gi asked that Sec 1–3 build in MOE's 21st Century Competencies framework (http
 - **Labels:** a screen reader hears the question number, the blank's `label` (or the words before the box) and the unit. Give a blank a `label` when the words before it do not name the quantity.
 - **Tries:** only a wrong value uses up a try. An equal but unsimplified fraction, another unit, a zero denominator or an unreadable answer gets its own message.
 - **After changing a file that is imported with `?v=`** (engine, store, marking, units, i18n): change the date in every import that carries it (`grep -rn "?v=" js index.html`), or returning visitors may get a mix of old and new files.
+
+## 17. Lesson pages: section links and chart tables (added 2026-12-24)
+
+- **Section links:** `js/lesson.js` draws the strip that stays in view (example, key idea, current question). They are buttons, not `#` links, because the router uses the part after `#`.
+- **Charts:** `bars` and `pie` in `js/content/chart.js` add "Read this chart as a table". Put in it only what the chart shows, never the answer: for a bar that ends between two lines, give `shown: { Tue: 'halfway between 40 and 50' }`. A chart with no scale or a wrong scale has no table.
+- **BM:** after changing a chart, run `node tools/i18n/chart_tables.mjs` and then `node tools/i18n/build.mjs`.
+- **Narrow phones:** check 320, 360 and 390 px. Nothing should be wider than the screen.

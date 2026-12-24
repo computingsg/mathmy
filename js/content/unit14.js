@@ -5,8 +5,8 @@ import { bars, pictograph, grid } from './chart.js';
 const SALES = [['nasi lemak', 40], ['satay', 70], ['karipap', 55], ['cendol', 35]];
 const RAIN = bars([['Oct', 15], ['Nov', 20], ['Dec', 25], ['Jan', 10]], { max: 30, step: 5, title: 'Rainy days', label: 'Bar chart of rainy days. October 15, November 20, December 25, January 10.' });
 const SATAY = pictograph([['Friday', '🍢🍢🍢🍢'], ['Saturday', '🍢🍢🍢🍢🍢🍢'], ['Sunday', '🍢🍢🍢🍢🍢']], '🍢 = 20 sticks of satay');
-const BOOKS = bars([['Amanah', 60], ['Bestari', 90], ['Cekal', 40]], { max: 100, step: 20, title: 'Books read', label: 'Bar chart of books read. The Amanah bar reaches 60. The Bestari bar stops halfway between 80 and 100. The Cekal bar reaches 40.' });
-const CANS = bars([['Mon', 30], ['Tue', 45], ['Wed', 20], ['Thu', null]], { max: 50, step: 10, title: 'Cans collected', label: 'Bar chart of cans collected. Monday 30, Tuesday halfway between 40 and 50, Wednesday 20, Thursday unknown.' });
+const BOOKS = bars([['Amanah', 60], ['Bestari', 90], ['Cekal', 40]], { max: 100, step: 20, title: 'Books read', shown: { Bestari: 'halfway between 80 and 100' }, label: 'Bar chart of books read. The Amanah bar reaches 60. The Bestari bar stops halfway between 80 and 100. The Cekal bar reaches 40.' });
+const CANS = bars([['Mon', 30], ['Tue', 45], ['Wed', 20], ['Thu', null]], { max: 50, step: 10, title: 'Cans collected', shown: { Tue: 'halfway between 40 and 50' }, label: 'Bar chart of cans collected. Monday 30, Tuesday halfway between 40 and 50, Wednesday 20, Thursday unknown.' });
 const BADSCALE = bars([['Ali', 10], ['Mei', 20], ['Raj', 30]], { max: 40, step: 10, title: 'Goals', ticks: [0, 10, 20, 40, 50], label: 'Bar chart with the scale marked 0, 10, 20, 40, 50 at equal gaps.' });
 
 // ---------- t27 · Pictographs and bar charts ----------

@@ -127,6 +127,12 @@ for (const [tid, t] of Object.entries(TOPICS)) for (const [p, s] of walk(t, '', 
   o[last] = e[1];
 }
 unitBoxes('ms');
+// words on the next line, the next box's label and a plural s are not the unit of a box
+for (const [tpl, want] of [['{0} cm<br>{1} kg', ['cm', 'kg']], ['Length = {0}<br>m = {1}', ['', '']], ['Kos:<br>RM{0}', ['RM']],
+  ['f = {0} &nbsp;&nbsp; g = {1}', ['', '']], ['five {0}s', ['']], ['{0} s', ['s']], ['{0} m³ = {1} L', ['m³', 'l']], ['Mod: {0} Min: {1}', ['', '']], ['{0} hari bulan', ['']]]) {
+  const got = boxContext({ template: tpl, blanks: [{}, {}] }).map(c => c.unit);
+  if (got.join() !== want.join()) { bad++; console.log(`FAIL unit beside the box: ${tpl} gave ${got}`); }
+}
 // ----- saved progress: opening a solution is not solving, and a reload changes nothing -----
 {
   const topic = { id: 'T', practice: 'abcdefghi'.split('').map(id => ({ id, type: 'blanks' })) };

@@ -4,9 +4,14 @@ import { svg, ink as INK } from '../art.js';
 const F = 'font-family="Nunito, sans-serif" font-weight="800"';
 const COL = ['#4aa8ff', '#ff6b5b', '#3dbb6b', '#f2a516', '#7b61ff'];
 
+// The numbers behind a chart, as a table the reader can open. It holds only what the chart shows, never a worked answer.
+// After changing it, run tools/i18n/chart_tables.mjs so that the BM charts get the same table.
+export const dataTable = (title, rows, note = '') => `<details class="data-table"><summary>Read this chart as a table</summary><table class="tbl"><thead><tr><th scope="col"></th><th scope="col">${title}</th></tr></thead><tbody>${rows.map(([n, v]) => `<tr><th scope="row">${n}</th><td>${v}</td></tr>`).join('')}</tbody></table>${note ? `<p>${note}</p>` : ''}</details>`;
+
 // Vertical bar chart. rows: [name, value or null for "?"]. The scale runs from `from` to `max` in steps of `step`.
-// scale: false hides the numbers; ticks: replaces them with other (wrong) numbers.
-export function bars(rows, { max, step, from = 0, title = '', label = '', scale = true, ticks = null }) {
+// scale: false hides the numbers; ticks: replaces them with other (wrong) numbers. Neither has a table.
+// shown: { name: words } says in the table what a pupil must read off for a bar that ends between two lines.
+export function bars(rows, { max, step, from = 0, title = '', label = '', scale = true, ticks = null, shown = {} }) {
   const L = 48, T = 34, H = 170, gap = 66, W = L + rows.length * gap + 14, y = v => T + H - (v - from) / (max - from) * H;
   let g = title ? `<text x="${W / 2}" y="17" text-anchor="middle" ${F} font-size="14" fill="${INK}">${title}</text>` : '';
   for (let v = from, i = 0; v <= max; v += step, i++) {
@@ -21,7 +26,8 @@ export function bars(rows, { max, step, from = 0, title = '', label = '', scale 
     g += `<text x="${x + w / 2}" y="${T + H + 19}" text-anchor="middle" ${F} font-size="13" fill="${INK}">${n}</text>`;
   });
   g += `<path d="M${L} ${T - 6}V${T + H}H${W - 4}" fill="none" stroke="${INK}" stroke-width="2.5"/>`;
-  return svg(`0 0 ${W} ${T + H + 28}`, g, label, `style="display:block;width:100%;max-width:${W * 1.15}px;margin:10px 0"`);
+  return svg(`0 0 ${W} ${T + H + 28}`, g, label, `style="display:block;width:100%;max-width:${W * 1.15}px;margin:10px 0"`)
+    + (scale && !ticks ? dataTable(title, rows.map(([n, v]) => [n, shown[n] ?? v ?? '?']), from ? `The scale starts at ${from} and goes up in steps of ${step}.` : '') : '');
 }
 
 // Pictograph: rows of [name, symbols as one string]; key = the sentence under it.
@@ -55,5 +61,6 @@ export function pie(slices, { title = '', label = '' } = {}) {
     if (sub) g += `<text x="${lx}" y="${ly + 13}" text-anchor="${side}" ${F} font-size="13" fill="${INK}">${sub}</text>`;
     a += deg;
   });
-  return svg('0 0 340 232', g, label, 'style="display:block;width:100%;max-width:390px;margin:10px 0"');
+  return svg('0 0 340 232', g, label, 'style="display:block;width:100%;max-width:390px;margin:10px 0"')
+    + (slices.every(s => s[2]) ? dataTable(title, slices.map(([n, , sub]) => [n, sub])) : '');
 }
