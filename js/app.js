@@ -14,8 +14,10 @@ import { sectionNav, clearSectionNav } from './lesson.js?v=20261229a';
 import * as A from './art.js';
 import { wau, bunga, canting } from './batik.js';
 import { mountNumberNote } from './numbers.js?v=20261229a';
+import { mountWide } from './wide.js?v=20261229c';
 
 const main = document.getElementById('main');
+mountWide(main, tr);
 const SITE = 'MY Maths Thinkers';
 
 // Levels: #/ is the all-levels index; each level has its own home (#/p1 … #/p6). Topic links (#/t/id) work from anywhere.
