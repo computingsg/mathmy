@@ -5,7 +5,7 @@
 //  - Topic content: js/i18n/ms/<level>.json (built by tools/i18n/build.mjs), applied to a topic just before it is shown.
 //    Each entry is "<topicId>|<path>": [hash of the English, BM]; a stale or missing entry leaves the English in place.
 //  - Words inside drawings: js/i18n/ms/labels.json (English label → Malay), applied at the same time by js/labels.js.
-import { labelTopic } from './labels.js?v=20261228a';
+import { labelTopic } from './labels.js?v=20261228b';
 import { walk, hash } from './walk.js';
 
 const KEY = 'mmt-lang';
@@ -65,7 +65,7 @@ export async function translateCatalogs(levels) {
 // ---------- topic content ----------
 const files = {};
 const done = new Set();
-const loadLevel = level => (files[level] ||= fetch(`js/i18n/ms/${level}.json`)
+const loadWords = id => (files[id] ||= fetch(`js/i18n/ms/topics/${id}.json`)
   .then(r => (r.ok ? r.json() : {})).catch(() => ({})));
 const loadLabels = () => (files.labels ||= fetch('js/i18n/ms/labels.json')
   .then(r => (r.ok ? r.json() : {})).catch(() => ({})));
@@ -77,11 +77,10 @@ function setAt(obj, path, val) {
   if (typeof o[ks[ks.length - 1]] === 'string') o[ks[ks.length - 1]] = val;
 }
 // Swap the BM into one topic object (once). Resolves quietly to English if the file is missing.
-export async function translateTopic(id, topic, level) {
-  if (!isMs || !topic || done.has(id)) return;
-  let map = {};
-  try { map = (await loadLevel(level)) || {}; } catch { map = {}; }
-  const labels = await loadLabels();
+// `loading` is the promise of the topic, so that the topic and its words download at the same time.
+export async function translateTopic(id, loading) {
+  if (!isMs || done.has(id)) return;
+  const [topic, map, labels] = await Promise.all([loading, loadWords(id), loadLabels()]);
   if (done.has(id)) return;
   for (const [p, s] of walk(topic, '', [])) {
     const e = map[id + '|' + p];
@@ -110,6 +109,8 @@ export const MS = {
   'Choose a year': 'Pilih tahun',
   'All years': 'Semua tahun',
   'Loading…': 'Sedang dimuatkan…',
+  'This page did not load. Check the internet connection, then try again.': 'Halaman ini tidak dapat dimuatkan. Semak sambungan internet, kemudian cuba lagi.',
+  'Try again': 'Cuba lagi',
   // lists
   'Coming soon': 'Akan datang',
   'Extra challenge': 'Cabaran tambahan',

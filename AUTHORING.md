@@ -183,6 +183,7 @@ Gi asked that Sec 1–3 build in MOE's 21st Century Competencies framework (http
 - **Labels:** a screen reader hears the question number, the blank's `label` (or the words before the box) and the unit. Give a blank a `label` when the words before it do not name the quantity.
 - **Tries:** only a wrong value uses up a try. An equal but unsimplified fraction, another unit, a zero denominator or an unreadable answer gets its own message.
 - **After changing a file that is imported with `?v=`** (engine, store, marking, units, i18n): change the date in every import that carries it (`grep -rn "?v=" js index.html`), or returning visitors may get a mix of old and new files.
+- **After adding, moving or renaming a topic, a question id or a topic picture:** run `node tools/summary.mjs`. The site first loads only `js/content/summary.js` (topic ids, question ids, pictures) and fetches a topic's own unit file when a pupil opens it (`js/content/load.js`). `tests.mjs` fails while the summary is out of date. The local words are built the same way, one file per topic, in `js/i18n/ms/topics/`.
 
 ## 17. Lesson pages: section links and chart tables (added 2026-12-24)
 

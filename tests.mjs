@@ -120,7 +120,7 @@ const unitBoxes = lang => {
   }
 };
 unitBoxes('en');
-const ms = Object.assign({}, ...fs.readdirSync(new URL('./js/i18n/ms/', import.meta.url)).map(f => JSON.parse(fs.readFileSync(new URL('./js/i18n/ms/' + f, import.meta.url), 'utf8'))));
+const ms = Object.assign({}, ...fs.readdirSync(new URL('./js/i18n/ms/topics/', import.meta.url)).map(f => JSON.parse(fs.readFileSync(new URL('./js/i18n/ms/topics/' + f, import.meta.url), 'utf8'))));
 for (const [tid, t] of Object.entries(TOPICS)) for (const [p, s] of walk(t, '', [])) {
   const e = ms[tid + '|' + p]; if (!e || e[0] !== hash(s)) continue;
   const ks = p.split('.'), last = ks.pop(), o = ks.reduce((x, k) => x[k], t);
@@ -154,6 +154,11 @@ for (const [tpl, want] of [['{0} cm<br>{1} kg', ['cm', 'kg']], ['Length = {0}<br
   is('old redone', [getQ('T', 'd').status, topicScore(topic).helped], ['later', 3]);
   noteSolved('T', 'd'); is('old redone, solved again', [getQ('T', 'd').status, getQ('T', 'd').help], ['later', 'solution']);
   resetAll();
+}
+// ----- the browser loads one topic at a time: its list of topics is up to date, and each topic arrives whole -----
+{
+  const { execFileSync } = await import('child_process');
+  try { execFileSync(process.execPath, [new URL('./tools/summary.mjs', import.meta.url).pathname, '--check']); } catch (e) { bad++; console.log('FAIL', String(e.stdout || e).trim()); }
 }
 console.log(`${n} questions checked, ${bad} problems`);
 process.exit(bad ? 1 : 0);
