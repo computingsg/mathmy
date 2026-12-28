@@ -5,8 +5,9 @@ const S = `stroke="${INK}" stroke-width="3" stroke-linejoin="round" stroke-linec
 let uid = 0;
 const limb = (d, c, w = 10) => `<path d="${d}" fill="none" stroke="${INK}" stroke-width="${w + 5}" stroke-linecap="round"/><path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round"/>`;
 const id = p => `${p}${++uid}`;
+// Without a label the drawing is decoration, and screen readers skip it.
 export const svg = (vb, inner, label = '', extra = '') =>
-  `<svg viewBox="${vb}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${label}" ${extra}>${label ? `<title>${label}</title>` : ''}${inner}</svg>`;
+  `<svg viewBox="${vb}" xmlns="http://www.w3.org/2000/svg" ${label ? `role="img" aria-label="${label}"` : 'aria-hidden="true"'} ${extra}>${label ? `<title>${label}</title>` : ''}${inner}</svg>`;
 
 /* ---------------- Rimau the Malayan tiger cub (mascot) — orange with stripes, Jalur Gemilang scarf ---------------- */
 const LN = { mane: '#e8801f', maneD: '#b85d12', face: '#f7a23a', fur: '#f7a23a', belly: '#fff6e8', nose: '#7a2a2a', cheek: '#ff9b9b', scarf: '#1f3c99', tie: '#e0282e', stripe: '#2b1d14' };
