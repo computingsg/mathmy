@@ -1,5 +1,5 @@
 // Progress kept on this device (localStorage, falls back to memory).
-import { t } from './i18n.js?v=20261228b';
+import { t } from './i18n.js?v=20261228c';
 
 // This site's own key. The other country sites share this web address and the same topic ids, so a shared key mixes their stars.
 const KEY = 'mymaththinkers:v1';

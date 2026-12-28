@@ -2,7 +2,7 @@
 // A bare number is always fine. A typed unit must be the one the answer box asks for:
 // the unit is read from the text printed next to the box, or from `unit` on the blank.
 // Names are in English and Bahasa Melayu, so a pupil can type either in both versions of the page.
-import { t } from './i18n.js?v=20261228b';
+import { t } from './i18n.js?v=20261228c';
 
 export const UNITS = {
   RM: ['rm', 'ringgit'], sen: ['sen', 'cent', 'cents', '¢'], $: ['$', 'dollar', 'dollars', 'dolar'], baht: ['baht'], '%': ['%', 'percent', 'per cent', 'peratus'],

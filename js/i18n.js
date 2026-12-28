@@ -2,10 +2,10 @@
 //  - The choice is kept in localStorage ('mmt-lang'); ?lang=ms or ?lang=en in the URL sets it once.
 //  - t(english, ...args) returns the BM version of a UI string in BM mode ({0}, {1} are filled from args).
 //  - Catalog titles and blurbs: i18n/ms/catalog.json (English → BM), applied once at startup.
-//  - Topic content: js/i18n/ms/<level>.json (built by tools/i18n/build.mjs), applied to a topic just before it is shown.
+//  - Topic content: js/i18n/ms/topics/<topic id>.json (built by tools/i18n/build.mjs), applied to a topic just before it is shown.
 //    Each entry is "<topicId>|<path>": [hash of the English, BM]; a stale or missing entry leaves the English in place.
 //  - Words inside drawings: js/i18n/ms/labels.json (English label → Malay), applied at the same time by js/labels.js.
-import { labelTopic } from './labels.js?v=20261228b';
+import { labelTopic } from './labels.js?v=20261228c';
 import { walk, hash } from './walk.js';
 
 const KEY = 'mmt-lang';
@@ -109,6 +109,7 @@ export const MS = {
   'Choose a year': 'Pilih tahun',
   'All years': 'Semua tahun',
   'Loading…': 'Sedang dimuatkan…',
+  'Other countries: {0}': 'Negara lain: {0}',
   'This page did not load. Check the internet connection, then try again.': 'Halaman ini tidak dapat dimuatkan. Semak sambungan internet, kemudian cuba lagi.',
   'Try again': 'Cuba lagi',
   // lists
