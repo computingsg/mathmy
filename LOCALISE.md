@@ -81,6 +81,12 @@ Rules:
 - A `kind: 'text'` answer (a word typed in a box) is checked against the English answer. If you see one whose answer is
   an English word (not a symbol or letter), add the BM word to the JS answer as an array, e.g. `answer: ['even', 'genap']`.
 
+## Words inside drawings
+The content files draw pictures with `art()` functions, so their labels are not part of `i18n/ms/*.json`. They are in
+`js/i18n/ms/labels.json` (edit it by hand, there is no build step): the English label with every number written as `#`,
+then the Malay with the same number of `#`, for example `"Tap A: # h": "Paip A: # jam"`. Keep labels short, because
+the drawing was laid out for the English. `node tools/i18n/test.mjs` lists any label that has no entry.
+
 ## 4. Check, then report
 - `node tests.mjs` must print `0 problems` for your files (another helper may be mid-edit in other files; ignore theirs).
 - Run your level's verify script (e.g. `python3 tools/verify/p1/*.py | tail -1`, P4: `python3 tools/verify/unit4b.py | tail -1`).

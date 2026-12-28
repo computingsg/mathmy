@@ -1,6 +1,6 @@
 // Unit 16 · What Are the Chances? — original content, Malaysian context.
 // Likelihood in words is KSSR Year 6; this page is an early look with bags of marbles (guli) and weather.
-import { bag } from './chart.js?v=20261224d';
+import { bag } from './chart.js?v=20261228a';
 
 const WORDS = ['impossible', 'unlikely', 'equally likely to happen or not', 'likely', 'certain'];
 // ---------- t32 · Impossible, likely or certain? ----------

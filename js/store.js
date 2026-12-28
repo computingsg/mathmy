@@ -1,13 +1,10 @@
 // Progress kept on this device (localStorage, falls back to memory).
-import { t } from './i18n.js?v=20261224b';
+import { t } from './i18n.js?v=20261228a';
 
 // This site's own key. The other country sites share this web address and the same topic ids, so a shared key mixes their stars.
 const KEY = 'mymaththinkers:v1';
-const OLD_KEY = 'sgctmath:v1'; // shared with the other sites until Dec 2026; copied over once and left as it was
+// 'sgctmath:v1' is the Singapore site's key. Never copy from it: its stars were earned there, not here.
 let mem = {};
-try {
-  if (localStorage.getItem(KEY) === null) { const old = localStorage.getItem(OLD_KEY); if (old) localStorage.setItem(KEY, old); }
-} catch { /* private mode etc. */ }
 function load() {
   try { const s = localStorage.getItem(KEY); return s ? JSON.parse(s) : {}; } catch { return mem; }
 }
