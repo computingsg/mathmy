@@ -5,7 +5,7 @@
 //  - Topic content: js/i18n/ms/topics/<topic id>.json (built by tools/i18n/build.mjs), applied to a topic just before it is shown.
 //    Each entry is "<topicId>|<path>": [hash of the English, BM]; a stale or missing entry leaves the English in place.
 //  - Words inside drawings: js/i18n/ms/labels.json (English label → Malay), applied at the same time by js/labels.js.
-import { labelTopic } from './labels.js?v=20261228c';
+import { labelTopic } from './labels.js?v=20261229a';
 import { walk, hash } from './walk.js';
 
 const KEY = 'mmt-lang';
@@ -279,6 +279,17 @@ export const MS = {
   'I cannot read {box}. Type just the number, like <b>12</b>, <b>0.5</b> or <b>3/4</b>.': 'Saya tidak dapat membaca {box}. Taip nombornya sahaja, seperti <b>12</b>, <b>0.5</b> atau <b>3/4</b>.',
   'I cannot read that answer. Look at the example under the box.': 'Saya tidak dapat membaca jawapan itu. Lihat contoh di bawah kotak.',
   'I cannot read {box}. Look at the example under the boxes.': 'Saya tidak dapat membaca {box}. Lihat contoh di bawah kotak.',
+  'How to type numbers': 'Cara menaip nombor',
+  'Type a whole number with digits only. Leave out any comma, point or space you see inside a big number.': 'Taip nombor bulat dengan digit sahaja. Jangan taip koma, titik atau ruang yang kamu nampak di dalam nombor besar.',
+  'Accepted': 'Diterima',
+  'Not accepted': 'Tidak diterima',
+  'Whole number': 'Nombor bulat',
+  'Decimal': 'Perpuluhan',
+  'Fraction': 'Pecahan',
+  'In a decimal, a point and a comma both work: <b>0.5</b> and <b>0,5</b> are the same.': 'Bagi perpuluhan, titik dan koma kedua-duanya boleh digunakan: <b>0.5</b> dan <b>0,5</b> ialah nombor yang sama.',
+  'A fraction must be in its simplest form.': 'Pecahan mesti dalam bentuk termudah.',
+  'Check how you typed the number. Type <b>20000</b>, not <b>20,000</b>, <b>20.000</b> or <b>20 000</b>.': 'Semak cara kamu menaip nombor itu. Taip <b>20000</b>, bukan <b>20,000</b>, <b>20.000</b> atau <b>20 000</b>.',
+  'Check how you typed {box}. Type <b>20000</b>, not <b>20,000</b>, <b>20.000</b> or <b>20 000</b>.': 'Semak cara kamu menaip {box}. Taip <b>20000</b>, bukan <b>20,000</b>, <b>20.000</b> atau <b>20 000</b>.',
   '{box} is right.': '{box} betul.',
   'Answer {0}': 'Jawapan {0}',
   // units.js: units in words
