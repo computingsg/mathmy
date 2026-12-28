@@ -14,9 +14,11 @@ import { sectionNav, clearSectionNav } from './lesson.js?v=20261229a';
 import * as A from './art.js';
 import { wau, bunga, canting } from './batik.js';
 import { mountNumberNote } from './numbers.js?v=20261229a';
+import { fitLabels } from './fit.js';
 import { mountWide } from './wide.js?v=20261229c';
 
 const main = document.getElementById('main');
+fitLabels(main);
 mountWide(main, tr);
 const SITE = 'MY Maths Thinkers';
 
@@ -60,7 +62,7 @@ function shell() {
   nav.append(box);
   const foot = document.querySelector('.foot');
   foot.innerHTML = `<p>${tr('Free maths-thinking practice for Malaysian pupils from Year 1 to Year 6, built on KSSR. Questions and stories are set in Malaysia. Scene illustrations are AI-generated; Rimau and all maths diagrams are hand-drawn SVG.')}</p>
-  <p>${tr('Adapted from {0} by ComputingSG · Progress is saved on this device only.', '<a href="https://github.com/computingsg/mathsg" rel="noopener">SG Maths Thinkers</a>')}</p>
+  <p>${tr('Adapted from {0} by ComputingSG · Progress is saved on this device only.', '<a href="https://computing.sg/mathsg/" rel="noopener">SG Maths Thinkers</a>')}</p>
   <p>${tr('Other countries: {0}', '<a href="https://computing.sg/aseanmath/">Maths Thinkers around ASEAN</a>')}</p>`;
 }
 shell();
@@ -319,7 +321,7 @@ function renderProgress() {
 // ---------- For parents & teachers (English and BM versions) ----------
 const STAR_LINK = 'https://www.thestar.com.my/news/nation/2026/09/09/academics-urge-mathematics-reforms-to-improve-pisa-literacy';
 const KSSR_DOC = 'https://github.com/computingsg/mathmy/blob/main/docs/KSSR-ALIGNMENT.md';
-const ORIGINAL = 'https://github.com/computingsg/mathsg';
+const ORIGINAL = 'https://computing.sg/mathsg/';
 const LICENCE = 'https://creativecommons.org/licenses/by-nc-sa/4.0/';
 const ISSUES = 'https://github.com/computingsg/mathmy/issues';
 const ABOUT_EN = `

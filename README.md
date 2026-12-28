@@ -2,7 +2,7 @@
 
 Free, interactive maths-thinking (KBAT) practice for Malaysian pupils from Year 1 to Year 6 (Tahun 1 to 6), built on
 KSSR Mathematics. In English, with a **Bahasa Melayu** toggle on every page.
-**Live site:** https://computingsg.github.io/mathmy/ (the home page lists every year; pick any year and jump straight to any topic)
+**Live site:** https://computing.sg/mathmy/ (the home page lists every year; pick any year and jump straight to any topic)
 
 - 🔍 **Let's Explore** (Jom Teroka): worked examples revealed one step at a time
 - 💡 **Remember** (Ingat): the key ideas in a few sentences
