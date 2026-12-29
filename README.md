@@ -61,7 +61,7 @@ How the BM text gets to the page:
    then
    ```
    node tools/i18n/build.mjs --check i18n/ms/p1-unit1.json   # check one file (markup, numbers, missing keys)
-   node tools/i18n/build.mjs                                  # build js/i18n/ms/p1.json … p6.json
+   node tools/i18n/build.mjs                                  # build js/i18n/ms/topics/<topic id>.json
    ```
    Each built entry is `"<topicId>|<path>": [hash of the English, BM]`. Before a topic is shown in BM mode, the browser
    fetches that year's file once, walks the topic with `js/walk.js` (the same walker as `tools/i18n/walk.mjs`) and swaps
